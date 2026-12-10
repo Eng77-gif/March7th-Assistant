@@ -28,6 +28,27 @@ EDITS = {
         ('    require(recorded != null || target.isPrerelease) { "累计更新日志未包含目标版本" }\n',
          '    // vi build: a tag without its own changelog heading still shows its release notes\n'),
     ],
+    # A 164 MB download over mobile data often drops once; resume it a few times before giving up.
+    UI + "UpdateApkStore.kt": [
+        ("import kotlinx.coroutines.Dispatchers\n",
+         "import kotlinx.coroutines.Dispatchers\nimport kotlinx.coroutines.delay\n"),
+        ("            transferApk(candidate, part, source, openConnection) { received, total ->\n"
+         "                onState(UpdatePackageState.Downloading(received, total))\n"
+         "            }\n",
+         "            var attempt = 0\n"
+         "            while (true) {\n"
+         "                try {\n"
+         "                    transferApk(candidate, part, source, openConnection) { received, total ->\n"
+         "                        onState(UpdatePackageState.Downloading(received, total))\n"
+         "                    }\n"
+         "                    break\n"
+         "                } catch (error: IOException) {\n"
+         "                    val network = error !is UpdateException || error.problem == UpdateProblem.NETWORK\n"
+         "                    if (source != UpdateSource.GITHUB || !network || ++attempt >= 5) throw error\n"
+         "                    delay(3_000L * attempt)\n"
+         "                }\n"
+         "            }\n"),
+    ],
     UI + "GitHubUpdateApi.kt": [
         ('REPOSITORY = "/repos/moesnow/March7thAssistant"', f'REPOSITORY = "/repos/{REPO}"'),
         ('"$REPOSITORY/releases" to "/repositories/680196753/releases"',
