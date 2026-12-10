@@ -62,7 +62,7 @@ internal fun UpdateScreen(
     val available = state as? UpdateState.Available
     val packageState = available?.packageState
     val release = available?.release ?: (state as? UpdateState.Latest)?.release
-    var source by remember(preferences) { mutableStateOf(preferences.source) }
+    var source by remember(preferences) { mutableStateOf(UpdateSource.GITHUB) }
     var hasCdk by remember(preferences) { mutableStateOf(preferences.hasCdk) }
     var cdkPrompt by remember { mutableStateOf<CdkPrompt?>(null) }
     var cdkBusy by remember { mutableStateOf(false) }
@@ -350,7 +350,7 @@ private fun UpdateSourcePicker(
         Text(tr(R.string.update_source), style = MaterialTheme.typography.titleMedium)
         BodyText(tr(R.string.update_same_package), Modifier.padding(top = 2.dp))
         Segmented(
-            UpdateSource.entries.map { it to tr(it.title) }, source, select,
+            listOf(UpdateSource.GITHUB).map { it to tr(it.title) }, source, select,
             modifier = Modifier.padding(top = 10.dp), enabled = !transferring && !cdkBusy,
         )
         Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {

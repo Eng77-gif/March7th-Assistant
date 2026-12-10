@@ -61,10 +61,10 @@ Chi tiết xem phần cài đặt trong giao diện hoặc [file cấu hình](..
 
 ## Tải và cài đặt
 
-**Android (giao diện Tiếng Việt):** tải `March7thAssistant_*_vi_android.apk` ở [bản phát hành android-vi](https://github.com/Eng77-gif/March7th-Assistant/releases/tag/android-vi) rồi cài. App tự hiện tiếng Việt khi điện thoại đặt ngôn ngữ Tiếng Việt. Mở app và làm theo «Hướng dẫn cấp quyền» trong app để cấp quyền Shizuku hoặc Root, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md).
+**Android (giao diện Tiếng Việt):** tải `March7thAssistant_full_android.apk` ở [bản phát hành mới nhất của repo này](https://github.com/Eng77-gif/March7th-Assistant/releases/latest) rồi cài. App tự hiện tiếng Việt khi điện thoại đặt ngôn ngữ Tiếng Việt. Mở app và làm theo «Hướng dẫn cấp quyền» trong app để cấp quyền Shizuku hoặc Root, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md).
 
 - Bản này ký bằng khóa riêng, khác bản chính thức: hãy gỡ bản chính thức (三月七小助手) trước khi cài lần đầu.
-- Đừng cập nhật từ trong app, vì bản chính thức không cài đè lên bản này được.
+- Mục «Cập nhật ứng dụng» trong app kiểm tra và tải bản mới từ repo này, kèm thông báo cập nhật tiếng Việt.
 
 **Windows:** vào [Releases của repo gốc](https://github.com/moesnow/March7thAssistant/releases/latest), tải về, giải nén rồi bấm đúp `March7th Launcher.exe` có biểu tượng March 7th để mở giao diện. Bản phát hành gốc chưa có tiếng Việt; muốn dùng tiếng Việt trên máy tính, hãy chạy từ mã nguồn của repo này (xem bên dưới).
 
