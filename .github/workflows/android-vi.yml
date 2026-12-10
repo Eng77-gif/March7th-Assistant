@@ -13,6 +13,7 @@ on:
     paths:
       - 'Android/**'
       - 'assets/locales/**'
+      - '.github/CHANGELOG_VIETHOA.md'
   # Sync pushes with GITHUB_TOKEN, which does not trigger push workflows.
   workflow_run:
     workflows: [Sync upstream]
@@ -306,6 +307,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: ${{ needs.build.outputs.sha }}
+          fetch-depth: 0
 
       - uses: actions/download-artifact@v8
         with:
@@ -314,24 +316,42 @@ jobs:
 
       - name: Publish release
         run: |
-          # Notes for the upstream version: Vietnamese changelog section, else the Chinese one.
+          # Two parts: our own changes (lines added to CHANGELOG_VIETHOA.md since the previous
+          # release's commit) and upstream's notes (only when the upstream version changed).
+          prev=$(gh release view -R "$GITHUB_REPOSITORY" --json tagName,body 2>/dev/null || echo '{}')
+          prev_tag=$(jq -r '.tagName // ""' <<< "$prev")
+          prev_sha=$(jq -r '.body // ""' <<< "$prev" | grep -oE 'commit [0-9a-f]{40}' | tail -1 | cut -d' ' -f2)
+          log=.github/CHANGELOG_VIETHOA.md
+          if [[ -n "$prev_sha" ]] && git cat-file -e "$prev_sha^{commit}" 2>/dev/null; then
+            vi_changes=$(git diff "$prev_sha" HEAD -- "$log" | sed -n 's/^+\(- .*\)/\1/p')
+          else
+            vi_changes=$(grep '^- ' "$log" | head -5)
+          fi
+          [[ -n "$vi_changes" ]] || vi_changes="Không có thay đổi Việt hóa mới."
           section() { awk -v v="## $BASE_VERSION" '$0==v{on=1;next} on&&/^## /{exit} on' "$1"; }
-          changes=$(section assets/docs/Changelog_vi_VN.md)
-          [[ -n "${changes//[[:space:]]/}" ]] || changes=$(section assets/docs/Changelog.md)
+          if [[ "${prev_tag%-*}" == "$BASE_VERSION" ]]; then
+            changes="Không có thay đổi mới từ bản gốc (vẫn là $BASE_VERSION)."
+          else
+            changes=$(section assets/docs/Changelog_vi_VN.md)
+            [[ -n "${changes//[[:space:]]/}" ]] || changes=$(section assets/docs/Changelog.md)
+          fi
           if [[ "$SIGNED" == 1 ]]; then
             sign_note="Bản này ký bằng khóa riêng của repo: các bản sau cài đè lên được và cập nhật được ngay trong app."
           else
             sign_note="Bản này ký bằng khóa tạm: mỗi bản build mới cần gỡ rồi cài lại."
           fi
           {
-            echo "Bản Tiếng Việt dựng từ phiên bản gốc $BASE_VERSION."
+            echo "### Cập nhật Việt hóa"
             echo
-            echo "- Windows: tải \`March7thAssistant_full.7z\` (hoặc \`.zip\`), giải nén vào thư mục không có dấu cách/tiếng Việt rồi chạy \`March7th Launcher.exe\`. Giao diện mặc định Tiếng Việt; bản cập nhật trong app tải từ repo này."
-            echo "- Android: tải \`$APK\` rồi cài. App tự hiện tiếng Việt khi điện thoại đặt ngôn ngữ Tiếng Việt."
+            echo "$vi_changes"
+            echo
+            echo "### Cập nhật từ bản gốc $BASE_VERSION"
             echo
             echo "$changes"
             echo
             echo "---"
+            echo "Windows: tải \`March7thAssistant_full.7z\` (hoặc \`.zip\`), giải nén vào thư mục không có dấu cách/tiếng Việt rồi chạy \`March7th Launcher.exe\`. Android: tải \`$APK\` rồi cài."
+            echo
             echo "Android, lần đầu cài: gỡ bản chính thức (三月七小助手) trước, vì bản này ký bằng khóa khác. $sign_note"
             echo
             echo "commit ${{ needs.build.outputs.sha }}"
