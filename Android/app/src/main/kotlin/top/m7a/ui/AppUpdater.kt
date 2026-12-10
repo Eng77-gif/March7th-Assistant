@@ -9,7 +9,7 @@ import java.time.LocalDate
 internal enum class UpdateSource(val title: Int, val openLabel: Int, val pageUrl: String) {
     GITHUB(
         R.string.update_github, R.string.update_open_github,
-        "https://github.com/Eng77-gif/March7th-Assistant/releases",
+        "https://github.com/Vynoxel/March7th-Assistant/releases",
     ),
     MIRROR(
         R.string.update_mirror, R.string.update_open_mirror,

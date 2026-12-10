@@ -56,17 +56,17 @@ Chi tiết xem phần cài đặt trong giao diện hoặc [file cấu hình](..
 ## Lưu ý
 
 - Lỗi về tính năng của trợ lý hãy báo ở [Issue của repo gốc](https://github.com/moesnow/March7thAssistant/issues), hỏi đáp thảo luận ở [Discussions](https://github.com/moesnow/March7thAssistant/discussions)
-- Lỗi dịch hoặc chữ tiếng Việt khó hiểu hãy báo ở [Issue của repo này](https://github.com/Eng77-gif/March7th-Assistant/issues)
+- Lỗi dịch hoặc chữ tiếng Việt khó hiểu hãy báo ở [Issue của repo này](https://github.com/Vynoxel/March7th-Assistant/issues)
 - Hoan nghênh [PR](https://github.com/moesnow/March7thAssistant/pulls) cho repo gốc, trước khi gửi hãy đọc [Hướng dẫn đóng góp](../CONTRIBUTING.md)
 
 ## Tải và cài đặt
 
-**Android (giao diện Tiếng Việt):** tải `March7thAssistant_full_android.apk` ở [bản phát hành mới nhất của repo này](https://github.com/Eng77-gif/March7th-Assistant/releases/latest) rồi cài. App tự hiện tiếng Việt khi điện thoại đặt ngôn ngữ Tiếng Việt. Mở app và làm theo «Hướng dẫn cấp quyền» trong app để cấp quyền Shizuku hoặc Root, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md).
+**Android (giao diện Tiếng Việt):** tải `March7thAssistant_full_android.apk` ở [bản phát hành mới nhất của repo này](https://github.com/Vynoxel/March7th-Assistant/releases/latest) rồi cài. App tự hiện tiếng Việt khi điện thoại đặt ngôn ngữ Tiếng Việt. Mở app và làm theo «Hướng dẫn cấp quyền» trong app để cấp quyền Shizuku hoặc Root, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md).
 
 - Bản này ký bằng khóa riêng, khác bản chính thức: hãy gỡ bản chính thức (三月七小助手) trước khi cài lần đầu.
 - Mục «Cập nhật ứng dụng» trong app kiểm tra và tải bản mới từ repo này, kèm thông báo cập nhật tiếng Việt.
 
-**Windows:** vào [Releases của repo gốc](https://github.com/moesnow/March7thAssistant/releases/latest), tải về, giải nén rồi bấm đúp `March7th Launcher.exe` có biểu tượng March 7th để mở giao diện. Bản phát hành gốc chưa có tiếng Việt; muốn dùng tiếng Việt trên máy tính, hãy chạy từ mã nguồn của repo này (xem bên dưới).
+**Windows (giao diện Tiếng Việt):** tải `March7thAssistant_full.7z` (hoặc `.zip`) ở [bản phát hành mới nhất của repo này](https://github.com/Vynoxel/March7th-Assistant/releases/latest), giải nén rồi bấm đúp `March7th Launcher.exe` có biểu tượng March 7th để mở giao diện. Giao diện mặc định là Tiếng Việt, và mục cập nhật trong app tải bản mới từ repo này.
 
 ## Điều khiển bằng trợ lý AI
 
@@ -87,7 +87,7 @@ Trên Windows, nếu khởi động bằng terminal, nên mở PowerShell, Windo
 
 ```cmd
 # Cài đặt (khuyên dùng môi trường ảo)
-git clone --recurse-submodules https://github.com/Eng77-gif/March7th-Assistant
+git clone --recurse-submodules https://github.com/Vynoxel/March7th-Assistant
 cd March7th-Assistant
 pip install -r requirements.txt
 python -m tools.i18n compile
@@ -109,7 +109,7 @@ Nếu dùng `uv`, nên dùng luôn quy trình `pyproject.toml` có sẵn của d
 
 ```cmd
 # Cài đặt (dùng uv)
-git clone --recurse-submodules https://github.com/Eng77-gif/March7th-Assistant
+git clone --recurse-submodules https://github.com/Vynoxel/March7th-Assistant
 cd March7th-Assistant
 uv sync
 uv run python -m tools.i18n compile

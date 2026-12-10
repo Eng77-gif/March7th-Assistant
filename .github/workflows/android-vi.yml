@@ -1,9 +1,10 @@
-# Builds the Android app (Vietnamese UI included) and publishes it as a release of this repo,
-# tagged <upstream version>-<run number> with the asset name the in-app updater looks for.
+# Builds the Android app and the Windows package (Vietnamese UI included) and publishes both as one
+# release of this repo, tagged <upstream version>-<run number> with the asset names the in-app
+# updaters look for (APK; March7thAssistant_full.zip/.7z and update.7z for the desktop updater).
 # Signed with .github/sync/android-vi.keystore when the ANDROID_VI_KEY_PASSWORD secret is set
 # (the first such run creates the keystore and commits it), so new builds install over old ones.
 # Without the secret it stays debug-signed with a throwaway key.
-name: Android APK (Tiếng Việt)
+name: Bản Tiếng Việt (Android + Windows)
 
 on:
   workflow_dispatch:
@@ -11,6 +12,7 @@ on:
     branches: [main]
     paths:
       - 'Android/**'
+      - 'module/update/**'
       - 'assets/locales/**'
       - '.github/workflows/android-vi.yml'
   # Sync pushes with GITHUB_TOKEN, which does not trigger push workflows.
@@ -32,6 +34,12 @@ defaults:
 jobs:
   build:
     runs-on: ubuntu-24.04
+    outputs:
+      skip: ${{ steps.skip.outputs.skip }}
+      sha: ${{ steps.skip.outputs.sha }}
+      version: ${{ steps.skip.outputs.version }}
+      base_version: ${{ steps.skip.outputs.base_version }}
+      signed: ${{ steps.sign.outputs.signed }}
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
@@ -55,6 +63,8 @@ jobs:
           echo "BASE_VERSION=$base" >> "$GITHUB_ENV"
           # Post-release number (PEP 440 "-N"): newer than the base version, and than earlier builds.
           echo "VERSION=$base-${{ github.run_number }}" >> "$GITHUB_ENV"
+          echo "version=$base-${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+          echo "base_version=$base" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-java@v5
         if: steps.skip.outputs.skip != 'true'
@@ -113,6 +123,7 @@ jobs:
           git -C .. checkout -- assets/config/version.txt
 
       - name: Sign with the fixed key
+        id: sign
         if: steps.skip.outputs.skip != 'true' && env.KEY_PASSWORD != ''
         run: |
           ks=.github/sync/android-vi.keystore
@@ -129,7 +140,7 @@ jobs:
           "$ANDROID_HOME/build-tools/$build_tools/apksigner" sign --ks "$ks" --ks-key-alias m7a-vi \
             --ks-pass env:KEY_PASSWORD --key-pass env:KEY_PASSWORD "$RUNNER_TEMP/$APK"
           "$ANDROID_HOME/build-tools/$build_tools/apksigner" verify --print-certs "$RUNNER_TEMP/$APK" | head -3
-          echo "SIGNED=1" >> "$GITHUB_ENV"
+          echo "signed=1" >> "$GITHUB_OUTPUT"
 
       - uses: actions/upload-artifact@v7
         if: steps.skip.outputs.skip != 'true'
@@ -139,8 +150,169 @@ jobs:
           compression-level: 0
           if-no-files-found: error
 
+
+  windows:
+    needs: build
+    if: needs.build.outputs.skip != 'true'
+    runs-on: windows-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      PYTHONHASHSEED: 0
+      SOURCE_DATE_EPOCH: 315532800
+      MARCH7TH_LOG_LEVEL: DEBUG
+      MARCH7TH_BROWSER_DOWNLOAD_USE_MIRROR: false
+      PYTHONIOENCODING: utf-8
+      GH_TOKEN: ${{ github.token }}
+      VERSION: ${{ needs.build.outputs.version }}
+      ZS_VERSION: "26.02-v1.5.7-R2"
+      ZS_URL: "https://github.com/mcmilk/7-Zip-zstd/releases/download/v26.02-v1.5.7-R2/7z26.02-zstd-x64.exe"
+    # Same steps as upstream's 1.build_release.yml, minus its signing, MirrorChyan and mirror jobs.
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.build.outputs.sha }}
+          submodules: "false"
+          persist-credentials: false
+
+      - name: Version and default language
+        run: |
+          Set-Content -NoNewline -Encoding utf8NoBOM assets/config/version.txt $env:VERSION
+          # Vietnamese by default; users can still pick another language in Settings.
+          $cfg = 'assets/config/config.example.yaml'
+          (Get-Content -Raw -Encoding utf8 $cfg) -replace '(?m)^ui_language: auto', 'ui_language: vi_VN' |
+            Set-Content -NoNewline -Encoding utf8NoBOM $cfg
+          if (-not (Select-String -Path $cfg -Pattern '^ui_language: vi_VN' -Quiet)) { throw 'ui_language not set' }
+
+      - uses: astral-sh/setup-uv@v8.1.0
+        with:
+          version: "0.13.0"
+          python-version: "3.14.8"
+          enable-cache: true
+          cache-python: true
+          prune-cache: false
+
+      - name: Install dependencies
+        run: uv sync --group build
+
+      - name: Compile translation catalogs
+        run: uv run --no-sync python -m tools.i18n compile
+
+      - name: Prepare OCR resources
+        run: uv run python build.py --task ocr
+
+      - name: Generate program
+        run: |
+          $p1 = Start-Process -FilePath "uv" -ArgumentList 'run pyinstaller --distpath ".\dist" ".\March7th Assistant.spec" -y' -PassThru -NoNewWindow
+          $p2 = Start-Process -FilePath "uv" -ArgumentList 'run pyinstaller --distpath ".\dist" ".\March7th Launcher.spec" -y' -PassThru -NoNewWindow
+          $p3 = Start-Process -FilePath "uv" -ArgumentList 'run pyinstaller --distpath ".\dist\March7thAssistant" ".\March7th Updater.spec" -y' -PassThru -NoNewWindow
+          $p1.WaitForExit(); $p2.WaitForExit(); $p3.WaitForExit()
+          if ($p1.ExitCode -ne 0 -or $p2.ExitCode -ne 0 -or $p3.ExitCode -ne 0) {
+            Write-Host "Exit codes: Assistant=$($p1.ExitCode) Launcher=$($p2.ExitCode) Updater=$($p3.ExitCode)"
+            exit 1
+          }
+
+      - name: Move assets to dist directory
+        run: |
+          Copy-Item -Path ".\dist\March7th Assistant\*" -Destination ".\dist\March7thAssistant\" -Recurse -Force
+          Copy-Item -Path ".\dist\March7th Launcher\*" -Destination ".\dist\March7thAssistant\" -Recurse -Force
+          Copy-Item -Path ".\assets\" -Destination ".\dist\March7thAssistant\assets\" -Recurse -Force
+          Copy-Item -Path ".\.github\README.md" -Destination ".\dist\March7thAssistant\README.md" -Force
+          Copy-Item -Path ".\assets\agent\AGENTS.md" -Destination ".\dist\March7thAssistant\" -Force
+
+      - name: Build and stage ADB device service
+        run: ./.github/scripts/stage-adb-service.ps1 -PackageRoot ./dist/March7thAssistant
+
+      - name: Restore 7-Zip ZS cache
+        id: cache-7zzs
+        uses: actions/cache@v5
+        with:
+          path: temp/7zzs
+          key: 7zzs-${{ env.ZS_VERSION }}
+
+      - name: Download 7-Zip ZS (cache miss)
+        if: steps.cache-7zzs.outputs.cache-hit != 'true'
+        run: |
+          New-Item -ItemType Directory -Force -Path .\temp\7zzs | Out-Null
+          curl.exe -sL --retry 5 -o .\temp\7zzs-setup.exe "$env:ZS_URL"
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          if ((Get-Item .\temp\7zzs-setup.exe).Length -lt 1000000) { Write-Host "download too small"; exit 1 }
+          .\assets\binary\7za.exe x -y ".\temp\7zzs-setup.exe" "-o.\temp\7zzs"
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+
+      - name: Create update archive
+        run: |
+          Rename-Item -Path .\dist\March7thAssistant -NewName update
+          .\temp\7zzs\7za.exe a -t7z -m0=flzma2 -ms=on -mx=7 .\dist\update.7z .\dist\update\
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          Rename-Item -Path .\dist\update -NewName March7thAssistant
+
+      - name: Resolve Windows release dependencies
+        id: deps
+        run: |
+          $manifestHash = uv run --no-sync python .github/scripts/windows_release_dependencies.py resolve "$env:RUNNER_TEMP/windows-release-dependencies.json"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          "hash=$manifestHash" >> $env:GITHUB_OUTPUT
+
+      - name: Restore 3rdparty cache
+        id: cache-3rdparty
+        uses: actions/cache@v5
+        with:
+          path: 3rdparty
+          key: windows-release-deps-${{ steps.deps.outputs.hash }}-${{ hashFiles('.github/scripts/windows_release_dependencies.py', 'build.py', 'module/game/cloud.py') }}
+
+      - name: Download 3rdparty
+        if: steps.cache-3rdparty.outputs.cache-hit != 'true'
+        run: |
+          uv run --no-sync python .github/scripts/windows_release_dependencies.py stage "$env:RUNNER_TEMP/windows-release-dependencies.json"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          uv run --no-sync python build.py --task browser
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Create full archives
+        run: |
+          Copy-Item -Path .\3rdparty\ -Destination .\dist\March7thAssistant\3rdparty\ -Recurse -Force
+          Rename-Item -Path .\dist\March7thAssistant -NewName March7thAssistant_full
+          .\assets\binary\7za.exe a -tzip .\dist\March7thAssistant_full.zip .\dist\March7thAssistant_full\
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .\temp\7zzs\7za.exe a -t7z -m0=flzma2 -ms=on -mx=9 .\dist\March7thAssistant_full.7z .\dist\March7thAssistant_full\
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          uv run --no-sync python .github/scripts/windows_release_dependencies.py verify ./dist/March7thAssistant_full
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: windows-vi
+          path: |
+            dist/March7thAssistant_full.zip
+            dist/March7thAssistant_full.7z
+            dist/update.7z
+          compression-level: 0
+          if-no-files-found: error
+
+  release:
+    needs: [build, windows]
+    if: needs.build.outputs.skip != 'true'
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      APK: March7thAssistant_full_android.apk
+      VERSION: ${{ needs.build.outputs.version }}
+      BASE_VERSION: ${{ needs.build.outputs.base_version }}
+      SIGNED: ${{ needs.build.outputs.signed }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.build.outputs.sha }}
+
+      - uses: actions/download-artifact@v8
+        with:
+          path: dist
+          merge-multiple: true
+
       - name: Publish release
-        if: steps.skip.outputs.skip != 'true'
         run: |
           # Notes for the upstream version: Vietnamese changelog section, else the Chinese one.
           section() { awk -v v="## $BASE_VERSION" '$0==v{on=1;next} on&&/^## /{exit} on' "$1"; }
@@ -152,16 +324,19 @@ jobs:
             sign_note="Bản này ký bằng khóa tạm: mỗi bản build mới cần gỡ rồi cài lại."
           fi
           {
-            echo "Bản Android có giao diện Tiếng Việt (tự nhận khi điện thoại đặt ngôn ngữ Tiếng Việt), dựng từ phiên bản gốc $BASE_VERSION."
+            echo "Bản Tiếng Việt dựng từ phiên bản gốc $BASE_VERSION."
+            echo
+            echo "- **Windows:** tải \`March7thAssistant_full.7z\` (hoặc \`.zip\`), giải nén vào thư mục không có dấu cách/tiếng Việt rồi chạy \`March7th Launcher.exe\`. Giao diện mặc định Tiếng Việt; bản cập nhật trong app tải từ repo này."
+            echo "- **Android:** tải \`$APK\` rồi cài. App tự hiện tiếng Việt khi điện thoại đặt ngôn ngữ Tiếng Việt."
             echo
             echo "$changes"
             echo
             echo "---"
-            echo "Lần đầu cài: gỡ bản chính thức (三月七小助手) trước, vì bản này ký bằng khóa khác. $sign_note"
+            echo "Android, lần đầu cài: gỡ bản chính thức (三月七小助手) trước, vì bản này ký bằng khóa khác. $sign_note"
             echo
-            echo "commit ${{ steps.skip.outputs.sha }}"
+            echo "commit ${{ needs.build.outputs.sha }}"
           } > "$RUNNER_TEMP/notes.md"
           gh release delete android-vi -R "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true  # old rolling release
-          gh release create "$VERSION" -R "$GITHUB_REPOSITORY" --target "${{ steps.skip.outputs.sha }}" \
+          gh release create "$VERSION" -R "$GITHUB_REPOSITORY" --target "${{ needs.build.outputs.sha }}" \
             --title "March7th Assistant $VERSION (Tiếng Việt)" --notes-file "$RUNNER_TEMP/notes.md" --latest \
-            "$RUNNER_TEMP/$APK"
+            dist/March7thAssistant_full.zip dist/March7thAssistant_full.7z dist/update.7z "dist/$APK"

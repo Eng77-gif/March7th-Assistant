@@ -46,7 +46,7 @@ class VersionCheckError(RuntimeError):
 
 # ── GitHub API 镜像列表 ──────────────────────────────────────────────
 
-GITHUB_REPO = "moesnow/March7thAssistant"
+GITHUB_REPO = "Vynoxel/March7th-Assistant"
 GITHUB_API_BASE = f"https://api.github.com/repos/{GITHUB_REPO}"
 GITHUB_API_BASES = (GITHUB_API_BASE, f"https://github.kotori.top/{GITHUB_API_BASE}")
 
@@ -529,7 +529,7 @@ def check_for_update(
         log.info(f"更新检测使用代理: {proxy_desc}")
 
     # 优先尝试 Mirror酱
-    if source == "MirrorChyan" and cdk:
+    if False:  # Vietnamese build: MirrorChyan only has the official build
         try:
             result = _check_mirrorchyan(cdk, prerelease, current_version, request_proxies, http=http)
             if result is not None:

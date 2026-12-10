@@ -10,7 +10,7 @@ internal data class UpdateHistory(val sections: List<VersionNote>, val partial: 
 internal const val CHANGELOG_PATH = "assets/docs/Changelog_vi_VN.md"
 
 internal fun changelogUrl(version: String) =
-    "https://github.com/Eng77-gif/March7th-Assistant/blob/${encodeVersion(version)}/$CHANGELOG_PATH"
+    "https://github.com/Vynoxel/March7th-Assistant/blob/${encodeVersion(version)}/$CHANGELOG_PATH"
 
 internal fun encodeVersion(version: String): String = URLEncoder.encode(version, Charsets.UTF_8.name())
 
