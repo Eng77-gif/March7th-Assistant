@@ -49,9 +49,7 @@ Chi tiết xem phần cài đặt trong giao diện hoặc [file cấu hình](..
 
 ## Hình ảnh giao diện
 
-![README](../assets/screenshot/README.png)
-
-![Bản Android](../assets/screenshot/README_Android.png)
+![Giao diện Tiếng Việt trên máy tính](../assets/screenshot/README_vi_VN.png)
 
 ## Lưu ý
 
@@ -67,6 +65,8 @@ Chi tiết xem phần cài đặt trong giao diện hoặc [file cấu hình](..
 - Mục «Cập nhật ứng dụng» trong app kiểm tra và tải bản mới từ repo này, kèm thông báo cập nhật tiếng Việt.
 
 **Windows (giao diện Tiếng Việt):** tải `March7thAssistant_full.7z` (hoặc `.zip`) ở [bản phát hành mới nhất của repo này](https://github.com/Vynoxel/March7th-Assistant/releases/latest), giải nén rồi bấm đúp `March7th Launcher.exe` có biểu tượng March 7th để mở giao diện. Giao diện mặc định là Tiếng Việt, và mục cập nhật trong app tải bản mới từ repo này.
+
+**Docker (giao diện Tiếng Việt):** `docker pull ghcr.io/vynoxel/march7th-assistant:latest`, cách dùng xem [Hướng dẫn Docker](../assets/docs/Docker_vi_VN.md) và thay tên image `ghcr.io/moesnow/march7thassistant` bằng image trên.
 
 ## Điều khiển bằng trợ lý AI
 
