@@ -12,7 +12,7 @@ trap 'rm -rf "$WORK"' EXIT
 # .github/workflows is local because Actions' GITHUB_TOKEN may not push workflow changes.
 is_local() {
   case "$1" in
-    .github/workflows/*|.github/sync/*|.github/README.md|VIETHOA.md|assets/locales/vi_VN/*|assets/docs/*_vi_VN.md|Android/app/src/main/res/values-vi/*|Android/app/src/main/python/android_vi_logs.py) return 0 ;;
+    .github/workflows/*|.github/sync/*|.github/README.md|.github/CONTRIBUTING.md|VIETHOA.md|assets/locales/vi_VN/*|assets/docs/*_vi_VN.md|Android/app/src/main/res/values-vi/*|Android/app/src/main/python/android_vi_logs.py) return 0 ;;
     *) return 1 ;;
   esac
 }
