@@ -161,6 +161,13 @@ March7thAssistant không thể thiếu sự giúp đỡ của các dự án mã 
 Ngoài ra, `requirements.txt` còn nhiều thư viện nền tảng không liệt kê hết ở đây; cũng xin cảm ơn các dự án này.
 
 
+## Tác giả và bản quyền
+
+- **Tác giả mã nguồn gốc:** [moesnow](https://github.com/moesnow) cùng [những người đóng góp](https://github.com/moesnow/March7thAssistant/graphs/contributors) của dự án [March7thAssistant (三月七小助手)](https://github.com/moesnow/March7thAssistant). Toàn bộ tính năng, mã nguồn và hình ảnh thuộc về các tác giả của dự án gốc.
+- **Bản Việt hóa:** repo này chỉ dịch giao diện, nhật ký, tài liệu sang tiếng Việt và đóng gói lại; không phải bản chính thức và không liên kết với tác giả gốc.
+- **Giấy phép:** [GPL-3.0](../LICENSE), giống dự án gốc. Khi chia sẻ lại hoặc chỉnh sửa, vui lòng giữ nguyên ghi công và giấy phép này.
+- Nếu thấy hữu ích, hãy ghé [repo gốc](https://github.com/moesnow/March7thAssistant) tặng tác giả một ⭐.
+
 ## Người đóng góp
 <a href="https://github.com/moesnow/March7thAssistant/graphs/contributors">
 
