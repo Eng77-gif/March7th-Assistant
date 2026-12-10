@@ -343,7 +343,7 @@ jobs:
 
   # Docker image of the Vietnamese build, shown under "Packages" on the repo page.
   docker:
-    needs: [build, release]
+    needs: build  # not tied to the Windows build, so a failure there still publishes the image
     if: needs.build.outputs.skip != 'true'
     runs-on: ubuntu-latest
     permissions:
