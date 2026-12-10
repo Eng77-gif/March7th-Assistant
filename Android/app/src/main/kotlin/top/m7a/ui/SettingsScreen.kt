@@ -32,6 +32,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -255,6 +256,14 @@ internal fun SettingsScreen(
                 tr(R.string.settings_project),
                 summary = tr(R.string.settings_project_summary),
                 onClick = actions.openProjectPage,
+                trailing = { Icon(M7Icons.OpenInNew, null, Modifier.size(20.dp), tint = scheme.outline) },
+            )
+            RowDivider()
+            val uriHandler = LocalUriHandler.current
+            SettingRow(
+                tr(R.string.settings_vi_project),
+                summary = tr(R.string.settings_vi_project_summary),
+                onClick = { uriHandler.openUri("https://github.com/Vynoxel/March7th-Assistant") },
                 trailing = { Icon(M7Icons.OpenInNew, null, Modifier.size(20.dp), tint = scheme.outline) },
             )
             RowDivider()

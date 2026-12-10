@@ -3,6 +3,7 @@
 - in-app updater: check and download from this repo's releases (Vietnamese notes from
   Changelog_vi_VN.md), GitHub only, since MirrorChyan serves the official build;
 - a "vn" game client for the Vietnam build (3T Online, package com.HoYoverse.hkrpgvn);
+- a "Vietnamese localization" link under the project page in Settings;
 - Vietnamese for hard-coded Android log lines shown in the app (android_vi_logs.py).
 
 Each edit is an exact replacement; it is skipped when already applied and fails loudly
@@ -57,12 +58,34 @@ EDITS = {
         ("        GameClient.GLOBAL -> R.string.client_global_detail\n",
          "        GameClient.GLOBAL -> R.string.client_global_detail\n        GameClient.VN -> R.string.client_vn_detail\n"),
     ],
+    UI + "SettingsScreen.kt": [
+        ("import androidx.compose.ui.platform.LocalDensity\n",
+         "import androidx.compose.ui.platform.LocalDensity\nimport androidx.compose.ui.platform.LocalUriHandler\n"),
+        ("                onClick = actions.openProjectPage,\n"
+         "                trailing = { Icon(M7Icons.OpenInNew, null, Modifier.size(20.dp), tint = scheme.outline) },\n"
+         "            )\n",
+         "                onClick = actions.openProjectPage,\n"
+         "                trailing = { Icon(M7Icons.OpenInNew, null, Modifier.size(20.dp), tint = scheme.outline) },\n"
+         "            )\n"
+         "            RowDivider()\n"
+         "            val uriHandler = LocalUriHandler.current\n"
+         "            SettingRow(\n"
+         "                tr(R.string.settings_vi_project),\n"
+         "                summary = tr(R.string.settings_vi_project_summary),\n"
+         "                onClick = { uriHandler.openUri(\"https://github.com/Vynoxel/March7th-Assistant\") },\n"
+         "                trailing = { Icon(M7Icons.OpenInNew, null, Modifier.size(20.dp), tint = scheme.outline) },\n"
+         "            )\n"),
+    ],
     "Android/app/src/main/AndroidManifest.xml": [
         ('        <package android:name="com.HoYoverse.hkrpgoversea" />\n',
          '        <package android:name="com.HoYoverse.hkrpgoversea" />\n'
          '        <package android:name="com.HoYoverse.hkrpgvn" />\n'),
     ],
     "Android/app/src/main/res/values/strings.xml": [
+        ('    <string name="settings_project_summary">github.com/moesnow/March7thAssistant</string>\n',
+         '    <string name="settings_project_summary">github.com/moesnow/March7thAssistant</string>\n'
+         '    <string name="settings_vi_project">越南语汉化</string>\n'
+         '    <string name="settings_vi_project_summary">github.com/Vynoxel/March7th-Assistant</string>\n'),
         ('    <string name="client_global_detail">《崩坏：星穹铁道》国际服，游戏语言需为简体中文</string>\n',
          '    <string name="client_global_detail">《崩坏：星穹铁道》国际服，游戏语言需为简体中文</string>\n'
          '    <string name="client_vn">越南服</string>\n'

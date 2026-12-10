@@ -737,6 +737,8 @@
     <string name="settings_version">Phiên bản %1$s</string>
     <string name="settings_project">Trang dự án</string>
     <string name="settings_project_summary">github.com/moesnow/March7thAssistant</string>
+    <string name="settings_vi_project">Trang Việt hóa</string>
+    <string name="settings_vi_project_summary">github.com/Vynoxel/March7th-Assistant</string>
     <string name="settings_manual_summary">Hướng dẫn ghép nối, khởi động và xử lý lỗi theo hãng điện thoại</string>
     <string name="settings_telemetry">Thu thập dữ liệu sử dụng ẩn danh</string>
     <string name="settings_telemetry_details">Xem giải thích</string>
