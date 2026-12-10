@@ -12748,1721 +12748,2071 @@ msgstr "Hồi Ức Hỗn Độn và hai chế độ khác, cần cấu hình đ�
 
 #: module/setup/run_plan.py:134
 msgid "游戏刷新时间应在 0 至 23 点之间。"
-msgstr ""
+msgstr "Thời gian làm mới game phải nằm trong khoảng 0 đến 23 giờ."
 
 #: app/content/setup_model.py:413
 msgid "游戏在哪里运行"
-msgstr ""
+msgstr "Game chạy ở đâu"
 
 #: app/setup/steps.py:118
 msgid "游戏在哪里运行？"
-msgstr ""
+msgstr "Game chạy ở đâu?"
 
 #: app/setup/steps.py:421
 msgid "游戏安装在哪里？"
-msgstr ""
+msgstr "Game được cài ở đâu?"
 
 #: app/setup/steps.py:208
 msgid "游戏已经登录过一次，能正常进入"
-msgstr ""
+msgstr "Game đã đăng nhập một lần, vào được bình thường"
 
 #: app/content/setup_model.py:224
 msgid "游戏文件不存在，请重新选择。"
-msgstr ""
+msgstr "Tệp game không tồn tại, vui lòng chọn lại."
 
 #: app/setup/steps.py:209
 msgid "游戏语言是简体中文"
-msgstr ""
+msgstr "Ngôn ngữ game là Tiếng Trung giản thể"
 
 #: module/setup/run_plan.py:160
 msgid "现有定时计划无法读取，请到「运行」检查后再设置。"
 msgstr ""
+"Không đọc được lịch hẹn giờ hiện có, vui lòng kiểm tra ở trang \"Chạy\" rồi "
+"cài đặt lại."
 
 #: app/setup/steps.py:28
 msgid "用数据线或网络连接手机、模拟器，手机屏幕可以照常使用"
 msgstr ""
+"Kết nối điện thoại, trình giả lập bằng cáp hoặc qua mạng, màn hình điện "
+"thoại vẫn dùng bình thường"
 
 #: app/setup/dialog.py:235
 msgid "电脑、云游戏或安卓设备"
-msgstr ""
+msgstr "Máy tính, game đám mây hoặc thiết bị Android"
 
 #: app/content/setup_model.py:406
 msgid "登录 Windows 后"
-msgstr ""
+msgstr "Sau khi đăng nhập Windows"
 
 #: app/setup/steps.py:602
 msgid "登录 Windows 后自动打开小助手"
-msgstr ""
+msgstr "Tự mở trợ lý sau khi đăng nhập Windows"
 
 #: app/content/setup_model.py:434
 msgid "登录 Windows 后自动运行"
-msgstr ""
+msgstr "Tự chạy sau khi đăng nhập Windows"
 
 #: app/setup/steps.py:574
 msgid "登录 Windows 后运行"
-msgstr ""
+msgstr "Chạy sau khi đăng nhập Windows"
 
 #: app/setup/steps.py:652
 msgid "登录后大约半分钟开始，小助手会最小化到托盘。今天已经做完的任务会自动跳过。"
 msgstr ""
+"Bắt đầu khoảng nửa phút sau khi đăng nhập, trợ lý sẽ thu nhỏ xuống khay. Các"
+" nhiệm vụ hôm nay đã làm xong sẽ tự bỏ qua."
 
 #: app/setup/dialog.py:248
 msgid "第 {index} 步，共 {total} 步"
-msgstr ""
+msgstr "Bước {index} / {total}"
 
 #: app/setup/steps.py:336
 msgid "第一次运行"
-msgstr ""
+msgstr "Lần chạy đầu tiên"
 
 #: app/setup/steps.py:775
 msgid "细调每个任务"
-msgstr ""
+msgstr "Chỉnh chi tiết từng nhiệm vụ"
 
 #: app/setup/dialog.py:119
 msgid "花 1 分钟，设好每天要做的事"
-msgstr ""
+msgstr "Dành 1 phút để cài đặt việc cần làm mỗi ngày"
 
 #: app/setup/steps.py:756
 msgid "设置好了"
-msgstr ""
+msgstr "Đã cài đặt xong"
 
 #: app/setup/steps.py:386
 msgid "请先在设备上安装国服客户端并登录一次"
 msgstr ""
+"Vui lòng cài client server Trung Quốc trên thiết bị và đăng nhập một lần "
+"trước"
 
 #: app/content/setup_model.py:222
 msgid "请先选择游戏文件。"
-msgstr ""
+msgstr "Vui lòng chọn tệp game trước."
 
 #: module/setup/tasks.py:96
 msgid "请选择列表中的副本。"
-msgstr ""
+msgstr "Vui lòng chọn phó bản trong danh sách."
 
 #: module/setup/run_plan.py:200
 msgid "请选择可用的完成后操作。"
-msgstr ""
+msgstr "Vui lòng chọn thao tác sau khi xong hợp lệ."
 
 #: app/content/setup_model.py:269
 msgid "请选择可用的浏览器。"
-msgstr ""
+msgstr "Vui lòng chọn trình duyệt có sẵn."
 
 #: module/setup/run_plan.py:166
 msgid "请选择有效的运行时间。"
-msgstr ""
+msgstr "Vui lòng chọn thời gian chạy hợp lệ."
 
 #: app/content/setup_model.py:226
 msgid "请选择游戏目录里的 StarRail.exe。"
-msgstr ""
+msgstr "Vui lòng chọn StarRail.exe trong thư mục game."
 
 #: module/setup/tasks.py:51
 msgid "货币战争积分"
-msgstr ""
+msgstr "Điểm Chiến Tranh Tiền Tệ"
 
 #: app/setup/steps.py:607
 msgid "跑完之后"
-msgstr ""
+msgstr "Sau khi chạy xong"
 
 #: app/setup/steps.py:775
 msgid "边挂机边用电脑"
-msgstr ""
+msgstr "Vừa treo máy vừa dùng máy tính"
 
 #: app/setup/steps.py:206
 msgid "运行前请确认"
-msgstr ""
+msgstr "Vui lòng xác nhận trước khi chạy"
 
 #: app/content/setup_model.py:191
 msgid "运行方式已保存，界面刷新失败：{error}"
-msgstr ""
+msgstr "Đã lưu cách chạy, làm mới giao diện thất bại: {error}"
 
 #: app/setup/steps.py:770
 msgid "还想多了解一点？"
-msgstr ""
+msgstr "Muốn tìm hiểu thêm?"
 
 #: app/content/setup_model.py:397
 msgid "还没有找到游戏"
-msgstr ""
+msgstr "Chưa tìm thấy game"
 
 #: module/setup/tasks.py:118
 msgid "还没有选择任何任务，完整运行不会做任何事。"
-msgstr ""
+msgstr "Chưa chọn nhiệm vụ nào, Chạy toàn bộ sẽ không làm gì cả."
 
 #: module/setup/run_plan.py:162
 msgid "这个定时计划已被移除，请重新打开向导后再设置。"
 msgstr ""
+"Lịch hẹn giờ này đã bị xóa, vui lòng mở lại trình hướng dẫn rồi cài đặt."
 
 #: app/setup/steps.py:419
 msgid "连接要运行游戏的手机或模拟器。"
-msgstr ""
+msgstr "Kết nối điện thoại hoặc trình giả lập sẽ chạy game."
 
 #: app/setup/steps.py:412
 msgid "连接设备"
-msgstr ""
+msgstr "Kết nối thiết bị"
 
 #: app/setup/steps.py:298
 msgid "选择 StarRail.exe"
-msgstr ""
+msgstr "Chọn StarRail.exe"
 
 #: app/setup/steps.py:192
 msgid "选择其他位置"
-msgstr ""
+msgstr "Chọn vị trí khác"
 
 #: app/setup/dialog.py:235
 msgid "选择要自动完成的内容"
-msgstr ""
+msgstr "Chọn nội dung cần tự động hoàn thành"
 
 #: app/content/setup_model.py:413
 msgid "通知我"
-msgstr ""
+msgstr "Thông báo cho tôi"
 
 #: app/setup/steps.py:194
 msgid "重新查找"
-msgstr ""
+msgstr "Tìm lại"
 
 #: app/content/settings/advanced.py:26
 msgid "重新设置游戏位置、每天要做的任务、运行时间和通知"
 msgstr ""
+"Cài đặt lại vị trí game, nhiệm vụ mỗi ngày, thời gian chạy và thông báo"
 
 #: module/search/terms.py:7
 msgid "重新配置"
-msgstr ""
+msgstr "Cấu hình lại"
 
 #: app/content/setup_model.py:260
 msgid "集成浏览器"
-msgstr ""
+msgstr "Trình duyệt tích hợp"
 
 #: app/setup/steps.py:334
 msgid "集成浏览器会在第一次运行时自动下载，效果最好"
-msgstr ""
+msgstr "Trình duyệt tích hợp sẽ tự tải ở lần chạy đầu tiên, hiệu quả tốt nhất"
 
 #: app/setup/steps.py:27
 msgid "需要云游戏时长；锄大地和模拟宇宙要有窗口才能运行"
 msgstr ""
+"Cần thời lượng game đám mây; càn quét bản đồ và Vũ Trụ Mô Phỏng phải có cửa "
+"sổ mới chạy được"
 
 #: module/setup/tasks.py:49
 msgid "需要前台全屏，通常超过 1 小时"
-msgstr ""
+msgstr "Cần chạy toàn màn hình ở cửa sổ chính, thường hơn 1 giờ"
 
 #: app/setup/steps.py:30
 msgid "需要安卓 10 以上、国服客户端，并打开 USB 调试"
-msgstr ""
+msgstr "Cần Android 10 trở lên, client server Trung Quốc và bật gỡ lỗi USB"
 
 #: app/setup/steps.py:340
 msgid "需要有云游戏时长，高峰期可能要排队"
-msgstr ""
+msgstr "Cần có thời lượng game đám mây, giờ cao điểm có thể phải xếp hàng"
 
 #: module/search/terms.py:7
 msgid "首次设置"
-msgstr ""
+msgstr "Cài đặt lần đầu"
 
 #: app/content/settings/advanced.py:25
 msgid "首次配置向导"
-msgstr ""
+msgstr "Trình hướng dẫn cài đặt lần đầu"
 
 #: app/setup/steps.py:24
 msgid "默认在前台运行，任务期间会操作鼠标和键盘，先别用电脑"
 msgstr ""
+"Mặc định chạy ở cửa sổ chính, trong lúc chạy nhiệm vụ sẽ điều khiển chuột và"
+" bàn phím, tạm thời đừng dùng máy tính"
 
 #: app/content/setup_model.py:52
 msgid "默认安装位置"
-msgstr ""
+msgstr "Vị trí cài đặt mặc định"
 
 #: module/game/adb_startup_frames.py:110
 msgid "游戏已启动，但后台虚拟屏持续输出黑帧，请导出本轮日志反馈"
 msgstr ""
+"Game đã khởi động, nhưng màn hình ảo chạy nền liên tục cho ra khung hình "
+"đen, vui lòng xuất nhật ký lần chạy này để báo lỗi"
 
 #: module/game/adb_startup_frames.py:111
 msgid "游戏已启动，但后台虚拟屏持续没有新帧，请导出本轮日志反馈"
 msgstr ""
+"Game đã khởi động, nhưng màn hình ảo chạy nền liên tục không có khung hình "
+"mới, vui lòng xuất nhật ký lần chạy này để báo lỗi"
 
 #: app/tools_interface.py:114
 msgid "不参与完整运行，需要时单独打开"
-msgstr ""
+msgstr "Không thuộc Chạy toàn bộ, mở riêng khi cần"
 
 #: app/tools_interface.py:115
 msgid "游戏辅助"
-msgstr ""
+msgstr "Hỗ trợ chơi game"
 
 #: app/tools_interface.py:115
 msgid "排查"
-msgstr ""
+msgstr "Tìm lỗi"
 
 #: app/tools_interface.py:118
 msgid "选项"
-msgstr ""
+msgstr "Tùy chọn"
 
 #: app/toolbox/autoplot.py:174
 msgid "快捷键 {hotkey}"
-msgstr ""
+msgstr "Phím tắt {hotkey}"
 
 #: app/tools_interface.py:137
 msgid "第三方程序"
-msgstr ""
+msgstr "Chương trình bên thứ ba"
 
 #: module/content_pages.py:64
 msgid "社区与工具"
-msgstr ""
+msgstr "Cộng đồng và công cụ"
 
 #: app/pages/about.py:33
 msgid "崩坏：星穹铁道自动化助手，免费开源"
-msgstr ""
+msgstr "Trợ lý tự động hóa Honkai: Star Rail, miễn phí và mã nguồn mở"
 
 #: app/tools/check_update.py:149
 msgid "发现新版本"
-msgstr ""
+msgstr "Có phiên bản mới"
 
 #: app/card/messagebox_custom.py:274
 msgid "更新日志 |･ω･)"
-msgstr ""
+msgstr "Nhật ký cập nhật |･ω･)"
 
 #: app/content/gacha_dialogs.py:94
 msgid "SRGF 格式 (*.json)"
-msgstr ""
+msgstr "Định dạng SRGF (*.json)"
 
 #: app/overview/cards.py:141
 msgid "按上次记录的数值和每 6 分钟恢复 1 点估算，可能和游戏里差几点"
 msgstr ""
+"Ước tính theo giá trị ghi lần trước và hồi 1 điểm mỗi 6 phút, có thể lệch "
+"vài điểm so với trong game"
 
 #: app/overview/cards.py:149
 msgid "{time} 时为 {value}"
-msgstr ""
+msgstr "{value} lúc {time}"
 
 #: app/overview/cards.py:154
 msgid "已回满"
-msgstr ""
+msgstr "Đã đầy"
 
 #: app/pages/nav_search.py:15
 msgid "搜索"
-msgstr ""
+msgstr "Tìm kiếm"
 
 #: app/pages/notify.py:50
 msgid "删除渠道"
-msgstr ""
+msgstr "Xóa kênh"
 
 #: app/pages/notify.py:293
 msgid "删除渠道「{name}」？"
-msgstr ""
+msgstr "Xóa kênh \"{name}\"?"
 
 #: app/pages/notify.py:291
 msgid "填写的内容会一起清除，以后要用得重新填写。"
-msgstr ""
+msgstr "Nội dung đã điền cũng sẽ bị xóa, sau này muốn dùng phải điền lại."
 
 #: app/pages/notify.py:291
 msgid "以后要用可以重新添加。"
-msgstr ""
+msgstr "Sau này muốn dùng có thể thêm lại."
 
 #: app/pages/notify.py:292
 msgid "只是暂时不用的话，关掉开关就行。"
-msgstr ""
+msgstr "Nếu chỉ tạm thời không dùng, tắt công tắc là được."
 
 #: app/pages/notify.py:304
 msgid "无法删除这个渠道"
-msgstr ""
+msgstr "Không thể xóa kênh này"
 
 #: app/pages/notify.py:306
 msgid "已删除"
-msgstr ""
+msgstr "Đã xóa"
 
 #: app/pages/power_order.py:87
 msgid "按从上到下的顺序用开拓力：前一步用不上或刷完了，才轮到下一步"
 msgstr ""
+"Dùng Năng Lượng Khai Phá theo thứ tự từ trên xuống: bước trước không dùng "
+"được hoặc đã cày xong thì mới tới bước sau"
 
 #: module/task_catalog.py:114
 msgid "计划刷完就停，不会刷"
-msgstr ""
+msgstr "Xong kế hoạch thì dừng, không cày tiếp"
 
 #: module/task_catalog.py:114
 msgid "计划刷完再刷"
-msgstr ""
+msgstr "Xong kế hoạch rồi cày tiếp"
 
 #: module/task_catalog.py:116
 msgid "先刷 {count} 项"
-msgstr ""
+msgstr "Cày trước {count} mục"
 
 #: module/task_catalog.py:118
 msgid "计划已刷完，跳过"
-msgstr ""
+msgstr "Kế hoạch đã cày xong, bỏ qua"
 
 #: module/task_catalog.py:118
 msgid "暂无计划，跳过"
-msgstr ""
+msgstr "Chưa có kế hoạch, bỏ qua"
 
 #: module/task_catalog.py:120
 msgid "未启用，跳过"
-msgstr ""
+msgstr "Chưa bật, bỏ qua"
 
 #: module/task_catalog.py:122
 msgid "先刷这里"
-msgstr ""
+msgstr "Cày ở đây trước"
 
 #: module/task_catalog.py:126
 msgid "没选副本，不会刷"
-msgstr ""
+msgstr "Chưa chọn phó bản, sẽ không cày"
 
 #: module/task_catalog.py:128
 msgid "培养目标用不上时才刷"
-msgstr ""
+msgstr "Chỉ cày khi mục tiêu bồi dưỡng không dùng được"
 
 #: module/task_catalog.py:130
 msgid "直接刷这里"
-msgstr ""
+msgstr "Cày ngay ở đây"
 
 #: module/task_catalog.py:132
 msgid "先刷体力计划"
-msgstr ""
+msgstr "Cày kế hoạch thể lực trước"
 
 #: module/task_catalog.py:132
 msgid "按列表里的副本和次数"
-msgstr ""
+msgstr "Theo phó bản và số lần trong danh sách"
 
 #: module/task_catalog.py:133
 msgid "再刷培养目标"
-msgstr ""
+msgstr "Rồi cày mục tiêu bồi dưỡng"
 
 #: module/task_catalog.py:133
 msgid "按游戏里的培养目标自动选副本"
-msgstr ""
+msgstr "Tự chọn phó bản theo mục tiêu bồi dưỡng trong game"
 
 #: module/task_catalog.py:134
 msgid "最后刷默认副本"
-msgstr ""
+msgstr "Cuối cùng cày phó bản mặc định"
 
 #: module/task_catalog.py:159
 msgid "现在约有 {power} 开拓力，{name}可挑战 {count} 轮"
 msgstr ""
+"Hiện có khoảng {power} Năng Lượng Khai Phá, {name} khiêu chiến được {count} "
+"lượt"
 
 #: module/task_catalog.py:161
 msgid "现在约有 {power} 开拓力，{name}可挑战 {count} 次（每次 {waves} 轮）"
 msgstr ""
+"Hiện có khoảng {power} Năng Lượng Khai Phá, {name} khiêu chiến được {count} "
+"lần (mỗi lần {waves} lượt)"
 
 #: module/task_catalog.py:47
 msgid "按体力计划、培养目标、默认副本的顺序消耗开拓力。"
 msgstr ""
+"Tiêu Năng Lượng Khai Phá theo thứ tự kế hoạch thể lực, mục tiêu bồi dưỡng, "
+"phó bản mặc định."
 
 #: module/search/setting_text.py:3
 msgid "按列表里的副本和次数刷，排在培养目标和默认副本前面"
 msgstr ""
+"Cày theo phó bản và số lần trong danh sách, xếp trước mục tiêu bồi dưỡng và "
+"phó bản mặc định"
 
 #: module/overview/shortcuts.py:23
 msgid "中途接管"
-msgstr ""
+msgstr "Tiếp quản giữa chừng"
 
 #: app/overview/cards.py:471
 msgid "当前连接方式没有可用的快捷启动"
-msgstr ""
+msgstr "Cách kết nối hiện tại không có mục Khởi động nhanh nào"
 
 #: app/content/run_models.py:377
 msgid "复制定时计划"
-msgstr ""
+msgstr "Sao chép lịch hẹn giờ"
 
 #: app/content/tasks/assets.py:67
 msgid "缺乏维护，已禁用"
-msgstr ""
+msgstr "Đã tắt do thiếu bảo trì"
 
 #: app/tools/desktop_twin.py:772
 msgid "调整并重试"
-msgstr ""
+msgstr "Điều chỉnh và thử lại"
 
 #: app/tools/desktop_twin.py:774
 msgid "恢复原验证设置"
-msgstr ""
+msgstr "Khôi phục cài đặt xác thực"
 
 #: app/tools/desktop_twin.py:843
 msgid "Windows 当前使用“仅来宾”验证，可能导致分身登录失败。调整为“经典”后将按实际账户验证，也会影响本机共享资源的访问方式。"
 msgstr ""
+"Windows đang dùng kiểu xác thực \"Chỉ khách\" (Guest only), có thể khiến "
+"phân thân đăng nhập thất bại. Đổi sang \"Cổ điển\" (Classic) sẽ xác thực "
+"theo tài khoản thật, đồng thời ảnh hưởng tới cách truy cập tài nguyên chia "
+"sẻ của máy này."
 
 #: app/tools/desktop_twin.py:883
 msgid "无法调整账户验证设置，请以管理员身份运行小助手；若电脑受组织管理，请联系管理员。"
 msgstr ""
+"Không thể điều chỉnh cài đặt xác thực tài khoản, vui lòng chạy trợ lý bằng "
+"quyền quản trị viên; nếu máy tính do tổ chức quản lý, vui lòng liên hệ quản "
+"trị viên."
 
 #: app/tools/desktop_twin.py:886
 msgid "无法调整账户验证设置：{error}"
-msgstr ""
+msgstr "Không thể điều chỉnh cài đặt xác thực tài khoản: {error}"
 
 #: app/tools/desktop_twin.py:896
 msgid "恢复原验证设置？"
-msgstr ""
+msgstr "Khôi phục cài đặt xác thực ban đầu?"
 
 #: app/tools/desktop_twin.py:897
 msgid "将恢复为“仅来宾”验证方式，桌面分身可能再次无法连接。"
 msgstr ""
+"Sẽ khôi phục về kiểu xác thực \"Chỉ khách\", phân thân màn hình có thể lại "
+"không kết nối được."
 
 #: app/tools/desktop_twin.py:907
 msgid "无法恢复账户验证设置：{error}"
-msgstr ""
+msgstr "Không thể khôi phục cài đặt xác thực tài khoản: {error}"
 
 #: app/tools/desktop_twin_policy.py:32
 msgid "账户验证设置正在其他窗口中调整，请稍后重试。"
 msgstr ""
+"Cài đặt xác thực tài khoản đang được điều chỉnh ở cửa sổ khác, vui lòng thử "
+"lại sau."
 
 #: app/tools/desktop_twin_policy.py:67
 msgid "账户验证设置已在其他位置更改，请在 Windows 安全策略中核对。"
 msgstr ""
+"Cài đặt xác thực tài khoản đã bị thay đổi ở nơi khác, vui lòng kiểm tra "
+"trong chính sách bảo mật Windows."
 
 #: app/tools/desktop_twin_policy.py:78
 msgid "账户验证设置未生效，可能受组织策略管理，请联系管理员。"
 msgstr ""
+"Cài đặt xác thực tài khoản không có hiệu lực, có thể do chính sách của tổ "
+"chức quản lý, vui lòng liên hệ quản trị viên."
 
 #: app/tools/desktop_twin_policy.py:90
 msgid "恢复记录有误，请在 Windows 安全策略中检查账户验证设置。"
 msgstr ""
+"Bản ghi khôi phục bị lỗi, vui lòng kiểm tra cài đặt xác thực tài khoản trong"
+" chính sách bảo mật Windows."
 
 #: app/accounts/detail.py:241
 msgid "还没有填写。填游戏登录框里显示的账号，例如 138******66。"
 msgstr ""
+"Chưa điền. Điền tài khoản hiển thị trong khung đăng nhập của game, ví dụ "
+"138******66."
 
 #: app/accounts/detail.py:243
 msgid "这条登录记录已失效。在游戏里重新登录这个账号，退出时选「退出并保留登录记录」。"
 msgstr ""
+"Bản ghi đăng nhập này đã hết hạn. Đăng nhập lại tài khoản này trong game, "
+"khi đăng xuất chọn \"Đăng xuất và giữ bản ghi đăng nhập\"."
 
 #: app/accounts/detail.py:245
 msgid "换号时在游戏登录框里选「{hint}」这条登录记录"
 msgstr ""
+"Khi đổi tài khoản sẽ chọn bản ghi đăng nhập \"{hint}\" trong khung đăng nhập"
+" của game"
 
 #: app/accounts/detail.py:246
 msgid "登录记录中的账号"
-msgstr ""
+msgstr "Tài khoản trong bản ghi đăng nhập"
 
 #: app/accounts/detail.py:248
 msgid "填写"
-msgstr ""
+msgstr "Điền"
 
 #: app/accounts/detail.py:255
 msgid "这是改用游戏登录记录之前保存的，可能已经过期。在游戏里登录这个账号，完全进入游戏后点「重新保存」。"
 msgstr ""
+"Mục này được lưu trước khi chuyển sang dùng bản ghi đăng nhập của game, có "
+"thể đã hết hạn. Đăng nhập tài khoản này trong game, vào hẳn game rồi bấm "
+"\"Lưu lại\"."
 
 #: app/accounts/dialogs.py:71
 msgid "例如 138******66"
-msgstr ""
+msgstr "Ví dụ 138******66"
 
 #: app/accounts/dialogs.py:85
 msgid "游戏登录框里这个账号显示的样子，换号时用它找保留的登录记录。也可以填完整手机号或邮箱，只保存遮挡后的样子。"
 msgstr ""
+"Tài khoản này hiển thị thế nào trong khung đăng nhập của game, dùng để tìm "
+"bản ghi đăng nhập đã giữ khi đổi tài khoản. Cũng có thể điền số điện thoại "
+"hoặc email đầy đủ, chỉ lưu dạng đã che."
 
 #: app/accounts/dialogs.py:90
 msgid "会保存为「{hint}」，换号时用它在游戏登录框里找保留的登录记录。"
 msgstr ""
+"Sẽ lưu thành \"{hint}\", dùng để tìm bản ghi đăng nhập đã giữ trong khung "
+"đăng nhập của game khi đổi tài khoản."
 
 #: app/accounts/dialogs.py:132
 msgid "登录框里显示的账号"
-msgstr ""
+msgstr "Tài khoản hiển thị trong khung đăng nhập"
 
 #: app/accounts/dialogs.py:161
 msgid "已经添加过，会更新它的资料"
-msgstr ""
+msgstr "Đã thêm rồi, sẽ cập nhật thông tin của nó"
 
 #: app/accounts/dialogs.py:182
 msgid "「{name}」在游戏登录框里显示的账号。换号时在保留的登录记录里找这一条，只比较星号两边露出来的部分。"
 msgstr ""
+"Tài khoản của \"{name}\" hiển thị trong khung đăng nhập của game. Khi đổi "
+"tài khoản sẽ tìm mục này trong các bản ghi đăng nhập đã giữ, chỉ so sánh "
+"phần lộ ra ở hai bên dấu sao."
 
 #: app/accounts/dialogs.py:200
 msgid "改为在游戏登录框里切换？"
-msgstr ""
+msgstr "Chuyển sang đổi tài khoản trong khung đăng nhập của game?"
 
 #: app/accounts/dialogs.py:200
 msgid "改用游戏登录记录"
-msgstr ""
+msgstr "Dùng bản ghi đăng nhập của game"
 
 #: app/accounts/dialogs.py:201
 msgid "· 换号时关闭游戏，启动后在标题页登出，再在登录框里选目标账号保留的登录记录，不再写回注册表。"
 msgstr ""
+"· Khi đổi tài khoản sẽ đóng game, sau khi khởi động thì đăng xuất ở màn hình"
+" tiêu đề, rồi chọn bản ghi đăng nhập đã giữ của tài khoản đích trong khung "
+"đăng nhập, không ghi vào registry nữa."
 
 #: app/accounts/dialogs.py:202
 msgid "· 请先在游戏里把每个国服账号登录一次，退出时选「退出并保留登录记录」。"
 msgstr ""
+"· Vui lòng đăng nhập mỗi tài khoản server Trung Quốc trong game một lần "
+"trước, khi đăng xuất chọn \"Đăng xuất và giữ bản ghi đăng nhập\"."
 
 #: app/accounts/dialogs.py:203
 msgid "· 在每个账号的「登录记录中的账号」填写登录框里显示的账号，例如 138******66。"
 msgstr ""
+"· Ở mục \"Tài khoản trong bản ghi đăng nhập\" của mỗi tài khoản, điền tài "
+"khoản hiển thị trong khung đăng nhập, ví dụ 138******66."
 
 #: app/accounts/dialogs.py:204
 msgid "· 已保存的登录快照会留着，但不再使用；国际服账号仍用登录快照。"
 msgstr ""
+"· Ảnh chụp đăng nhập đã lưu vẫn được giữ nhưng không dùng nữa; tài khoản "
+"server quốc tế vẫn dùng ảnh chụp đăng nhập."
 
 #: app/accounts/dialogs.py:206
 msgid "改用登录快照？"
-msgstr ""
+msgstr "Chuyển sang dùng ảnh chụp đăng nhập?"
 
 #: app/accounts/dialogs.py:206
 msgid "改用登录快照"
-msgstr ""
+msgstr "Dùng ảnh chụp đăng nhập"
 
 #: app/accounts/dialogs.py:207
 msgid "· 换号时关闭游戏，写回账号页保存的注册表快照。"
 msgstr ""
+"· Khi đổi tài khoản sẽ đóng game, ghi lại ảnh chụp registry đã lưu ở trang "
+"tài khoản."
 
 #: app/accounts/dialogs.py:208
 msgid "· 之前保存的国服快照可能已经过期，写回会冲掉游戏保留的登录记录，所以每个国服账号要重新保存后才会切换。"
 msgstr ""
+"· Ảnh chụp server Trung Quốc lưu trước đây có thể đã hết hạn, ghi lại sẽ xóa"
+" mất bản ghi đăng nhập game đã giữ, nên mỗi tài khoản server Trung Quốc phải"
+" lưu lại thì mới đổi được."
 
 #: app/accounts/dialogs.py:209
 msgid "· 多个国服账号轮流时，快照可能在几天后让登录过期。"
 msgstr ""
+"· Khi luân phiên nhiều tài khoản server Trung Quốc, ảnh chụp có thể làm đăng"
+" nhập hết hạn sau vài ngày."
 
 #: app/accounts/dialogs.py:254
 msgid "· 轮流运行时按顺序切换：关闭游戏，启动后在登录框里选登录记录，进入游戏后核对 UID。"
 msgstr ""
+"· Khi luân phiên sẽ đổi theo thứ tự: đóng game, sau khi khởi động chọn bản "
+"ghi đăng nhập trong khung đăng nhập, vào game rồi đối chiếu UID."
 
 #: app/accounts/dialogs.py:273
 msgid "这会清除该游戏的登录信息、保留的登录记录和画质、分辨率等设置，之后要在游戏里重新登录每个账号。确定继续吗？"
 msgstr ""
+"Thao tác này sẽ xóa thông tin đăng nhập, bản ghi đăng nhập đã giữ và các cài"
+" đặt như chất lượng hình ảnh, độ phân giải của game, sau đó phải đăng nhập "
+"lại từng tài khoản trong game. Chắc chắn tiếp tục?"
 
 #: app/accounts/empty.py:88
 msgid "回到这里点「添加账号」，填写登录框里显示的账号"
 msgstr ""
+"Quay lại đây bấm \"Thêm tài khoản\", điền tài khoản hiển thị trong khung "
+"đăng nhập"
 
 #: app/accounts/empty.py:89
 msgid "在游戏里登出，选「退出并保留登录记录」，登录下一个账号再添加一次；全部添加好后打开多账号轮流"
 msgstr ""
+"Đăng xuất trong game, chọn \"Đăng xuất và giữ bản ghi đăng nhập\", đăng nhập"
+" tài khoản tiếp theo rồi thêm lần nữa; thêm xong tất cả thì bật luân phiên "
+"nhiều tài khoản"
 
 #: app/accounts/panel.py:75
 msgid "国服账号切换方式"
-msgstr ""
+msgstr "Cách đổi tài khoản server Trung Quốc"
 
 #: app/accounts/panel.py:88
 msgid "游戏登录记录"
-msgstr ""
+msgstr "Bản ghi đăng nhập của game"
 
 #: app/accounts/panel.py:89
 msgid "登录快照"
-msgstr ""
+msgstr "Ảnh chụp đăng nhập"
 
 #: app/accounts/panel.py:94
 msgid "换号时在游戏标题页登出，再在登录框里选保留的登录记录，不写注册表。国际服账号仍用登录快照。"
 msgstr ""
+"Khi đổi tài khoản sẽ đăng xuất ở màn hình tiêu đề game, rồi chọn bản ghi "
+"đăng nhập đã giữ trong khung đăng nhập, không ghi registry. Tài khoản server"
+" quốc tế vẫn dùng ảnh chụp đăng nhập."
 
 #: app/accounts/panel.py:96
 msgid "换号时关闭游戏，写回账号页保存的注册表快照。多个国服账号轮流时，快照可能让登录过期。"
 msgstr ""
+"Khi đổi tài khoản sẽ đóng game, ghi lại ảnh chụp registry đã lưu ở trang tài"
+" khoản. Khi luân phiên nhiều tài khoản server Trung Quốc, ảnh chụp có thể "
+"làm đăng nhập hết hạn."
 
 #: app/accounts/panel.py:113
 msgid "这里记下本地客户端的账号，换号时在游戏登录框里选保留的登录记录。打开上面的开关后，可以按顺序轮流运行。"
 msgstr ""
+"Đây là danh sách tài khoản của client cục bộ, khi đổi tài khoản sẽ chọn bản "
+"ghi đăng nhập đã giữ trong khung đăng nhập của game. Bật công tắc phía trên "
+"thì có thể chạy luân phiên theo thứ tự."
 
 #: app/accounts_interface.py:151 module/accounts/status.py:23
 msgid "未填写登录记录"
-msgstr ""
+msgstr "Chưa điền bản ghi đăng nhập"
 
 #: app/accounts_interface.py:153 module/accounts/status.py:24
 msgid "需重新保存快照"
-msgstr ""
+msgstr "Cần lưu lại ảnh chụp"
 
 #: app/accounts_interface.py:253
 msgid "已改为在游戏登录框里切换"
-msgstr ""
+msgstr "Đã chuyển sang đổi tài khoản trong khung đăng nhập của game"
 
 #: app/accounts_interface.py:253
 msgid "已改为写回登录快照"
-msgstr ""
+msgstr "Đã chuyển sang ghi lại ảnh chụp đăng nhập"
 
 #: app/accounts_interface.py:260
 msgid "账号已添加"
-msgstr ""
+msgstr "Đã thêm tài khoản"
 
 #: app/content/account_model.py:366
 msgid "任务正在运行，结束后才能更改切换方式"
-msgstr ""
+msgstr "Đang chạy nhiệm vụ, chờ xong mới đổi được cách chuyển tài khoản"
 
 #: app/content/account_model.py:460
 msgid "已切换查看的账号，按账号运行时会在游戏登录框里切换"
 msgstr ""
+"Đã chuyển tài khoản đang xem, khi chạy theo tài khoản sẽ đổi trong khung "
+"đăng nhập của game"
 
 #: app/content/account_model.py:461
 msgid "这个账号在游戏登录框里切换，请在游戏里登出后选择它"
 msgstr ""
+"Tài khoản này được đổi trong khung đăng nhập của game, vui lòng đăng xuất "
+"trong game rồi chọn nó"
 
 #: module/accounts/reasons.py:30
 msgid "没有填写登录记录"
-msgstr ""
+msgstr "Chưa điền bản ghi đăng nhập"
 
 #: module/accounts/reasons.py:29
 msgid "登录快照需要重新保存"
-msgstr ""
+msgstr "Cần lưu lại ảnh chụp đăng nhập"
 
 #: module/accounts/reasons.py:32
 msgid "登录记录无法区分"
-msgstr ""
+msgstr "Không phân biệt được bản ghi đăng nhập"
 
 #: module/accounts/reasons.py:31
 msgid "登录记录里找不到账号"
-msgstr ""
+msgstr "Không tìm thấy tài khoản trong bản ghi đăng nhập"
 
 #: module/accounts/reasons.py:33
 msgid "需要安全验证"
-msgstr ""
+msgstr "Cần xác minh bảo mật"
 
 #: module/accounts/login_records.py:51
 msgid "账号太长，请照游戏登录框里显示的样子填写"
 msgstr ""
+"Tài khoản quá dài, vui lòng điền đúng như hiển thị trong khung đăng nhập của"
+" game"
 
 #: module/accounts/login_records.py:55
 msgid "请照游戏登录框里显示的样子填写，星号前后都要有字，合起来至少 3 个，例如 138******66"
 msgstr ""
+"Vui lòng điền đúng như hiển thị trong khung đăng nhập của game, trước và sau"
+" dấu sao đều phải có ký tự, cộng lại ít nhất 3 ký tự, ví dụ 138******66"
 
 #: module/accounts/login_records.py:65
 msgid "请照游戏登录框里显示的样子填写，例如 138******66"
 msgstr ""
+"Vui lòng điền đúng như hiển thị trong khung đăng nhập của game, ví dụ "
+"138******66"
 
 #: app/content/account_model.py:418
 msgid "未找到已登录的游戏账号"
-msgstr ""
+msgstr "Không tìm thấy tài khoản game đã đăng nhập"
 
 #: app/content/account_model.py:420
 msgid "当前登录的 UID 与所选账号不符"
-msgstr ""
+msgstr "UID đang đăng nhập không khớp với tài khoản đã chọn"
 
 #: module/accounts/store.py:361
 msgid "未知的账号设置"
-msgstr ""
+msgstr "Cài đặt tài khoản không xác định"
 
 #: module/accounts/store.py:385
 msgid "未知的切换方式"
-msgstr ""
+msgstr "Cách đổi tài khoản không xác định"
 
 #: app/overview/greeting.py:178
 msgid "别戳啦！本姑娘头好晕( ꩜ ᯅ ꩜;)"
-msgstr ""
+msgstr "Đừng chọc nữa! Đầu bản cô nương choáng váng rồi ( ꩜ ᯅ ꩜;)"
 
 #: app/gacha/cards.py:319
 msgid "这个卡池有 {count} 条记录缺少星级，没有算进四星和五星，出金和保底统计可能不准。游戏里还能查到的记录可以重新获取补全。"
 msgstr ""
+"Banner này có {count} bản ghi thiếu độ hiếm, không được tính vào 4 sao và 5 "
+"sao, thống kê ra 5 sao và bảo hiểm có thể không chính xác. Những bản ghi vẫn"
+" còn xem được trong game có thể lấy lại để bổ sung."
 
 #: app/gacha/cards.py:321
 msgid "这个卡池有 {count} 条记录缺少星级，没有算进四星和五星，出金和保底统计可能不准。"
 msgstr ""
+"Banner này có {count} bản ghi thiếu độ hiếm, không được tính vào 4 sao và 5 "
+"sao, thống kê ra 5 sao và bảo hiểm có thể không chính xác."
 
 #: app/accounts/empty.py:80
 msgid "记下要轮流的账号，换号时在游戏登录框里选保留的登录记录；添加两个以上就可以按顺序轮流运行。只支持「本地客户端」运行方式。"
 msgstr ""
+"Ghi lại các tài khoản cần luân phiên, khi đổi tài khoản sẽ chọn bản ghi đăng"
+" nhập đã giữ trong khung đăng nhập của game; thêm từ hai tài khoản trở lên "
+"là có thể chạy luân phiên theo thứ tự. Chỉ hỗ trợ cách chạy \"Client cục "
+"bộ\"."
 
 #: app/accounts/empty.py:81
 msgid "把登录保存下来，换号时不用重新登录；保存两个以上就可以按顺序轮流运行。只支持「本地客户端」运行方式。"
 msgstr ""
+"Lưu đăng nhập lại, khi đổi tài khoản không cần đăng nhập lại; lưu từ hai tài"
+" khoản trở lên là có thể chạy luân phiên theo thứ tự. Chỉ hỗ trợ cách chạy "
+"\"Client cục bộ\"."
 
 #: app/accounts/panel.py:115
 msgid "拖动调整顺序。一个账号失败后会记录原因并继续下一个账号，全部结束后合并发送一条通知。多账号只支持「本地客户端」运行方式。"
 msgstr ""
+"Kéo để đổi thứ tự. Một tài khoản thất bại sẽ ghi lại lý do rồi tiếp tục tài "
+"khoản tiếp theo, xong tất cả sẽ gộp lại gửi một thông báo. Nhiều tài khoản "
+"chỉ hỗ trợ cách chạy \"Client cục bộ\"."
 
 #: app/content/account_model.py:253
 msgid "多账号轮流仅支持 Windows 上的「本地客户端」运行方式，当前按单账号运行"
 msgstr ""
+"Luân phiên nhiều tài khoản chỉ hỗ trợ cách chạy \"Client cục bộ\" trên "
+"Windows, hiện đang chạy một tài khoản"
 
 #: app/tools_interface.py:135
 msgid "欢闹厨房"
-msgstr ""
+msgstr "Bustling Kitchen"
 
 #: app/tools_interface.py:136
 msgid "自动完成「剧场版绒绒号：欢闹厨房」：升级店铺、营业到终局，再到神的甜品店营业一轮。"
 msgstr ""
+"Tự động hoàn thành sự kiện \"Bustling Kitchen\": nâng cấp cửa hàng, kinh "
+"doanh đến cuối, rồi kinh doanh một lượt ở God's Dessert Shop."
 
 #: module/docs/catalog.py:19
 msgid "功能与设置详解"
-msgstr ""
+msgstr "Giải thích chức năng và cài đặt"
 
 #: module/search/setting_text.py:228
 msgid "按界面位置查找每个页面和设置的说明。"
-msgstr ""
+msgstr "Tra cứu giải thích từng trang và cài đặt theo vị trí trên giao diện."
 
 #: module/search/setting_text.py:190
 #: tasks/weekly/currency_wars_strategy.py:152
 msgid "那刻夏（A820）"
-msgstr ""
+msgstr "Anaxa (A820)"
 
 #: app/content/tasks/currencywars.py:56
 msgid "启用局内自动推荐攻略阵容"
-msgstr ""
+msgstr "Bật tự động dùng đội hình gợi ý trong trận"
 
 #: module/search/setting_text.py:83
 msgid "启用局内自动推荐攻略阵容，失败时回退到所选货币战争策略阵容"
 msgstr ""
+"Bật tự động dùng đội hình gợi ý trong trận, khi thất bại sẽ quay về đội hình"
+" chiến lược Chiến Tranh Tiền Tệ đã chọn"
 
 #: app/content/tasks/currencywars.py:58
 msgid "当自动读取推荐阵容失败时，会用你上面选的货币战争策略阵容"
 msgstr ""
+"Khi tự động đọc đội hình gợi ý thất bại, sẽ dùng đội hình chiến lược Chiến "
+"Tranh Tiền Tệ bạn chọn ở trên"
 
 #: app/components/window_sidebar.py:47
 msgid "展开侧边栏"
-msgstr ""
+msgstr "Mở rộng thanh bên"
 
 #: app/components/window_sidebar.py:47
 msgid "收起侧边栏"
-msgstr ""
+msgstr "Thu gọn thanh bên"
 
 #: app/content/special/unknowable.py:17
 msgid "玩法"
-msgstr ""
+msgstr "Chế độ chơi"
 
 #: app/content/special/unknowable.py:18
 msgid "分形档案可以选难题和次数；庸众集按顺序挑战六关，跳过已打勾的关卡"
 msgstr ""
+"Fractal Archive có thể chọn độ khó và số lần; Commonfolk Anthology khiêu "
+"chiến sáu ải theo thứ tự, bỏ qua các ải đã đánh dấu"
 
 #: app/content/special/unknowable.py:25
 msgid "演算倾向"
-msgstr ""
+msgstr "Khuynh hướng suy diễn"
 
 #: app/content/special/unknowable.py:26
 msgid "新开局时选择；继续已有对局时沿用那一局的倾向"
 msgstr ""
+"Chọn khi bắt đầu lượt mới; tiếp tục lượt đang dở thì giữ khuynh hướng của "
+"lượt đó"
 
 #: app/content/special/unknowable.py:33
 msgid "预设队伍"
-msgstr ""
+msgstr "Đội hình đặt sẵn"
 
 #: app/content/special/unknowable.py:34
 msgid "角色槽全空时下载这一队；已有角色就沿用当前编队"
 msgstr ""
+"Chỉ tải đội này khi tất cả ô nhân vật đều trống; đã có nhân vật thì giữ đội "
+"hình hiện tại"
 
 #: app/content/special/unknowable.py:44
 msgid "难题等级"
-msgstr ""
+msgstr "Cấp độ khó"
 
 #: app/content/special/unknowable.py:45
 msgid "没解锁时自动用已解锁的最高等级"
-msgstr ""
+msgstr "Chưa mở khóa thì tự dùng cấp cao nhất đã mở khóa"
 
 #: app/content/special/unknowable.py:51
 msgid "目标通关次数"
-msgstr ""
+msgstr "Số lần vượt ải mục tiêu"
 
 #: app/content/special/unknowable.py:52
 msgid "只算通关，战败和重开不计"
-msgstr ""
+msgstr "Chỉ tính lần vượt ải, thua và chơi lại không tính"
 
 #: app/content/special/unknowable.py:60
 msgid "挑战第四位面"
-msgstr ""
+msgstr "Khiêu chiến Vị Diện Thứ Tư"
 
 #: app/content/special/unknowable.py:61
 msgid "第三位面获胜后继续；额外轮次不够时正常结算退出"
 msgstr ""
+"Tiếp tục sau khi thắng Vị Diện Thứ Ba; hết lượt bổ sung thì kết toán và "
+"thoát bình thường"
 
 #: app/content/special/unknowable.py:67
 msgid "战败后继续下一轮"
-msgstr ""
+msgstr "Thua vẫn tiếp tục lượt sau"
 
 #: app/content/special/unknowable.py:68
 msgid "直到达到通关次数或总时限，不占用异常重开次数"
 msgstr ""
+"Cho đến khi đạt số lần vượt ải hoặc tổng thời gian giới hạn, không tính vào "
+"số lần chơi lại do lỗi"
 
 #: app/content/special/unknowable.py:75
 msgid "使用造物调试台"
-msgstr ""
+msgstr "Dùng Creation Workbench"
 
 #: app/content/special/unknowable.py:76
 msgid "改装权杖、合成和覆写组件，顺路推进「重整模型」累计目标"
 msgstr ""
+"Nâng cấp quyền trượng, hợp thành và ghi đè linh kiện, tiện thể đẩy tiến độ "
+"mục tiêu tích lũy \"Model Overhaul\""
 
 #: app/content/special/unknowable.py:82
 msgid "本次最多覆写几次"
-msgstr ""
+msgstr "Số lần ghi đè tối đa lần này"
 
 #: app/content/special/unknowable.py:83
 msgid "0 表示不覆写；会先留够后面改装权杖要用的碎片"
 msgstr ""
+"0 nghĩa là không ghi đè; sẽ giữ đủ mảnh cần cho việc nâng cấp quyền trượng "
+"về sau trước"
 
 #: app/content/special/unknowable.py:92
 msgid "总时限（分钟）"
-msgstr ""
+msgstr "Tổng thời gian giới hạn (phút)"
 
 #: app/content/special/unknowable.py:93
 msgid "「自动」：分形档案 120 分钟，庸众集 720 分钟"
-msgstr ""
+msgstr "\"Tự động\": Fractal Archive 120 phút, Commonfolk Anthology 720 phút"
 
 #: app/content/special/unknowable.py:101
 msgid "异常重开上限"
-msgstr ""
+msgstr "Giới hạn số lần chơi lại do lỗi"
 
 #: app/content/special/unknowable.py:102
 msgid "识别或操作出错、对局没法继续时，最多结算重开几次"
 msgstr ""
+"Khi nhận diện hoặc thao tác lỗi khiến lượt chơi không tiếp tục được, kết "
+"toán và chơi lại tối đa bao nhiêu lần"
 
 #: app/content/special_model.py:77
 msgid "庸众集 {done}/{total}"
-msgstr ""
+msgstr "Commonfolk Anthology {done}/{total}"
 
 #: app/content/special_model.py:81
 msgid "通关 {count} 次"
-msgstr ""
+msgstr "Vượt ải {count} lần"
 
 #: app/content/special_model.py:84
 msgid "难题 {level}"
-msgstr ""
+msgstr "Độ khó {level}"
 
 #: app/content/special_model.py:144
 msgid "只能在 Windows 上用本地客户端运行"
-msgstr ""
+msgstr "Chỉ chạy được bằng client cục bộ trên Windows"
 
 #: app/content/special_model.py:146
 msgid "运行方式：本地客户端"
-msgstr ""
+msgstr "Cách chạy: Client cục bộ"
 
 #: app/content/special_model.py:149
 msgid "运行方式：{name}，需要本地客户端"
-msgstr ""
+msgstr "Cách chạy: {name}, cần client cục bộ"
 
 #: app/content/special_model.py:151
 msgid "运行方式需要改成本地客户端"
-msgstr ""
+msgstr "Cần đổi cách chạy sang client cục bộ"
 
 #: app/content/special_model.py:154
 msgid "游戏界面：触屏模式，需要电脑版界面"
-msgstr ""
+msgstr "Giao diện game: chế độ cảm ứng, cần giao diện bản PC"
 
 #: app/content/special_model.py:156
 msgid "游戏界面：电脑版"
-msgstr ""
+msgstr "Giao diện game: bản PC"
 
 #: app/content/special_model.py:219
 msgid "已领完 · {date}"
-msgstr ""
+msgstr "Đã nhận hết · {date}"
 
 #: app/content/special_model.py:224
 msgid "上次 {date}"
-msgstr ""
+msgstr "Lần trước {date}"
 
 #: app/content/special_model.py:227
 msgid "还剩 {days} 天"
-msgstr ""
+msgstr "Còn {days} ngày"
 
 #: app/content/special_model.py:227
 msgid "今天结束"
-msgstr ""
+msgstr "Kết thúc hôm nay"
 
 #: app/main_window.py:829
 msgid "专项任务"
-msgstr ""
+msgstr "Nhiệm vụ chuyên đề"
 
 #: app/overview/shortcut_dialog.py:30
 msgid "权杖"
-msgstr ""
+msgstr "Quyền trượng"
 
 #: app/pages/special.py:58
 msgid "运行前须知"
-msgstr ""
+msgstr "Lưu ý trước khi chạy"
 
 #: app/pages/special.py:157
 msgid "限时"
-msgstr ""
+msgstr "Có thời hạn"
 
 #: app/pages/special.py:226
 msgid "筛选"
-msgstr ""
+msgstr "Lọc"
 
 #: app/pages/special.py:240
 msgid "已领完 · 已结束"
-msgstr ""
+msgstr "Đã nhận hết · Đã kết thúc"
 
 #: app/pages/special.py:276
 msgid "{count} 项"
-msgstr ""
+msgstr "{count} mục"
 
 #: app/pages/special.py:351
 msgid "标为已领完"
-msgstr ""
+msgstr "Đánh dấu đã nhận hết"
 
 #: app/pages/special.py:434
 msgid "限时 · {date} 截止"
-msgstr ""
+msgstr "Có thời hạn · hết hạn {date}"
 
 #: app/pages/special.py:437
 msgid "常驻"
-msgstr ""
+msgstr "Thường trực"
 
 #: app/pages/special.py:440
 msgid "还没运行过"
-msgstr ""
+msgstr "Chưa chạy lần nào"
 
 #: app/pages/special.py:443
 msgid "恢复到进行中"
-msgstr ""
+msgstr "Khôi phục về đang tiến hành"
 
 #: app/pages/special.py:452
 msgid "已标为已领完"
-msgstr ""
+msgstr "Đã đánh dấu đã nhận hết"
 
 #: app/pages/special.py:452
 msgid "它收到了列表最下面，想再运行时点开就行"
 msgstr ""
+"Mục này đã được chuyển xuống cuối danh sách, muốn chạy lại thì cứ mở ra"
 
 #: app/pages/special.py:479
 msgid "奖励都领完了"
-msgstr ""
+msgstr "Đã nhận hết phần thưởng"
 
 #: app/pages/special.py:481
 msgid "新的专项任务上线后会出现在这里；已领完的在左边，随时能再跑一次。"
 msgstr ""
+"Nhiệm vụ chuyên đề mới ra mắt sẽ hiện ở đây; mục đã nhận hết nằm bên trái, "
+"có thể chạy lại bất cứ lúc nào."
 
 #: app/special_interface.py:84
 msgid "去设置运行方式"
-msgstr ""
+msgstr "Đi cài đặt cách chạy"
 
 #: app/special_interface.py:84
 msgid "完整说明"
-msgstr ""
+msgstr "Hướng dẫn đầy đủ"
 
 #: module/search/__init__.py:148
 msgid "还没领完"
-msgstr ""
+msgstr "Chưa nhận hết"
 
 #: module/special_catalog.py:53
 msgid "推荐1号位放少女体型远程普攻角色"
-msgstr ""
+msgstr "Khuyên đặt nhân vật dáng thiếu nữ đánh thường tầm xa ở vị trí 1"
 
 #: app/content/special_model.py:17
 msgid "上次完成"
-msgstr ""
+msgstr "Lần trước đã hoàn thành"
 
 #: app/content/special_model.py:17
 msgid "上次已停止"
-msgstr ""
+msgstr "Lần trước đã dừng"
 
 #: app/content/special_model.py:17
 msgid "上次没完成"
-msgstr ""
+msgstr "Lần trước chưa hoàn thành"
 
 #: utils/tasks.py:15
 msgid "不可知域中途接管"
-msgstr ""
+msgstr "Tiếp quản giữa chừng Unknowable Domain"
 
 #: module/search/setting_text.py:192
 msgid "击破"
-msgstr ""
+msgstr "Phá vỡ"
 
 #: module/search/setting_text.py:192
 msgid "分形档案"
-msgstr ""
+msgstr "Fractal Archive"
 
 #: app/content/special_model.py:28
 msgid "到了总时限，对局已保留"
-msgstr ""
+msgstr "Đã đến tổng thời gian giới hạn, lượt chơi đã được giữ lại"
 
 #: module/search/setting_text.py:3
 msgid "奖励领完后标记，任务会收到列表最下面"
 msgstr ""
+"Đánh dấu sau khi nhận hết phần thưởng, nhiệm vụ sẽ được chuyển xuống cuối "
+"danh sách"
 
 #: app/content/special_model.py:17
 msgid "已结束"
-msgstr ""
+msgstr "Đã kết thúc"
 
 #: app/content/special_model.py:17
 msgid "已领完"
-msgstr ""
+msgstr "Đã nhận hết"
 
 #: module/search/setting_text.py:192
 msgid "庸众集"
-msgstr ""
+msgstr "Commonfolk Anthology"
 
 #: app/special_interface.py:26
 msgid "庸众集按顺序挑战六关、跳过已打勾的关卡；难题、次数等设置只对分形档案生效。"
 msgstr ""
+"Commonfolk Anthology khiêu chiến sáu ải theo thứ tự, bỏ qua các ải đã đánh "
+"dấu; các cài đặt như độ khó, số lần chỉ có hiệu lực với Fractal Archive."
 
 #: module/special_catalog.py:53
 msgid "庸众集要先在游戏里完成「混沌涟漪」剧情"
 msgstr ""
+"Commonfolk Anthology yêu cầu hoàn thành cốt truyện \"Chaos Ripple\" trong "
+"game trước"
 
 #: app/content/special_model.py:28
 msgid "开发模式下已停住，对局已保留"
-msgstr ""
+msgstr "Đã dừng lại ở chế độ nhà phát triển, lượt chơi đã được giữ lại"
 
 #: app/content/special_model.py:17
 msgid "当前不支持"
-msgstr ""
+msgstr "Hiện không hỗ trợ"
 
 #: app/content/special_model.py:26
 msgid "当前运行方式不支持"
-msgstr ""
+msgstr "Cách chạy hiện tại không hỗ trợ"
 
 #: module/search/setting_text.py:192
 msgid "持续伤害"
-msgstr ""
+msgstr "Sát thương duy trì (DoT)"
 
 #: module/special_catalog.py:53
 msgid "按设置运行"
-msgstr ""
+msgstr "Chạy theo cài đặt"
 
 #: module/content_pages.py:119
 msgid "时限与恢复"
-msgstr ""
+msgstr "Thời gian giới hạn và khôi phục"
 
 #: app/content/special_model.py:17
 msgid "未运行"
-msgstr ""
+msgstr "Chưa chạy"
 
 #: utils/tasks.py:15
 msgid "模拟宇宙·不可知域"
-msgstr ""
+msgstr "Vũ Trụ Mô Phỏng: Unknowable Domain"
 
 #: app/content/special_model.py:35
 msgid "没有完成"
-msgstr ""
+msgstr "Chưa hoàn thành"
 
 #: app/content/special_model.py:28
 msgid "没能继续，对局已保留"
-msgstr ""
+msgstr "Không thể tiếp tục, lượt chơi đã được giữ lại"
 
 #: module/special_catalog.py:53
 msgid "游戏语言用简体中文"
-msgstr ""
+msgstr "Đặt ngôn ngữ game là Tiếng Trung giản thể"
 
 #: module/content_pages.py:117
 msgid "玩法与队伍"
-msgstr ""
+msgstr "Chế độ chơi và đội hình"
 
 #: module/special_catalog.py:53
 msgid "用权杖构筑挑战分形档案和庸众集，领取一次性奖励。"
 msgstr ""
+"Xây dựng đội hình quanh quyền trượng để khiêu chiến Fractal Archive và "
+"Commonfolk Anthology, nhận phần thưởng một lần."
 
 #: module/search/setting_text.py:192
 msgid "终结技"
-msgstr ""
+msgstr "Tuyệt kỹ"
 
 #: app/content/special_model.py:28
 msgid "要先在游戏里完成「混沌涟漪」"
-msgstr ""
+msgstr "Cần hoàn thành \"Chaos Ripple\" trong game trước"
 
 #: module/search/setting_text.py:232
 msgid "运行限时活动和一次性玩法，奖励领完就不用再开。"
 msgstr ""
+"Chạy sự kiện có thời hạn và chế độ chơi một lần, nhận hết phần thưởng rồi "
+"thì không cần mở nữa."
 
 #: module/search/setting_text.py:192
 msgid "追加攻击"
-msgstr ""
+msgstr "Đánh theo sau"
 
 #: app/special_interface.py:23
 msgid "限时活动和新玩法，奖励领完就不用再开。不加入完整运行，需要时单独运行。"
 msgstr ""
+"Sự kiện có thời hạn và chế độ chơi mới, nhận hết phần thưởng rồi thì không "
+"cần mở nữa. Không thuộc Chạy toàn bộ, chạy riêng khi cần."
 
 #: module/content_pages.py:116
 msgid "领奖进度"
-msgstr ""
+msgstr "Tiến độ nhận thưởng"
 
 #: app/content/special/unknowable.py:68
 msgid "直到达到通关次数，不占用异常重开次数；每局重新计时"
 msgstr ""
+"Cho đến khi đạt số lần vượt ải, không tính vào số lần chơi lại do lỗi; mỗi "
+"lượt tính giờ lại từ đầu"
 
 #: app/content/special/unknowable.py:92
 msgid "单局时限"
-msgstr ""
+msgstr "Thời gian giới hạn mỗi lượt"
 
 #: app/content/special/unknowable.py:93
 msgid "每局挑战的分钟数，0 表示不限时"
-msgstr ""
+msgstr "Số phút khiêu chiến mỗi lượt, 0 nghĩa là không giới hạn"
 
 #: app/content/tasks/currencywars.py:57
 msgid "启用局内自动推荐攻略阵容"
-msgstr ""
+msgstr "Bật tự động dùng đội hình gợi ý trong trận"
 
 #: app/content/tasks/currencywars.py:58
 msgid "当读取自动推荐阵容失败时，会用你上面选的货币战争策略阵容"
 msgstr ""
+"Khi đọc đội hình gợi ý tự động thất bại, sẽ dùng đội hình chiến lược Chiến "
+"Tranh Tiền Tệ bạn chọn ở trên"
 
 #: module/automation/background_input.py:965
 msgid "转视角需临时切换游戏到前台"
-msgstr ""
+msgstr "Xoay góc nhìn cần tạm đưa game lên trước"
 
 #: app/content/special_model.py:28
 msgid "到了单局时限，对局已保留"
-msgstr ""
+msgstr "Đã đến thời gian giới hạn mỗi lượt, lượt chơi đã được giữ lại"
 
 #: module/search/setting_text.py:3
 msgid "启用局内自动推荐攻略阵容，失败时回退到所选货币战争策略阵容"
 msgstr ""
+"Bật tự động dùng đội hình gợi ý trong trận, khi thất bại sẽ quay về đội hình"
+" chiến lược Chiến Tranh Tiền Tệ đã chọn"
 
 #: module/special_catalog.py:72
 msgid "先进入游戏，停在大世界、活动札记或厨房里"
 msgstr ""
+"Vào game trước, dừng ở thế giới lớn, trang ghi chép sự kiện hoặc trong bếp"
 
 #: module/overview/plan.py:19
 msgid "收尾领奖"
-msgstr ""
+msgstr "Nhận thưởng kết thúc"
 
 #: module/accounts/differences.py:93
 msgid "默认顺序"
-msgstr ""
+msgstr "Thứ tự mặc định"
 
 #: module/accounts/differences.py:100
 msgid "完整运行顺序"
-msgstr ""
+msgstr "Thứ tự Chạy toàn bộ"
 
 #: app/overview/order_dialog.py:26
 msgid "调整完整运行顺序"
-msgstr ""
+msgstr "Điều chỉnh thứ tự Chạy toàn bộ"
 
 #: app/overview/order_dialog.py:27
 msgid ""
 "日常准备里的几项互相依赖，只能整组移动，每日实训要排在它后面。每日实训或日常领奖排到其他任务前面时，完整运行最后会再领一次实训和无名勋礼奖励。"
 msgstr ""
+"Các mục trong chuẩn bị hằng ngày phụ thuộc lẫn nhau, chỉ có thể di chuyển cả"
+" nhóm, Huấn luyện hằng ngày phải xếp sau nhóm này. Khi Huấn luyện hằng ngày "
+"hoặc nhận thưởng hằng ngày được xếp trước các nhiệm vụ khác, cuối Chạy toàn "
+"bộ sẽ nhận lại phần thưởng Huấn luyện và Huân Chương Vô Danh một lần nữa."
 
 #: module/overview/order.py:58
 msgid "完整运行顺序已在其他窗口修改，请重新打开调整。"
 msgstr ""
+"Thứ tự Chạy toàn bộ đã bị sửa ở cửa sổ khác, vui lòng mở lại để điều chỉnh."
 
 #: module/overview/plan.py:19
 msgid "货币战争积分奖励"
-msgstr ""
+msgstr "Phần thưởng điểm Chiến Tranh Tiền Tệ"
 
 #: module/game/adb.py:397
 msgid "Android 设备未安装 {game}"
-msgstr ""
+msgstr "Thiết bị Android chưa cài {game}"
 
 #: module/game/adb.py:399
 msgid "启动云·星穹铁道 App 需要新版设备端服务，请更新 adb_service_jar"
 msgstr ""
+"Khởi động app Cloud Star Rail cần dịch vụ thiết bị phiên bản mới, vui lòng "
+"cập nhật adb_service_jar"
 
 #: module/game/adb_cloud.py:93
 msgid "云 App 页面持续未响应，已停止本次启动，请检查设备上的云游戏提示"
 msgstr ""
+"Trang app Cloud liên tục không phản hồi, đã dừng lần khởi động này, vui lòng"
+" kiểm tra thông báo game đám mây trên thiết bị"
 
 #: module/game/adb_cloud.py:139
 msgid "云 App 需要登录或安全验证，本次任务已中断，请先在设备上完成登录"
 msgstr ""
+"App Cloud yêu cầu đăng nhập hoặc xác minh bảo mật, nhiệm vụ lần này đã bị "
+"gián đoạn, vui lòng hoàn tất đăng nhập trên thiết bị trước"
 
 #: module/game/adb_cloud.py:146
 msgid "云 App 要求使用星云币时长，当前未允许付费时长，本次任务已中断"
 msgstr ""
+"App Cloud yêu cầu dùng thời lượng Nebula Coin, hiện chưa cho phép thời lượng"
+" trả phí, nhiệm vụ lần này đã bị gián đoạn"
 
 #: module/game/adb_cloud.py:152
 msgid "云 App 可用时长不足，本次任务已中断，请在云·星穹铁道 App 中检查剩余时长"
 msgstr ""
+"App Cloud không đủ thời lượng, nhiệm vụ lần này đã bị gián đoạn, vui lòng "
+"kiểm tra thời lượng còn lại trong app Cloud Star Rail"
 
 #: module/game/adb_cloud.py:188
 msgid "cloud_game_max_queue_time 必须是有限的非负分钟数"
-msgstr ""
+msgstr "cloud_game_max_queue_time phải là số phút hữu hạn, không âm"
 
 #: module/game/adb_cloud.py:225
 msgid "暂时无法确认云 App 的免费时长，本次启动已中断，请检查云游戏大厅"
 msgstr ""
+"Tạm thời không xác nhận được thời lượng miễn phí của app Cloud, lần khởi "
+"động này đã bị gián đoạn, vui lòng kiểm tra sảnh game đám mây"
 
 #: module/game/adb_cloud.py:229
 msgid "云 App 的免费时长已用完；允许使用星云币时长时，请设置 cloud_game_use_paid_time: true"
 msgstr ""
+"Thời lượng miễn phí của app Cloud đã hết; nếu cho phép dùng thời lượng "
+"Nebula Coin, vui lòng đặt cloud_game_use_paid_time: true"
 
 #: module/game/adb_cloud.py:231
 msgid "云 App 的免费时长和星云币时长均已用完，本次任务已中断"
 msgstr ""
+"Thời lượng miễn phí và thời lượng Nebula Coin của app Cloud đều đã hết, "
+"nhiệm vụ lần này đã bị gián đoạn"
 
 #: module/game/adb_cloud.py:238
 msgid "云 App 排队超时，本次任务已中断，已保留当前排队现场"
 msgstr ""
+"App Cloud xếp hàng quá thời gian, nhiệm vụ lần này đã bị gián đoạn, đã giữ "
+"nguyên trạng thái xếp hàng hiện tại"
 
 #: module/game/adb_cloud.py:239
 msgid "云 App 启动超时，本次任务已中断，请在设备上检查登录、网络或云游戏提示"
 msgstr ""
+"App Cloud khởi động quá thời gian, nhiệm vụ lần này đã bị gián đoạn, vui "
+"lòng kiểm tra đăng nhập, mạng hoặc thông báo game đám mây trên thiết bị"
 
 #: module/game/adb_transport.py:56
 msgid ""
 "adb_game_client 必须为 cn（国服原生 App）、bilibili（B 服原生 App）、global（国际服原生 App）或 "
 "cloud（国服云·星穹铁道 App）"
 msgstr ""
+"adb_game_client phải là cn (app gốc server Trung Quốc), bilibili (app gốc "
+"server Bilibili), global (app gốc server quốc tế) hoặc cloud (app Cloud Star"
+" Rail server Trung Quốc)"
 
 #: app/card/adb_setting_cards.py:461
 msgid "选设备上安装的那一个。云·星穹铁道不用下载游戏，但可能要排队，会用掉云游戏时长"
 msgstr ""
+"Chọn bản đã cài trên thiết bị. Cloud Star Rail không cần tải game, nhưng có "
+"thể phải xếp hàng và sẽ tốn thời lượng game đám mây"
 
 #: app/card/adb_setting_cards.py:464
 msgid "{name}（暂不支持）"
-msgstr ""
+msgstr "{name} (tạm chưa hỗ trợ)"
 
 #: app/content/settings/run_mode.py:155
 msgid "允许使用移动数据"
-msgstr ""
+msgstr "Cho phép dùng dữ liệu di động"
 
 #: app/content/settings/run_mode.py:156
 msgid "设备没连 Wi-Fi 时，云·星穹铁道会提示正在用流量。关闭时小助手会停止本次任务，打开后继续用流量玩"
 msgstr ""
+"Khi thiết bị không kết nối Wi-Fi, Cloud Star Rail sẽ báo đang dùng dữ liệu "
+"di động. Khi tắt, trợ lý sẽ dừng nhiệm vụ lần này; khi bật sẽ tiếp tục chơi "
+"bằng dữ liệu di động"
 
 #: app/setup/steps.py:407
 msgid "请先在设备上安装上面选的游戏，并手动登录一次"
 msgstr ""
+"Vui lòng cài game đã chọn ở trên vào thiết bị và đăng nhập thủ công một lần "
+"trước"
 
 #: app/tools/adb_service.py:254
 msgid "在设备上安装{game}，并先手动登录一次账号。"
 msgstr ""
+"Cài {game} trên thiết bị và đăng nhập tài khoản thủ công một lần trước."
 
 #: app/tools/adb_service.py:285
 msgid "请在“游戏客户端”里重新选择设备上安装的游戏。"
-msgstr ""
+msgstr "Vui lòng chọn lại game đã cài trên thiết bị ở mục \"Client game\"."
 
 #: app/tools/adb_service.py:286
 msgid "云·星穹铁道的可用时长不够了。等有新的免费时长后再运行；有星云币时长又想用的话，在本页“云·星穹铁道”里打开“使用付费时长”。"
 msgstr ""
+"Cloud Star Rail không còn đủ thời lượng. Đợi có thời lượng miễn phí mới rồi "
+"chạy lại; nếu có thời lượng Nebula Coin và muốn dùng, hãy bật \"Dùng thời "
+"lượng trả phí\" ở mục \"Cloud Star Rail\" trên trang này."
 
 #: app/tools/adb_service.py:288
 msgid "云·星穹铁道要求用星云币时长才能进入游戏。确定要用的话，在本页“云·星穹铁道”里打开“使用付费时长”。"
 msgstr ""
+"Cloud Star Rail yêu cầu dùng thời lượng Nebula Coin mới vào được game. Nếu "
+"chắc chắn muốn dùng, hãy bật \"Dùng thời lượng trả phí\" ở mục \"Cloud Star "
+"Rail\" trên trang này."
 
 #: app/tools/adb_service.py:290
 msgid "在设备上打开云·星穹铁道，确认大厅能正常显示免费时长，然后重新运行。"
 msgstr ""
+"Mở Cloud Star Rail trên thiết bị, xác nhận sảnh hiển thị bình thường thời "
+"lượng miễn phí, rồi chạy lại."
 
 #: app/tools/adb_service.py:291
 msgid "排队超过了“最大排队等待时间”。可以错开高峰再运行，或在本页“云·星穹铁道”里调大这个时间。"
 msgstr ""
+"Xếp hàng quá \"Thời gian chờ xếp hàng tối đa\". Có thể chạy lại ngoài giờ "
+"cao điểm, hoặc tăng thời gian này ở mục \"Cloud Star Rail\" trên trang này."
 
 #: app/tools/adb_service.py:292
 msgid "在本页“云·星穹铁道”里重新设置“最大排队等待时间”。"
 msgstr ""
+"Đặt lại \"Thời gian chờ xếp hàng tối đa\" ở mục \"Cloud Star Rail\" trên "
+"trang này."
 
 #: app/tools/adb_service.py:293
 msgid "在设备上打开云·星穹铁道，看看是否需要登录、网络是否正常、有没有弹窗挡住，然后重新运行。"
 msgstr ""
+"Mở Cloud Star Rail trên thiết bị, xem có cần đăng nhập không, mạng có bình "
+"thường không, có cửa sổ bật lên che màn hình không, rồi chạy lại."
 
 #: app/tools/adb_service.py:294
 msgid "云·星穹铁道的页面一直没有响应点按。在设备上打开它，关掉弹窗后重新运行。"
 msgstr ""
+"Trang Cloud Star Rail liên tục không phản hồi thao tác chạm. Mở nó trên "
+"thiết bị, đóng các cửa sổ bật lên rồi chạy lại."
 
 #: app/tools/adb_service.py:295
 msgid "让设备连上 Wi-Fi 后重新运行。确定要用流量的话，在本页“云·星穹铁道”里打开“允许使用移动数据”。"
 msgstr ""
+"Kết nối thiết bị với Wi-Fi rồi chạy lại. Nếu chắc chắn muốn dùng dữ liệu di "
+"động, hãy bật \"Cho phép dùng dữ liệu di động\" ở mục \"Cloud Star Rail\" "
+"trên trang này."
 
 #: app/tools/adb_service.py:445
 msgid "已安装{game}"
-msgstr ""
+msgstr "Đã cài {game}"
 
 #: app/tools/adb_service.py:448
 msgid "设备上装的是{game}，可以在上方“游戏客户端”里改选。"
 msgstr ""
+"Thiết bị đang cài {game}, có thể chọn lại ở mục \"Client game\" phía trên."
 
 #: app/tools/adb_service.py:450
 msgid "设备上没有安装{game}"
-msgstr ""
+msgstr "Thiết bị chưa cài {game}"
 
 #: module/game/adb_cloud.py:191
 msgid "云 App 提示正在使用移动数据，当前设置不允许用流量玩云游戏，本次任务已中断。连上 Wi-Fi 后重试，或在设置里打开「允许使用移动数据」"
 msgstr ""
+"App Cloud báo đang dùng dữ liệu di động, cài đặt hiện tại không cho phép "
+"chơi game đám mây bằng dữ liệu di động, nhiệm vụ lần này đã bị gián đoạn. "
+"Kết nối Wi-Fi rồi thử lại, hoặc bật \"Cho phép dùng dữ liệu di động\" trong "
+"cài đặt"
 
 #: module/game/adb_cloud.py:261
 msgid "云 App 的免费时长已用完。要用星云币时长继续，请在设置里打开「使用付费时长」"
 msgstr ""
+"Thời lượng miễn phí của app Cloud đã hết. Muốn tiếp tục bằng thời lượng "
+"Nebula Coin, vui lòng bật \"Dùng thời lượng trả phí\" trong cài đặt"
 
 #: module/game/adb_cloud.py:270
 msgid "云 App 排队超时，本次任务已中断"
-msgstr ""
+msgstr "App Cloud xếp hàng quá thời gian, nhiệm vụ lần này đã bị gián đoạn"
 
 #: module/search/setting_text.py:195
 msgid "B 服"
-msgstr ""
+msgstr "Server Bilibili"
 
 #: module/game_clients.py:42
 msgid "《云·星穹铁道》"
-msgstr ""
+msgstr "Cloud Star Rail"
 
 #: module/game_clients.py:46
 msgid "《崩坏：星穹铁道》B 服"
-msgstr ""
+msgstr "Honkai: Star Rail (server Bilibili)"
 
 #: module/game_clients.py:47
 msgid "《崩坏：星穹铁道》国际服"
-msgstr ""
+msgstr "Honkai: Star Rail (server quốc tế)"
 
 #: module/game_clients.py:40
 msgid "《崩坏：星穹铁道》官服"
-msgstr ""
+msgstr "Honkai: Star Rail (server chính thức Trung Quốc)"
 
 #: module/search/setting_text.py:195
 msgid "官服"
-msgstr ""
+msgstr "Server chính thức"
 
 #: module/notification/results.py:12
 msgid "Windows 通知身份注册失败，请检查安装文件及开始菜单的访问权限"
 msgstr ""
+"Đăng ký danh tính thông báo Windows thất bại, vui lòng kiểm tra tệp cài đặt "
+"và quyền truy cập menu Start"
 
 #: module/notification/results.py:12
 msgid "此应用的 Windows 通知已关闭，请在系统通知设置中打开「三月七小助手」"
 msgstr ""
+"Thông báo Windows của ứng dụng này đã bị tắt, vui lòng bật \"三月七小助手\" trong "
+"cài đặt thông báo của hệ thống"
 
 #: module/notification/results.py:12
 msgid "Windows 通知已关闭，请在系统通知设置中打开通知"
 msgstr ""
+"Thông báo Windows đã bị tắt, vui lòng bật thông báo trong cài đặt thông báo "
+"của hệ thống"
 
 #: module/notification/results.py:12
 msgid "Windows 通知被系统策略禁用，请联系系统管理员"
 msgstr ""
+"Thông báo Windows bị chính sách hệ thống vô hiệu hóa, vui lòng liên hệ quản "
+"trị viên hệ thống"
 
 #: module/notification/results.py:12
 msgid "Windows 未识别小助手的通知身份，请重新启动小助手后重试"
 msgstr ""
+"Windows không nhận diện được danh tính thông báo của trợ lý, vui lòng khởi "
+"động lại trợ lý rồi thử lại"
 
 #: module/notification/results.py:12
 msgid "当前系统不支持 Windows 原生通知"
-msgstr ""
+msgstr "Hệ thống hiện tại không hỗ trợ thông báo gốc của Windows"
 
 #: module/notification/results.py:12
 msgid "Windows 未能发送通知，请重启小助手后重试"
 msgstr ""
+"Windows không gửi được thông báo, vui lòng khởi động lại trợ lý rồi thử lại"
 
 #: module/notification/results.py:25
 msgid "Windows 阻止了此通知，请检查系统通知设置中的通知开关"
 msgstr ""
+"Windows đã chặn thông báo này, vui lòng kiểm tra công tắc thông báo trong "
+"cài đặt thông báo của hệ thống"
 
 #: app/tools/adb_service.py:296
 msgid ""
 "运行过程中触发了云·星穹铁道的悬浮球，弹出的菜单遮挡了游戏界面。请先在设备上手动打开云·星穹铁道，将悬浮球移动到不遮挡任何按钮位置的区域后再重新运行。"
 msgstr ""
+"Trong lúc chạy đã chạm vào bóng nổi của Cloud Star Rail, menu bật ra che mất"
+" giao diện game. Vui lòng mở Cloud Star Rail thủ công trên thiết bị, kéo "
+"bóng nổi tới vùng không che bất kỳ nút nào rồi chạy lại."
 
 #: module/game/adb_cloud.py:41
 msgid "检测到云·星穹铁道悬浮球被触发并遮挡游戏界面，本次任务已中断。请先在云·星穹铁道中手动将悬浮球移动到不遮挡任何按钮的位置后再重试"
 msgstr ""
+"Phát hiện bóng nổi của Cloud Star Rail bị chạm và che giao diện game, nhiệm "
+"vụ lần này đã bị gián đoạn. Vui lòng kéo bóng nổi trong Cloud Star Rail tới "
+"vị trí không che bất kỳ nút nào rồi thử lại"
 
 #: app/tools/adb_service.py:305
 msgid ""
 "系统拒绝了触摸注入。小米、红米手机请在开发者选项里打开“USB 调试（安全设置）”，OPPO、一加、真我手机请打开“禁止权限监控”（新版 ColorOS"
 " 可能叫“禁用系统优化”），其他品牌请打开名称相近的开关，然后重新插拔数据线。"
 msgstr ""
+"Hệ thống đã từ chối giả lập chạm. Điện thoại Xiaomi, Redmi vui lòng bật \"Gỡ"
+" lỗi USB (Cài đặt bảo mật)\" trong Tùy chọn nhà phát triển; điện thoại OPPO,"
+" OnePlus, realme vui lòng bật \"Tắt giám sát quyền\" (ColorOS mới có thể gọi"
+" là \"Tắt tối ưu hóa hệ thống\"); hãng khác vui lòng bật công tắc có tên "
+"tương tự, rồi rút cắm lại cáp dữ liệu."
 
 #: app/tools/adb_service.py:308
 msgid ""
 "多次点按标题界面仍无响应。请先确认游戏里没有弹窗挡住画面；若画面正常却点不动，请在开发者选项里打开对应品牌的模拟点击/权限开关（如 "
 "OPPO、一加、真我的“禁止权限监控”或“禁用系统优化”，小米、红米的“USB 调试（安全设置）”），再重新连接重试。"
 msgstr ""
+"Chạm nhiều lần vào màn hình tiêu đề vẫn không phản hồi. Vui lòng kiểm tra "
+"trong game không có cửa sổ bật lên che màn hình; nếu màn hình bình thường mà"
+" chạm không được, vui lòng bật công tắc giả lập chạm/quyền tương ứng của "
+"hãng trong Tùy chọn nhà phát triển (như \"Tắt giám sát quyền\" hoặc \"Tắt "
+"tối ưu hóa hệ thống\" của OPPO, OnePlus, realme, \"Gỡ lỗi USB (Cài đặt bảo "
+"mật)\" của Xiaomi, Redmi), rồi kết nối lại và thử lại."
 
 #: module/game/adb.py:347
 msgid "Android 拒绝触摸注入，请检查开发者选项中的「USB 调试（安全设置）」「禁止权限监控」等模拟点击相关开关是否开启"
 msgstr ""
+"Android từ chối giả lập chạm, vui lòng kiểm tra các công tắc liên quan đến "
+"giả lập chạm như \"Gỡ lỗi USB (Cài đặt bảo mật)\", \"Tắt giám sát quyền\" "
+"trong Tùy chọn nhà phát triển đã bật chưa"
 
 #: module/game/adb.py:628
 msgid "设备反复熄屏，自动唤醒已熔断，请点亮屏幕并检查息屏设置后重试"
 msgstr ""
+"Thiết bị tắt màn hình nhiều lần, đã ngắt tự động đánh thức, vui lòng bật "
+"sáng màn hình và kiểm tra cài đặt tắt màn hình rồi thử lại"
 
 #: module/game/adb.py:632
 msgid "设备已息屏，自动唤醒超出操作时限"
 msgstr ""
+"Thiết bị đã tắt màn hình, tự động đánh thức vượt quá thời gian thao tác"
 
 #: module/game/adb.py:640
 msgid "设备已息屏且自动唤醒失败，请点亮屏幕后重试"
 msgstr ""
+"Thiết bị đã tắt màn hình và tự động đánh thức thất bại, vui lòng bật sáng "
+"màn hình rồi thử lại"
 
 #: module/game/adb.py:655
 msgid "设备已点亮但仍处于锁屏界面，请解锁后重试"
 msgstr ""
+"Thiết bị đã sáng màn hình nhưng vẫn ở màn hình khóa, vui lòng mở khóa rồi "
+"thử lại"
 
 #: module/game/adb_ready.py:161
 msgid ""
 "已连续多次点按标题界面仍无响应，请检查游戏是否有弹窗挡住画面，或检查设备是否拦截了模拟点按（如 OPPO / 一加 / "
 "真我「禁止权限监控」、小米「USB 调试（安全设置）」）"
 msgstr ""
+"Đã chạm liên tục nhiều lần vào màn hình tiêu đề vẫn không phản hồi, vui lòng"
+" kiểm tra game có cửa sổ bật lên che màn hình không, hoặc thiết bị có chặn "
+"giả lập chạm không (như \"Tắt giám sát quyền\" của OPPO / OnePlus / realme, "
+"\"Gỡ lỗi USB (Cài đặt bảo mật)\" của Xiaomi)"
 
 #: app/content/special_model.py:30
 msgid "要先在游戏里解锁「谁人的陵寝」"
-msgstr ""
+msgstr "Cần mở khóa \"Someone's Mausoleum\" trong game trước"
 
 #: app/tools/desktop_twin.py:855
 msgid "切换分身窗口（Alt+Tab）或显示桌面（Win+D）"
-msgstr ""
+msgstr "Chuyển cửa sổ phân thân (Alt+Tab) hoặc hiện màn hình nền (Win+D)"
 
 #: app/tools/desktop_twin.py:856
 msgid "切换窗口"
-msgstr ""
+msgstr "Chuyển cửa sổ"
 
 #: app/tools/desktop_twin.py:857
 msgid "显示桌面"
-msgstr ""
+msgstr "Hiện màn hình nền"
 
 #: app/tools/desktop_twin.py:1199
 msgid "无法向分身发送窗口切换快捷键"
-msgstr ""
+msgstr "Không thể gửi phím tắt chuyển cửa sổ tới phân thân"
 
 #: app/tools/desktop_twin.py:1206
 msgid "无法向分身发送显示桌面快捷键"
-msgstr ""
+msgstr "Không thể gửi phím tắt hiện màn hình nền tới phân thân"
 
 #: module/content_pages.py:93
 msgid "打哪个"
-msgstr ""
+msgstr "Đánh boss nào"
 
 #: module/settings_registry.py:112
 msgid "历战余响副本"
-msgstr ""
+msgstr "Phó bản Dư Âm Chiến Trận"
 
 #: app/card/comboboxsettingcard2.py:42
 msgid "每周 3 次奖励都打这个副本"
-msgstr ""
+msgstr "Cả 3 lượt thưởng mỗi tuần đều đánh phó bản này"
 
 #: app/card/comboboxsettingcard2.py:70
 msgid "已启用培养目标：培养目标里有历战余响时打它，没有时才打这个"
 msgstr ""
+"Đã bật mục tiêu bồi dưỡng: khi mục tiêu bồi dưỡng có Dư Âm Chiến Trận thì "
+"đánh nó, không có mới đánh phó bản này"
 
 #: app/card/comboboxsettingcard2.py:71
 msgid "已启用培养目标：培养目标里有历战余响时打它，没有时不打（这里还没选）"
 msgstr ""
+"Đã bật mục tiêu bồi dưỡng: khi mục tiêu bồi dưỡng có Dư Âm Chiến Trận thì "
+"đánh nó, không có thì không đánh (ở đây chưa chọn)"
 
 #: app/card/comboboxsettingcard2.py:73
 msgid "还没选副本，不会打历战余响"
-msgstr ""
+msgstr "Chưa chọn phó bản, sẽ không đánh Dư Âm Chiến Trận"
 
 #: app/card/messagebox_custom.py:832
 msgid "历战余响在「任务 › 历战余响」里选"
-msgstr ""
+msgstr "Chọn Dư Âm Chiến Trận ở \"Nhiệm vụ › Dư Âm Chiến Trận\""
 
 #: app/tools/adb_service.py:311
 msgid ""
 "检测到游戏已进入标题画面，但画面存在缩放或模糊导致无法识别按钮。请先彻底退出游戏后台，关闭系统省电模式、护眼模式、智能分辨率，以及手机自带游戏助手/游戏空间的分辨率调节、超分、低功耗画质选项（或将游戏移出游戏空间），再重新运行任务。"
 msgstr ""
+"Phát hiện game đã vào màn hình tiêu đề, nhưng hình ảnh bị co giãn hoặc mờ "
+"nên không nhận diện được nút. Vui lòng thoát hẳn game chạy nền, tắt chế độ "
+"tiết kiệm pin, chế độ bảo vệ mắt, độ phân giải thông minh của hệ thống, cùng"
+" các tùy chọn chỉnh độ phân giải, siêu phân giải, đồ họa tiết kiệm điện của "
+"trợ lý game/không gian game có sẵn trên điện thoại (hoặc đưa game ra khỏi "
+"không gian game), rồi chạy lại nhiệm vụ."
 
 #: module/game/adb_ready.py:386
 msgid ""
 "检测到游戏已进入标题画面，但后台画面存在缩放或模糊，导致无法识别「点击进入」。请彻底退出游戏后台后，关闭系统游戏助手/游戏空间的分辨率、超分、低功耗调节，以及省电模式、护眼模式或智能分辨率后再试"
 msgstr ""
+"Phát hiện game đã vào màn hình tiêu đề, nhưng hình ảnh nền bị co giãn hoặc "
+"mờ, không nhận diện được \"Nhấn để vào\". Vui lòng thoát hẳn game chạy nền, "
+"tắt các tùy chọn độ phân giải, siêu phân giải, tiết kiệm điện của trợ lý "
+"game/không gian game, cùng chế độ tiết kiệm pin, chế độ bảo vệ mắt hoặc độ "
+"phân giải thông minh rồi thử lại"
 
 #: module/game/adb.py:250
 msgid "检测到游戏切回手机主屏后跨屏重启，运行期间请不要直接从桌面打开游戏，可在小助手内查看画面"
 msgstr ""
+"Phát hiện game quay về màn hình chính của điện thoại rồi khởi động lại trên "
+"màn hình khác, trong lúc chạy đừng mở game trực tiếp từ màn hình chính, có "
+"thể xem hình ảnh trong trợ lý"
 
 #: module/game/adb_cloud.py:397
 msgid "检测到云游戏大厅排版异常，无法确认免费时长，本次启动已中断，请彻底关闭云·星穹铁道后重试"
 msgstr ""
+"Phát hiện bố cục sảnh game đám mây bất thường, không xác nhận được thời "
+"lượng miễn phí, lần khởi động này đã bị gián đoạn, vui lòng đóng hẳn Cloud "
+"Star Rail rồi thử lại"
 
 #: module/game/adb_frame_health.py:225
 msgid "游戏隐藏任务长期停留在其他屏幕，未能进入后台虚拟屏，请彻底关闭游戏后台后重试"
 msgstr ""
+"Tác vụ ẩn của game ở lại màn hình khác quá lâu, không vào được màn hình ảo "
+"chạy nền, vui lòng đóng hẳn game chạy nền rồi thử lại"
 
 #: module/game/adb_ready.py:519
 msgid "游戏持续提示登录网络异常（{detail}），已自动确认 {count} 次仍未恢复，请检查网络或代理设置后重试"
 msgstr ""
+"Game liên tục báo lỗi mạng khi đăng nhập ({detail}), đã tự xác nhận {count} "
+"lần vẫn chưa khôi phục, vui lòng kiểm tra mạng hoặc cài đặt proxy rồi thử "
+"lại"
 
 #: module/game/adb_ready.py:611
 msgid "系统弹出了应用分身选择页，导致无法自动进入游戏，请关闭星铁应用分身或确认默认打开方式后重试"
 msgstr ""
+"Hệ thống bật trang chọn ứng dụng nhân bản, khiến không tự vào game được, vui"
+" lòng tắt ứng dụng nhân bản của Star Rail hoặc chọn cách mở mặc định rồi thử"
+" lại"
 
 #: module/game/adb_ready.py:991
 msgid ""
 "小助手在后台运行时疑似被系统省电策略冻结（累计停顿约 {seconds} "
 "秒），导致未能在时限内完成启动。请将小助手电池策略设为「无限制」并允许后台高耗电，或在启动游戏期间保持小助手在前台"
 msgstr ""
+"Trợ lý có vẻ đã bị chính sách tiết kiệm pin của hệ thống đóng băng khi chạy "
+"nền (tổng cộng dừng khoảng {seconds} giây), khiến không khởi động xong trong"
+" thời hạn. Vui lòng đặt chế độ pin của trợ lý thành \"Không hạn chế\" và cho"
+" phép tiêu hao pin cao khi chạy nền, hoặc giữ trợ lý ở trước trong lúc khởi "
+"động game"
 
 #: module/game/adb_ready.py:1105
 msgid "游戏正在下载或校验更新资源，未能在时限内进入主界面，请待游戏更新完成后重试"
 msgstr ""
+"Game đang tải hoặc kiểm tra tài nguyên cập nhật, không vào được màn hình "
+"chính trong thời hạn, vui lòng đợi game cập nhật xong rồi thử lại"
 
 #: module/game/adb_sdk.py:193
 msgid "检测到游戏弹出登录或安全验证页面，需要手动处理，请在设备屏幕上完成登录后重试"
 msgstr ""
+"Phát hiện game bật trang đăng nhập hoặc xác minh bảo mật, cần xử lý thủ "
+"công, vui lòng hoàn tất đăng nhập trên màn hình thiết bị rồi thử lại"
 
 #: module/game/adb_sdk.py:203
 msgid "游戏自动登录界面长时间未完成，请在设备屏幕上检查登录状态后重试"
 msgstr ""
+"Màn hình tự động đăng nhập của game chưa xong trong thời gian dài, vui lòng "
+"kiểm tra trạng thái đăng nhập trên màn hình thiết bị rồi thử lại"
 
 #: module/game/adb_sdk.py:215
 msgid "游戏弹出未自动关闭的登录或系统窗口，请在设备屏幕上处理后重试"
 msgstr ""
+"Game bật cửa sổ đăng nhập hoặc cửa sổ hệ thống không tự đóng, vui lòng xử lý"
+" trên màn hình thiết bị rồi thử lại"
 
 #: app/run/report.py:46
 msgid "约 {count} 分钟"
-msgstr ""
+msgstr "khoảng {count} phút"
 
 #: app/run/report.py:46
 msgid "约 {count} 小时"
-msgstr ""
+msgstr "khoảng {count} giờ"
 
 #: app/run/report.py:54
 msgid "这次运行还没结束，结束后再上报。"
-msgstr ""
+msgstr "Lần chạy này chưa kết thúc, chờ xong rồi hãy báo cáo."
 
 #: app/run/report.py:56
 msgid "找不到这次运行的记录，可能已经被清理了。"
-msgstr ""
+msgstr "Không tìm thấy bản ghi của lần chạy này, có thể đã bị dọn dẹp."
 
 #: app/run/report.py:60
 msgid "整理日志和截图时出错（{reason}），可以先导出排查包，上传到 GitHub Issues。"
 msgstr ""
+"Lỗi khi sắp xếp nhật ký và ảnh chụp màn hình ({reason}), có thể xuất gói "
+"chẩn đoán trước rồi tải lên GitHub Issues."
 
 #: app/run/report.py:62
 msgid "没连上服务器，检查网络后再试。也可以先导出排查包，上传到 GitHub Issues。"
 msgstr ""
+"Không kết nối được máy chủ, kiểm tra mạng rồi thử lại. Cũng có thể xuất gói "
+"chẩn đoán trước rồi tải lên GitHub Issues."
 
 #: app/run/report.py:65
 msgid "上报次数到上限了，{wait}后再试。也可以先导出排查包，上传到 GitHub Issues。"
 msgstr ""
+"Đã đạt giới hạn số lần báo cáo, thử lại sau {wait}. Cũng có thể xuất gói "
+"chẩn đoán trước rồi tải lên GitHub Issues."
 
 #: app/run/report.py:66
 msgid "上报次数到上限了，晚点再试。也可以先导出排查包，上传到 GitHub Issues。"
 msgstr ""
+"Đã đạt giới hạn số lần báo cáo, thử lại sau. Cũng có thể xuất gói chẩn đoán "
+"trước rồi tải lên GitHub Issues."
 
 #: app/run/report.py:66
 msgid "点得太快了，过一分钟再试。"
-msgstr ""
+msgstr "Bấm nhanh quá, đợi một phút rồi thử lại."
 
 #: app/run/report.py:68
 msgid "电脑时间不准，打开系统设置里的「自动设置时间」后再试。"
 msgstr ""
+"Giờ trên máy tính không chính xác, bật \"Đặt giờ tự động\" trong cài đặt hệ "
+"thống rồi thử lại."
 
 #: app/run/report.py:72
 msgid "上报通道暂时关闭了，请先导出排查包，上传到 GitHub Issues。"
 msgstr ""
+"Kênh báo cáo tạm thời đã đóng, vui lòng xuất gói chẩn đoán trước rồi tải lên"
+" GitHub Issues."
 
 #: app/run/report.py:74
 msgid "上报身份校验没通过，请先导出排查包，上传到 GitHub Issues。"
 msgstr ""
+"Xác thực danh tính báo cáo không thành công, vui lòng xuất gói chẩn đoán "
+"trước rồi tải lên GitHub Issues."
 
 #: app/run/report.py:75
 msgid "上报失败（{reason}），稍后再试。也可以先导出排查包，上传到 GitHub Issues。"
 msgstr ""
+"Báo cáo thất bại ({reason}), thử lại sau. Cũng có thể xuất gói chẩn đoán "
+"trước rồi tải lên GitHub Issues."
 
 #: app/run/report.py:93
 msgid "小助手 {version}"
-msgstr ""
+msgstr "Trợ lý {version}"
 
 #: app/run/report.py:94
 msgid "读不到电脑信息"
-msgstr ""
+msgstr "Không đọc được thông tin máy tính"
 
 #: app/run/report.py:99
 msgid "编号已复制"
-msgstr ""
+msgstr "Đã sao chép mã"
 
 #: app/run/report.py:189
 msgid "已上报"
-msgstr ""
+msgstr "Đã báo cáo"
 
 #: app/run/report.py:189
 msgid "诊断编号 {code}"
-msgstr ""
+msgstr "Mã chẩn đoán {code}"
 
 #: app/run/report.py:191
 msgid "复制编号"
-msgstr ""
+msgstr "Sao chép mã"
 
 #: app/run/report.py:198
 msgid "上报没有完成"
-msgstr ""
+msgstr "Báo cáo chưa hoàn thành"
 
 #: app/run/report.py:209
 msgid "运行过一次任务后，就能把出错的那次发给开发者。"
 msgstr ""
+"Sau khi chạy nhiệm vụ một lần, có thể gửi lần bị lỗi cho nhà phát triển."
 
 #: app/run/report.py:261
 msgid "点开放大查看"
-msgstr ""
+msgstr "Bấm để phóng to"
 
 #: app/run/report.py:262
 msgid "出错时的游戏画面"
-msgstr ""
+msgstr "Hình ảnh game lúc xảy ra lỗi"
 
 #: app/run/report.py:376
 msgid "整张打码"
-msgstr ""
+msgstr "Làm mờ toàn bộ"
 
 #: app/run/report.py:387
 msgid "正在遮挡截图里的 UID…"
-msgstr ""
+msgstr "Đang che UID trong ảnh chụp màn hình…"
 
 #: app/run/report.py:400
 msgid "这次运行没有保存游戏画面"
-msgstr ""
+msgstr "Lần chạy này không lưu hình ảnh game"
 
 #: app/run/report.py:404
 msgid "出错时的游戏画面（{count} 张）"
-msgstr ""
+msgstr "Hình ảnh game lúc xảy ra lỗi ({count} ảnh)"
 
 #: app/run/report.py:410
 msgid "附带出错时的游戏画面"
-msgstr ""
+msgstr "Đính kèm hình ảnh game lúc xảy ra lỗi"
 
 #: app/run/report.py:414
 msgid "UID 和个人资料已遮挡，点图可以放大检查。"
 msgstr ""
+"UID và thông tin cá nhân đã được che, bấm vào ảnh để phóng to kiểm tra."
 
 #: app/run/report.py:414
 msgid "UID 和个人资料已遮挡，点图可以放大检查。有 {count} 张和登录有关或没能识别文字，整张打了码。"
 msgstr ""
+"UID và thông tin cá nhân đã được che, bấm vào ảnh để phóng to kiểm tra. Có "
+"{count} ảnh liên quan tới đăng nhập hoặc không nhận diện được chữ nên đã làm"
+" mờ toàn bộ."
 
 #: app/run/report.py:54
 msgid "这次运行"
-msgstr ""
+msgstr "Lần chạy này"
 
 #: app/run/report.py:189
 msgid "诊断编号"
-msgstr ""
+msgstr "Mã chẩn đoán"
 
 #: app/run/report.py:491
 msgid "如需反馈，带上这个编号，我们就能找到这次的记录。"
 msgstr ""
+"Nếu cần phản hồi, hãy kèm mã này để chúng tôi tìm được bản ghi lần này."
 
 #: app/run/report.py:491
 msgid "这次只需要日志和电脑信息，截图没有上传。"
 msgstr ""
+"Lần này chỉ cần nhật ký và thông tin máy tính, ảnh chụp màn hình không được "
+"tải lên."
 
 #: app/run/report.py:521
 msgid "这次运行已经上报过"
-msgstr ""
+msgstr "Lần chạy này đã được báo cáo rồi"
 
 #: app/run/report.py:1
 msgid "上报问题"
-msgstr ""
+msgstr "Báo cáo sự cố"
 
 #: app/run/report.py:541
 msgid "把这次运行的日志、电脑信息和出错时的游戏画面发给开发者，不用再截图日志。"
 msgstr ""
+"Gửi nhật ký, thông tin máy tính và hình ảnh game lúc xảy ra lỗi của lần chạy"
+" này cho nhà phát triển, không cần chụp màn hình nhật ký nữa."
 
 #: app/run/report.py:544
 msgid "会发送这些内容"
-msgstr ""
+msgstr "Sẽ gửi các nội dung sau"
 
 #: app/run/report.py:545
 msgid "运行日志"
-msgstr ""
+msgstr "Nhật ký chạy"
 
 #: app/run/report.py:545
 msgid "这次运行的全部记录和诊断详情"
-msgstr ""
+msgstr "Toàn bộ bản ghi và chi tiết chẩn đoán của lần chạy này"
 
 #: app/run/report.py:546
 msgid "电脑和小助手信息"
-msgstr ""
+msgstr "Thông tin máy tính và trợ lý"
 
 #: app/run/report.py:546
 msgid "正在读取…"
-msgstr ""
+msgstr "Đang đọc…"
 
 #: app/run/report.py:547
 msgid "补充说明（选填）"
-msgstr ""
+msgstr "Mô tả thêm (không bắt buộc)"
 
 #: app/run/report.py:550
 msgid "比如卡在了哪个界面、以前能不能正常用。不要填 QQ 号或手机号。"
 msgstr ""
+"Ví dụ bị kẹt ở màn hình nào, trước đây có dùng bình thường không. Đừng điền "
+"số QQ hoặc số điện thoại."
 
 #: app/run/report.py:559
 msgid ""
 "不包含账号密码和手机号，账号名、文件路径会换成星号；游戏画面遮了 UID 和个人资料，介意的话可以不附带。上报的内容只有开发者能看到，日志和截图一般保存"
 " 30 天。"
 msgstr ""
+"Không chứa mật khẩu tài khoản và số điện thoại, tên tài khoản, đường dẫn tệp"
+" sẽ được thay bằng dấu sao; hình ảnh game đã che UID và thông tin cá nhân, "
+"nếu ngại có thể không đính kèm. Nội dung báo cáo chỉ nhà phát triển xem "
+"được, nhật ký và ảnh chụp màn hình thường được lưu 30 ngày."
 
 #: app/run/report.py:644
 msgid "正在上报…"
-msgstr ""
+msgstr "Đang báo cáo…"
 
 #: app/run/report.py:644
 msgid "一键上报"
-msgstr ""
+msgstr "Báo cáo một chạm"
 
 #: app/run/report.py:646
 msgid "关掉窗口也会接着上报，传完会提示编号。"
-msgstr ""
+msgstr "Đóng cửa sổ vẫn tiếp tục báo cáo, gửi xong sẽ hiện mã."
 
 #: app/run/report.py:648
 msgid "上次没发完，这次会接着发同样的内容。"
-msgstr ""
+msgstr "Lần trước chưa gửi xong, lần này sẽ gửi tiếp nội dung y như vậy."
 
 #: app/run/report.py:691
 msgid "正在上报（{done}/{total}）"
-msgstr ""
+msgstr "Đang báo cáo ({done}/{total})"
 
 #: app/run/history.py:363
 msgid "已上报 · {code}"
-msgstr ""
+msgstr "Đã báo cáo · {code}"
 
 #: app/run/history.py:364
 msgid "复制诊断编号"
-msgstr ""
+msgstr "Sao chép mã chẩn đoán"
 
 #: app/run/history.py:364
 msgid "把这次运行的日志和出错画面发给开发者"
-msgstr ""
+msgstr "Gửi nhật ký và hình ảnh lỗi của lần chạy này cho nhà phát triển"
 
 #: app/help/side.py:262
 msgid "换个说法搜索，或者直接上报问题"
-msgstr ""
+msgstr "Thử tìm bằng từ khóa khác, hoặc báo cáo sự cố trực tiếp"
 
 #: app/run/report.py:58
 msgid "正在整理或上传另一份报告，等它完成后再试。"
-msgstr ""
+msgstr "Đang sắp xếp hoặc tải lên một báo cáo khác, đợi xong rồi thử lại."
