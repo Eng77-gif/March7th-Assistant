@@ -1,6 +1,6 @@
 """Put vi_VN back on top of a freshly mirrored upstream tree.
 
-- registers vi_VN in languages.py and tools/i18n LOCALES (fails loudly if upstream changed shape);
+- registers vi_VN in languages.py, tools/i18n LOCALES and the Android TaskController language map (fails loudly if upstream changed shape);
 - rebuilds vi_VN .po from upstream's march7th.pot, keeping every existing translation
   (translations whose msgid left the template are kept as obsolete #~ entries).
 """
@@ -31,6 +31,14 @@ if '"vi_VN"' not in s:
     s, n = re.subn(r"(LOCALES = \[[^\]]*?)\]", r'\1, "vi_VN"]', s, count=1)
     assert n == 1, "LOCALES list not found in tools/i18n/__init__.py"
     init.write_text(s, encoding="utf-8")
+
+# Android app: pass vi_VN to Python when the phone is set to Vietnamese.
+tc = root / "Android/app/src/main/kotlin/top/m7a/TaskController.kt"
+s = tc.read_text(encoding="utf-8")
+if '"vi" -> "vi_VN"' not in s:
+    s, n = re.subn(r'^([ \t]*)"ko" -> "ko_KR"\n', lambda m: m.group(0) + m.group(1) + '"vi" -> "vi_VN"\n', s, count=1, flags=re.M)
+    assert n == 1, "language mapping not found in TaskController.kt"
+    tc.write_text(s, encoding="utf-8")
 
 po_path = root / "assets/locales/vi_VN/LC_MESSAGES/march7th.po"
 pot = polib.pofile(str(root / "assets/locales/march7th.pot"), wrapwidth=78)

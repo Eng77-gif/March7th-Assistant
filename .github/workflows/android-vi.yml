@@ -1,0 +1,109 @@
+# Builds the Android app (Vietnamese UI included) and publishes it as the "android-vi" release.
+# Debug-signed: install over it needs the same runner key, so uninstall the official app first.
+name: Android APK (Tiếng Việt)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'Android/**'
+      - 'assets/locales/**'
+      - '.github/workflows/android-vi.yml'
+  # Sync pushes with GITHUB_TOKEN, which does not trigger push workflows.
+  workflow_run:
+    workflows: [Sync upstream]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-vi
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: android-vi
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Skip if this commit is already released
+        id: skip
+        run: |
+          sha=$(git rev-parse HEAD)
+          if [[ "$GITHUB_EVENT_NAME" == workflow_run ]] &&
+             gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json body -q .body 2>/dev/null | grep -q "$sha"; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-java@v5
+        if: steps.skip.outputs.skip != 'true'
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: astral-sh/setup-uv@v8.1.0
+        if: steps.skip.outputs.skip != 'true'
+        with:
+          version: '0.13.0'
+
+      - name: Set up Android SDK
+        if: steps.skip.outputs.skip != 'true'
+        working-directory: Android
+        run: |
+          platform=$(sed -n 's/^m7a\.androidPlatform=//p' gradle.properties)
+          build_tools=$(sed -n 's/^m7a\.buildTools=//p' gradle.properties)
+          ndk=$(sed -n 's/^m7a\.ndk=//p' gradle.properties)
+          cmake=$(sed -n 's/^m7a\.cmake=//p' gradle.properties)
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install \
+            "platforms;$platform" "build-tools;$build_tools" "ndk;$ndk" "cmake;$cmake" > /dev/null
+
+      - name: Build debug APK
+        if: steps.skip.outputs.skip != 'true'
+        working-directory: Android
+        run: |
+          uv python install 3.14.8
+          python=$(uv python find --no-project 3.14.8)
+          "$python" app/prepare_wheels.py app/build/wheelhouse
+          for attempt in 1 2 3; do
+            ./gradlew --no-daemon '-Dorg.gradle.jvmargs=-Xmx3g -Dfile.encoding=UTF-8' :app:assembleDebug \
+              "-Pm7a.hostPython=$python" -Pm7a.versionCode=1 && break
+            (( attempt == 3 )) && exit 1
+            sleep $((15 * attempt))
+          done
+          version=$(< ../assets/config/version.txt)
+          cp app/build/universal/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/March7thAssistant_${version}_vi_android.apk"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v7
+        if: steps.skip.outputs.skip != 'true'
+        with:
+          name: android-vi
+          path: ${{ runner.temp }}/*_vi_android.apk
+          compression-level: 0
+          if-no-files-found: error
+
+      - name: Publish release
+        if: steps.skip.outputs.skip != 'true'
+        run: |
+          notes="Bản APK Android có giao diện Tiếng Việt (tự nhận khi điện thoại đặt ngôn ngữ Tiếng Việt).
+
+          Phiên bản: $VERSION · commit ${{ steps.skip.outputs.sha }}
+
+          Lưu ý: bản này ký bằng khóa debug, khác bản chính thức. Hãy gỡ bản chính thức trước khi cài. Mỗi bản build mới có thể cần gỡ rồi cài lại."
+          gh release delete "$TAG" -R "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "${{ steps.skip.outputs.sha }}" \
+            --title "Android Tiếng Việt $VERSION" --notes "$notes" --prerelease "$RUNNER_TEMP"/*_vi_android.apk
