@@ -9025,1144 +9025,1194 @@ msgstr "Ngày mai {time}"
 
 #: app/overview/style.py:96
 msgid "昨天 {time}"
-msgstr ""
+msgstr "Hôm qua {time}"
 
 #: app/overview/style.py:107
 msgid "{minutes} 分钟"
-msgstr ""
+msgstr "{minutes} phút"
 
 #: app/overview/style.py:110
 msgid "{hours} 小时"
-msgstr ""
+msgstr "{hours} giờ"
 
 #: app/overview_interface.py:115
 msgid "本周周常"
-msgstr ""
+msgstr "Nhiệm vụ tuần này"
 
 #: app/overview_interface.py:116
 msgid "下次定时运行"
-msgstr ""
+msgstr "Lần chạy hẹn giờ tiếp theo"
 
 #: app/overview_interface.py:216
 msgid "管理定时"
-msgstr ""
+msgstr "Quản lý hẹn giờ"
 
 #: app/overview_interface.py:170
 msgid "暂时读不到每日实训"
-msgstr ""
+msgstr "Tạm thời không đọc được Huấn luyện hằng ngày"
 
 #: app/overview_interface.py:189
 msgid "暂时读不到周常进度"
-msgstr ""
+msgstr "Tạm thời không đọc được tiến độ nhiệm vụ tuần"
 
 #: app/overview_interface.py:206
 msgid "暂时读不到定时计划"
-msgstr ""
+msgstr "Tạm thời không đọc được lịch hẹn giờ"
 
 #: app/overview_interface.py:209
 msgid "未安排"
-msgstr ""
+msgstr "Chưa sắp xếp"
 
 #: app/overview_interface.py:210
 msgid "还没有定时运行"
-msgstr ""
+msgstr "Chưa có lần chạy hẹn giờ nào"
 
 #: app/overview_interface.py:210
 msgid "添加定时"
-msgstr ""
+msgstr "Thêm hẹn giờ"
 
 #: app/overview_interface.py:303
 msgid "更换问候区背景"
-msgstr ""
+msgstr "Đổi ảnh nền khu chào hỏi"
 
 #: app/overview_interface.py:153
 msgid "暂时读不到开拓力"
-msgstr ""
+msgstr "Tạm thời không đọc được Năng Lượng Khai Phá"
 
 #: app/overview_interface.py:153
 msgid "运行一次清体力后显示"
-msgstr ""
+msgstr "Sẽ hiển thị sau khi chạy tiêu thể lực một lần"
 
 #: app/overview_interface.py:182
 msgid "今天还没有完成"
-msgstr ""
+msgstr "Hôm nay chưa hoàn thành"
 
 #: app/overview_interface.py:193
 msgid "/ {count} 项"
-msgstr ""
+msgstr "/ {count} mục"
 
 #: app/overview_interface.py:199
 msgid "本周的都完成了"
-msgstr ""
+msgstr "Tuần này đã xong hết"
 
 #: app/overview_interface.py:199
 msgid "没有开启每周任务"
-msgstr ""
+msgstr "Chưa bật nhiệm vụ hằng tuần nào"
 
 #: app/overview_interface.py:305
 msgid "恢复默认背景"
-msgstr ""
+msgstr "Khôi phục ảnh nền mặc định"
 
 #: app/overview_interface.py:308
 msgid "隐藏 Q 版小人"
-msgstr ""
+msgstr "Ẩn nhân vật chibi"
 
 #: app/overview_interface.py:178
 msgid "{time} 完成"
-msgstr ""
+msgstr "Hoàn thành lúc {time}"
 
 #: app/overview_interface.py:197
 msgid "剩余：{names}"
-msgstr ""
+msgstr "Còn lại: {names}"
 
 #: app/overview_interface.py:162
 msgid "约{time} 回满"
-msgstr ""
+msgstr "Đầy vào khoảng {time}"
 
 #: app/overview_interface.py:180
 msgid "今天还差 {points} 活跃度"
-msgstr ""
+msgstr "Hôm nay còn thiếu {points} điểm năng động"
 
 #: module/overview/shortcuts.py:231
 msgid "配置写入已暂停，请恢复后再保存。"
-msgstr ""
+msgstr "Ghi cấu hình đang tạm dừng, vui lòng lưu lại sau khi khôi phục."
 
 #: app/overview/shortcut_dialog.py:77
 msgid "操作类型"
-msgstr ""
+msgstr "Loại thao tác"
 
 #: app/overview/shortcut_dialog.py:78
 msgid "任务"
-msgstr ""
+msgstr "Nhiệm vụ"
 
 #: module/channel_catalog.py:95
 msgid "Bark"
-msgstr ""
+msgstr "Bark"
 
 #: module/channel_catalog.py:121
 msgid "Discord"
-msgstr ""
+msgstr "Discord"
 
 #: module/search/setting_text.py:3
 msgid "GitHub API 认证 Token，选填"
-msgstr ""
+msgstr "Token xác thực GitHub API, tùy chọn"
 
 #: module/channel_catalog.py:158
 msgid "Go-cqhttp"
-msgstr ""
+msgstr "Go-cqhttp"
 
 #: module/channel_catalog.py:130
 msgid "Gotify"
-msgstr ""
+msgstr "Gotify"
 
 #: module/channel_catalog.py:135
 msgid "KOOK"
-msgstr ""
+msgstr "KOOK"
 
 #: module/channel_catalog.py:145
 msgid "Matrix"
-msgstr ""
+msgstr "Matrix"
 
 #: module/channel_catalog.py:127
 msgid "MeoW"
-msgstr ""
+msgstr "MeoW"
 
 #: module/search/setting_text.py:3
 msgid "MirrorChyan CDK"
-msgstr ""
+msgstr "CDK Mirror酱"
 
 #: module/channel_catalog.py:84
 msgid "OneBot"
-msgstr ""
+msgstr "OneBot"
 
 #: module/channel_catalog.py:154
 msgid "Pushdeer"
-msgstr ""
+msgstr "Pushdeer"
 
 #: module/channel_catalog.py:115
 msgid "Pushplus"
-msgstr ""
+msgstr "Pushplus"
 
 #: module/channel_catalog.py:140
 msgid "Qmsg"
-msgstr ""
+msgstr "Qmsg"
 
 #: module/channel_catalog.py:49
 msgid "SMTP"
-msgstr ""
+msgstr "SMTP"
 
 #: module/channel_catalog.py:70
 msgid "Telegram"
-msgstr ""
+msgstr "Telegram"
 
 #: module/channel_catalog.py:165
 msgid "Webhook"
-msgstr ""
+msgstr "Webhook"
 
 #: module/channel_catalog.py:37
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 #: module/search/setting_text.py:3
 msgid "adb 可执行文件"
-msgstr ""
+msgstr "Tệp chạy adb"
 
 #: module/search/setting_text.py:3
 msgid "上次完成3次「历战余响」的时间戳"
-msgstr ""
+msgstr "Mốc thời gian lần cuối hoàn thành 3 lần \"Dư Âm Chiến Trận\""
 
 #: module/search/setting_text.py:3
 msgid "上次运行模拟宇宙的时间戳，用于记录和控制运行频率"
 msgstr ""
+"Mốc thời gian lần cuối chạy Vũ Trụ Mô Phỏng, dùng để ghi lại và kiểm soát "
+"tần suất chạy"
 
 #: app/content/settings_state.py:62
 msgid "主题切换由主窗口管理"
-msgstr ""
+msgstr "Việc đổi giao diện do cửa sổ chính quản lý"
 
 #: module/search/setting_text.py:3
 msgid "云崩铁是否全屏运行"
-msgstr ""
+msgstr "Chạy Cloud Star Rail toàn màn hình"
 
 #: module/content_pages.py:34
 msgid "任务结束后"
-msgstr ""
+msgstr "Sau khi xong nhiệm vụ"
 
 #: module/notification/channels.py
 msgid "保存失败，请稍后重试"
-msgstr ""
+msgstr "Lưu thất bại, vui lòng thử lại sau"
 
 #: module/content_pages.py:43
 msgid "全局热键"
-msgstr ""
+msgstr "Phím tắt toàn cục"
 
 #: module/search/__init__.py
 msgid "共 {count} 项"
-msgstr ""
+msgstr "Tổng cộng {count} mục"
 
 #: module/task_catalog.py:57
 msgid "分别配置混沌回忆、虚构叙事和末日幻影。"
-msgstr ""
+msgstr "Cấu hình riêng Hồi Ức Hỗn Độn, Truyện Hư Cấu và Ảo Ảnh Tận Thế."
 
 #: app/content/settings_state.py:62
 msgid "切换更新源会检查更新"
-msgstr ""
+msgstr "Đổi nguồn cập nhật sẽ kiểm tra cập nhật"
 
 #: module/content_pages.py:67
 msgid "刷什么"
-msgstr ""
+msgstr "Cày gì"
 
 #: module/content_pages.py:66
 msgid "加入完整运行"
-msgstr ""
+msgstr "Đưa vào Chạy toàn bộ"
 
 #: module/search/setting_text.py:3
 msgid "单次触摸点按的毫秒数"
-msgstr ""
+msgstr "Số mili giây của mỗi lần chạm"
 
 #: module/content_pages.py:95
 msgid "博弈策略"
-msgstr ""
+msgstr "Chiến thuật ván cờ"
 
 #: module/task_catalog.py:53
 msgid "参加货币战争并获取每周积分。"
-msgstr ""
+msgstr "Tham gia Chiến Tranh Tiền Tệ và nhận điểm tuần."
 
 #: app/content/notify_model.py
 msgid "发送失败"
-msgstr ""
+msgstr "Gửi thất bại"
 
 #: module/notification/results.py:12
 msgid "发送失败，请检查渠道配置"
-msgstr ""
+msgstr "Gửi thất bại, vui lòng kiểm tra cấu hình kênh"
 
 #: module/notification/results.py
 msgid "发送成功"
-msgstr ""
+msgstr "Gửi thành công"
 
 #: module/content_pages.py:59
 msgid "启动与权限"
-msgstr ""
+msgstr "Khởi động và quyền"
 
 #: module/search/setting_text.py:3
 msgid "启动器类型及窗口标题，可选 米哈游启动器、HoYoPlay"
 msgstr ""
+"Loại launcher và tiêu đề cửa sổ, có thể chọn Launcher miHoYo, HoYoPlay"
 
 #: module/settings_registry.py:163
 msgid "启用「每月自动购买命运的足迹」"
-msgstr ""
+msgstr "Bật \"Tự động mua Dấu Chân Định Mệnh hằng tháng\""
 
 #: module/settings_registry.py:157
 msgid "启用「每月自动购买星轨专票」"
-msgstr ""
+msgstr "Bật \"Tự động mua Vé Đặc Biệt Tinh Quỹ hằng tháng\""
 
 #: module/settings_registry.py:160
 msgid "启用「每月自动购买星轨通票」"
-msgstr ""
+msgstr "Bật \"Tự động mua Vé Tinh Quỹ hằng tháng\""
 
 #: module/notification/channels.py
 msgid "启用图片时请填写此项"
-msgstr ""
+msgstr "Bắt buộc điền khi bật gửi ảnh"
 
 #: module/search/setting_text.py:3
 msgid "周几开始执行「历战余响」，假设值为4，那么周1、2、3不执行「历战余响」，周4、5、6、7则执行"
 msgstr ""
+"Bắt đầu chạy \"Dư Âm Chiến Trận\" từ thứ mấy trong tuần, ví dụ giá trị là 4 "
+"thì thứ 2, 3, 4 không chạy \"Dư Âm Chiến Trận\", còn thứ 5, 6, 7, CN thì "
+"chạy"
 
 #: module/settings_registry.py:125
 msgid "周几开始执行历战余响"
-msgstr ""
+msgstr "Bắt đầu chạy Dư Âm Chiến Trận từ thứ mấy"
 
 #: module/search/setting_text.py:3
 msgid "在总览问候区显示 Q 版小人"
-msgstr ""
+msgstr "Hiện nhân vật chibi ở khu chào hỏi trang tổng quan"
 
 #: app/content/backend.py
 msgid "在这台电脑上运行 PC 版游戏。"
-msgstr ""
+msgstr "Chạy game bản PC trên máy tính này."
 
 #: module/content_pages.py:85
 msgid "地图与队伍"
-msgstr ""
+msgstr "Bản đồ và đội"
 
 #: module/task_catalog.py:60
 msgid "处理每月兑换、光锥叠加和遗器清理。"
-msgstr ""
+msgstr "Xử lý đổi hằng tháng, chồng Nón Ánh Sáng và dọn Di Vật."
 
 #: module/content_pages.py:54
 msgid "备份与恢复"
-msgstr ""
+msgstr "Sao lưu và khôi phục"
 
 #: module/content_pages.py:46
 msgid "外观"
-msgstr ""
+msgstr "Giao diện"
 
 #: module/content_pages.py:45
 msgid "外观与窗口"
-msgstr ""
+msgstr "Giao diện và cửa sổ"
 
 #: module/search/setting_text.py:150
 msgid "安卓设备"
-msgstr ""
+msgstr "Thiết bị Android"
 
 #: module/content_pages.py:35
 msgid "完成后操作"
-msgstr ""
+msgstr "Thao tác sau khi xong"
 
 #: module/task_catalog.py:47
 msgid "完成当天的每日实训。"
-msgstr ""
+msgstr "Hoàn thành Huấn luyện hằng ngày của hôm nay."
 
 #: app/content/settings_state.py:62
 msgid "定时计划由运行页管理"
-msgstr ""
+msgstr "Lịch hẹn giờ được quản lý ở trang Chạy"
 
 #: module/content_pages.py:73
 msgid "实训项目"
-msgstr ""
+msgstr "Mục huấn luyện"
 
 #: app/content/settings_state.py
 msgid "密钥由编辑表单管理"
-msgstr ""
+msgstr "Khóa bí mật được quản lý trong biểu mẫu sửa"
 
 #: module/tool_catalog.py:20
 msgid "导出角色的属性、光锥、星魂、技能和遗器。"
-msgstr ""
+msgstr "Xuất chỉ số, Nón Ánh Sáng, Tinh Hồn, kỹ năng và Di Vật của nhân vật."
 
 #: module/notification/channels.py
 msgid "已填写 {count} 个字段"
-msgstr ""
+msgstr "Đã điền {count} trường"
 
 #: module/content_pages.py:39
 msgid "已添加的渠道"
-msgstr ""
+msgstr "Kênh đã thêm"
 
 #: module/search/__init__.py
 msgid "已设置"
-msgstr ""
+msgstr "Đã cài đặt"
 
 #: module/content_pages.py:68
 msgid "开拓力不够时"
-msgstr ""
+msgstr "Khi không đủ Năng Lượng Khai Phá"
 
 #: app/content/settings_state.py
 msgid "当前值由运行环境指定"
-msgstr ""
+msgstr "Giá trị hiện tại do môi trường chạy quy định"
 
 #: module/search/setting_text.py:3
 msgid "当日成功通关差分宇宙的次数，任何方式运行并成功通关都会记录此值"
 msgstr ""
+"Số lần vượt Vũ Trụ Phân Kỳ thành công trong ngày, chạy bằng bất kỳ cách nào "
+"mà vượt thành công đều được ghi lại"
 
 #: module/content_pages.py:42
 msgid "快捷键"
-msgstr ""
+msgstr "Phím tắt"
 
 #: module/content_pages.py:69
 msgid "战斗与高级"
-msgstr ""
+msgstr "Chiến đấu và nâng cao"
 
 #: module/search/setting_text.py:3
 msgid "战斗内角色详情键"
-msgstr ""
+msgstr "Phím chi tiết nhân vật trong trận"
 
 #: module/search/setting_text.py:3
 msgid "战斗外交互键"
-msgstr ""
+msgstr "Phím tương tác ngoài trận"
 
 #: module/search/setting_text.py:3
 msgid "执行差分宇宙时的难度等级，取值范围 1-6，数值越大难度越高，其中难度 6 对应常规演算星阶模式"
 msgstr ""
+"Cấp độ khó khi chạy Vũ Trụ Phân Kỳ, từ 1-6, càng lớn càng khó, trong đó độ "
+"khó 6 tương ứng chế độ Bậc Sao của Suy diễn thường"
 
 #: module/content_pages.py:91
 msgid "执行时间"
-msgstr ""
+msgstr "Thời gian chạy"
 
 #: module/search/setting_text.py:3
 msgid "投资环境和投资策略的选择优先级"
-msgstr ""
+msgstr "Ưu tiên lựa chọn môi trường đầu tư và chiến thuật đầu tư"
 
 #: module/task_catalog.py:50
 msgid "按地图路线清理大世界敌人。"
-msgstr ""
+msgstr "Dọn kẻ địch thế giới mở theo tuyến đường bản đồ."
 
 #: module/task_catalog.py:52
 msgid "按所选星期挑战历战余响。"
-msgstr ""
+msgstr "Khiêu chiến Dư Âm Chiến Trận từ ngày đã chọn trong tuần."
 
 #: module/content_pages.py:108
 msgid "按月和其他"
-msgstr ""
+msgstr "Hằng tháng và khác"
 
 #: module/content_pages.py:40
 msgid "推送内容"
-msgstr ""
+msgstr "Nội dung thông báo"
 
 #: module/notification/results.py:12
 msgid "推送参数无效，请检查渠道配置"
-msgstr ""
+msgstr "Tham số thông báo không hợp lệ, vui lòng kiểm tra cấu hình kênh"
 
 #: module/notification/results.py:12
 msgid "推送服务拒绝了身份验证。请打开此渠道的编辑窗口，核对机器人密钥和收件人，再发送一条测试消息。"
 msgstr ""
+"Dịch vụ thông báo đã từ chối xác thực. Hãy mở cửa sổ sửa của kênh này, kiểm "
+"tra khóa bot và người nhận, rồi gửi một tin nhắn thử."
 
 #: app/content/settings_state.py
 msgid "操作或进度没有可恢复的设置"
-msgstr ""
+msgstr "Thao tác hoặc tiến độ này không có cài đặt để khôi phục"
 
 #: module/search/setting_text.py:3
 msgid "支援列表滚动查找次数"
-msgstr ""
+msgstr "Số lần cuộn tìm trong danh sách hỗ trợ"
 
 #: module/notification/results.py:12
 msgid "无法连接推送服务"
-msgstr ""
+msgstr "Không kết nối được dịch vụ thông báo"
 
 #: module/search/setting_text.py:3
 msgid "是否体力优先完成3次「历战余响」"
-msgstr ""
+msgstr "Ưu tiên dùng thể lực hoàn thành 3 lần \"Dư Âm Chiến Trận\""
 
 #: module/search/setting_text.py:3
 msgid "是否使用支援角色"
-msgstr ""
+msgstr "Dùng nhân vật hỗ trợ"
 
 #: module/search/setting_text.py:3
 msgid "是否使用镜像下载浏览器和驱动"
-msgstr ""
+msgstr "Dùng máy chủ gương để tải trình duyệt và driver"
 
 #: module/search/setting_text.py:3
 msgid "是否允许浏览器保存数据（登录状态/游戏本地数据）"
 msgstr ""
+"Cho phép trình duyệt lưu dữ liệu (trạng thái đăng nhập/dữ liệu game cục bộ)"
 
 #: module/search/setting_text.py:3
 msgid "是否启用「差分宇宙」积分奖励"
-msgstr ""
+msgstr "Bật thưởng điểm \"Vũ Trụ Phân Kỳ\""
 
 #: module/search/setting_text.py:3
 msgid "是否启用「货币战争」积分奖励"
-msgstr ""
+msgstr "Bật thưởng điểm \"Chiến Tranh Tiền Tệ\""
 
 #: module/search/setting_text.py:3
 msgid "是否启用日常任务"
-msgstr ""
+msgstr "Bật nhiệm vụ hằng ngày"
 
 #: module/search/setting_text.py:3
 msgid "是否启用每月自动购买余烬兑换中的「命运的足迹」"
-msgstr ""
+msgstr "Bật tự động mua \"Dấu Chân Định Mệnh\" ở Đổi Tàn Lửa hằng tháng"
 
 #: module/search/setting_text.py:3
 msgid "是否启用每月自动购买余烬兑换中的「星轨专票」"
-msgstr ""
+msgstr "Bật tự động mua \"Vé Đặc Biệt Tinh Quỹ\" ở Đổi Tàn Lửa hằng tháng"
 
 #: module/search/setting_text.py:3
 msgid "是否启用每月自动购买余烬兑换中的「星轨通票」"
-msgstr ""
+msgstr "Bật tự động mua \"Vé Tinh Quỹ\" ở Đổi Tàn Lửa hằng tháng"
 
 #: module/search/setting_text.py:3
 msgid "是否启用活动功能"
-msgstr ""
+msgstr "Bật chức năng sự kiện"
 
 #: module/search/setting_text.py:3
 msgid "是否启用清体力总开关"
-msgstr ""
+msgstr "Bật công tắc chính tiêu thể lực"
 
 #: module/search/setting_text.py:3
 msgid "是否启用资产管理功能"
-msgstr ""
+msgstr "Bật chức năng quản lý tài sản"
 
 #: module/search/setting_text.py:3
 msgid "是否启用锄大地功能"
-msgstr ""
+msgstr "Bật chức năng càn quét bản đồ"
 
 #: module/search/setting_text.py:3
 msgid "是否启用领取奖励功能"
-msgstr ""
+msgstr "Bật chức năng nhận thưởng"
 
 #: module/search/setting_text.py:3
 msgid "是否在打副本时自动切换队伍"
-msgstr ""
+msgstr "Tự động đổi đội khi đánh phó bản"
 
 #: module/search/setting_text.py:3
 msgid "是否在进入副本前进行传送至任意锚点"
-msgstr ""
+msgstr "Dịch chuyển tới điểm neo bất kỳ trước khi vào phó bản"
 
 #: module/search/setting_text.py:3
 msgid "是否在锄大地时自动切换队伍"
-msgstr ""
+msgstr "Tự động đổi đội khi càn quét bản đồ"
 
 #: module/search/setting_text.py:3
 msgid "是否检查更新"
-msgstr ""
+msgstr "Kiểm tra cập nhật"
 
 #: module/search/setting_text.py:3
 msgid "是否通过启动器更新游戏"
-msgstr ""
+msgstr "Cập nhật game qua launcher"
 
 #: module/search/setting_text.py:3
 msgid "是否领取兑换码奖励"
-msgstr ""
+msgstr "Nhận thưởng mã đổi quà"
 
 #: module/search/setting_text.py:3
 msgid "是否领取委托奖励"
-msgstr ""
+msgstr "Nhận thưởng ủy thác"
 
 #: module/search/setting_text.py:3
 msgid "是否领取成就奖励"
-msgstr ""
+msgstr "Nhận thưởng thành tựu"
 
 #: module/search/setting_text.py:3
 msgid "是否领取支援奖励"
-msgstr ""
+msgstr "Nhận thưởng hỗ trợ"
 
 #: module/search/setting_text.py:3
 msgid "是否领取无名勋礼奖励"
-msgstr ""
+msgstr "Nhận thưởng Huân Chương Vô Danh"
 
 #: module/search/setting_text.py:3
 msgid "是否领取每日实训奖励"
-msgstr ""
+msgstr "Nhận thưởng Huấn luyện hằng ngày"
 
 #: module/search/setting_text.py:3
 msgid "是否领取短信奖励"
-msgstr ""
+msgstr "Nhận thưởng tin nhắn"
 
 #: module/search/setting_text.py:3
 msgid "是否领取邮件奖励"
-msgstr ""
+msgstr "Nhận thưởng thư"
 
 #: module/search/__init__.py
 msgid "暂时无法读取"
-msgstr ""
+msgstr "Tạm thời không đọc được"
 
 #: module/content_pages.py:49
 msgid "更新"
-msgstr ""
+msgstr "Cập nhật"
 
 #: module/search/setting_text.py:3
 msgid "更新下载代理，留空则使用系统代理"
-msgstr ""
+msgstr "Proxy tải bản cập nhật, để trống thì dùng proxy hệ thống"
 
 #: module/notification/results.py:12
 msgid "服务未接受消息，请检查渠道配置"
-msgstr ""
+msgstr "Dịch vụ không nhận tin nhắn, vui lòng kiểm tra cấu hình kênh"
 
 #: module/notification/results.py
 msgid "服务返回 HTTP {status}"
-msgstr ""
+msgstr "Dịch vụ trả về HTTP {status}"
 
 #: module/notification/channels.py
 msgid "未知字段"
-msgstr ""
+msgstr "Trường không xác định"
 
 #: module/search/__init__.py
 msgid "未设置"
-msgstr ""
+msgstr "Chưa cài đặt"
 
 #: module/search/setting_text.py:3
 msgid "末日幻影关卡范围，设置允许尝试的关卡等级范围"
-msgstr ""
+msgstr "Phạm vi màn Ảo Ảnh Tận Thế, đặt phạm vi cấp màn được phép thử"
 
 #: module/search/setting_text.py:150
 msgid "本地客户端"
-msgstr ""
+msgstr "Client cục bộ"
 
 #: module/task_catalog.py:49
 msgid "检查并领取已选的日常奖励。"
-msgstr ""
+msgstr "Kiểm tra và nhận các phần thưởng hằng ngày đã chọn."
 
 #: module/task_catalog.py:48
 msgid "检查签到、双倍掉落和活动热点。"
-msgstr ""
+msgstr "Kiểm tra điểm danh, rơi đồ nhân đôi và sự kiện nổi bật."
 
 #: module/search/setting_text.py:3
 msgid "模拟宇宙使用的命途"
-msgstr ""
+msgstr "Vận Mệnh dùng cho Vũ Trụ Mô Phỏng"
 
 #: module/search/setting_text.py:3
 msgid "模拟宇宙使用的难度"
-msgstr ""
+msgstr "Độ khó dùng cho Vũ Trụ Mô Phỏng"
 
 #: module/search/setting_text.py:3
 msgid "模拟宇宙类型，可选 \"差分宇宙\"（divergent）或 \"模拟宇宙\"（universe）"
 msgstr ""
+"Loại Vũ Trụ Mô Phỏng, có thể chọn \"Vũ Trụ Phân Kỳ\" (divergent) hoặc \"Vũ "
+"Trụ Mô Phỏng\" (universe)"
 
 #: module/search/setting_text.py:3
 msgid "模拟宇宙运行方式，可选 \"源码\"（source）或 \"集成\"（exe）"
 msgstr ""
+"Cách chạy Vũ Trụ Mô Phỏng, có thể chọn \"Mã nguồn\" (source) hoặc \"Tích "
+"hợp\" (exe)"
 
 #: module/search/setting_text.py:3
 msgid "模拟宇宙运行频率，可选 \"每周\"（weekly）或 \"每天\"（daily）"
 msgstr ""
+"Tần suất chạy Vũ Trụ Mô Phỏng, có thể chọn \"Hằng tuần\" (weekly) hoặc "
+"\"Hằng ngày\" (daily)"
 
 #: module/content_pages.py:101
 msgid "模拟宇宙（外部工具，停止维护）"
-msgstr ""
+msgstr "Vũ Trụ Mô Phỏng (công cụ ngoài, ngừng bảo trì)"
 
 #: module/search/setting_text.py:3
 msgid "每周所选日期清理四星及以下遗器；可在展开项启用智能弃置"
 msgstr ""
+"Dọn Di Vật từ 4 sao trở xuống vào ngày đã chọn mỗi tuần; có thể bật loại bỏ "
+"thông minh ở mục mở rộng"
 
 #: module/content_pages.py:110
 msgid "每月兑换"
-msgstr ""
+msgstr "Đổi hằng tháng"
 
 #: module/content_pages.py:77
 msgid "活动项目"
-msgstr ""
+msgstr "Mục sự kiện"
 
 #: module/search/setting_text.py:3
 msgid "浏览器启动的额外参数，如 \"--auto-open-devtools-for-tabs\""
 msgstr ""
+"Tham số bổ sung khi khởi động trình duyệt, ví dụ \"--auto-open-devtools-for-"
+"tabs\""
 
 #: module/search/setting_text.py:3
 msgid "混沌回忆关卡范围，设置允许尝试的关卡等级范围"
-msgstr ""
+msgstr "Phạm vi màn Hồi Ức Hỗn Độn, đặt phạm vi cấp màn được phép thử"
 
 #: app/content/settings_state.py:62
 msgid "清空路径会影响完成后操作"
-msgstr ""
+msgstr "Xóa đường dẫn sẽ ảnh hưởng đến thao tác sau khi xong"
 
 #: app/content/settings_state.py:62
 msgid "清空路径可能使任务无法启动"
-msgstr ""
+msgstr "Xóa đường dẫn có thể khiến nhiệm vụ không khởi động được"
 
 #: app/content/settings_state.py
 msgid "渠道字段需要一起校验"
-msgstr ""
+msgstr "Các trường của kênh cần được kiểm tra cùng nhau"
 
 #: module/content_pages.py:29
 msgid "游戏与启动"
-msgstr ""
+msgstr "Game và khởi động"
 
 #: module/content_pages.py:31
 msgid "游戏优化"
-msgstr ""
+msgstr "Tối ưu game"
 
 #: module/content_pages.py:32
 msgid "游戏内按键"
-msgstr ""
+msgstr "Phím trong game"
 
 #: module/search/setting_text.py:3
 msgid "游戏安装路径"
-msgstr ""
+msgstr "Đường dẫn cài đặt game"
 
 #: app/content/notify_model.py
 msgid "点击「开始监听」后，请在 {seconds} 秒内在群聊中 @ 机器人发送验证码 {code}，或将机器人拉进目标群"
 msgstr ""
+"Sau khi bấm \"Bắt đầu lắng nghe\", hãy @ bot trong nhóm chat và gửi mã xác "
+"minh {code} trong vòng {seconds} giây, hoặc mời bot vào nhóm đích"
 
 #: module/content_pages.py:86
 msgid "特殊物品领取"
-msgstr ""
+msgstr "Nhận vật phẩm đặc biệt"
 
 #: module/search/setting_text.py:3
 msgid "用于“回忆一”的队伍配置"
-msgstr ""
+msgstr "Cấu hình đội dùng cho \"Hồi Ức 1\""
 
 #: module/settings_registry.py:370
 msgid "界面语言 / 界面語言 / 表示言語 / 인터페이스 언어 / UI Language"
-msgstr ""
+msgstr "Ngôn ngữ giao diện / 界面语言 / 界面語言 / 表示言語 / 인터페이스 언어 / UI Language"
 
 #: module/content_pages.py:100
 msgid "积分奖励"
-msgstr ""
+msgstr "Thưởng điểm"
 
 #: module/content_pages.py:47
 msgid "窗口"
-msgstr ""
+msgstr "Cửa sổ"
 
 #: module/notification/channels.py
 msgid "端口应在 1 到 65535 之间"
-msgstr ""
+msgstr "Cổng phải nằm trong khoảng 1 đến 65535"
 
 #: module/search/setting_text.py:3
 msgid "米哈游启动器安装路径"
-msgstr ""
+msgstr "Đường dẫn cài đặt Launcher miHoYo"
 
 #: app/content/notify_model.py
 msgid "绑定失败，请检查机器人凭据和网络"
-msgstr ""
+msgstr "Liên kết thất bại, vui lòng kiểm tra thông tin xác thực bot và mạng"
 
 #: app/content/notify_model.py
 msgid "绑定超时，请重新发起绑定"
-msgstr ""
+msgstr "Liên kết quá thời gian, vui lòng liên kết lại"
 
 #: module/search/setting_text.py:3
 msgid "自动识别 Windows 本地客户端的按键，缺失时使用以下设置"
 msgstr ""
+"Tự nhận diện phím của client Windows cục bộ, phím nào thiếu thì dùng cài đặt"
+" bên dưới"
 
 #: module/task_catalog.py:55
 msgid "获取差分宇宙积分，或按配置运行模拟宇宙。"
-msgstr ""
+msgstr "Nhận điểm Vũ Trụ Phân Kỳ, hoặc chạy Vũ Trụ Mô Phỏng theo cấu hình."
 
 #: module/search/setting_text.py:3
 msgid "虚构叙事关卡范围，设置允许尝试的关卡等级范围"
-msgstr ""
+msgstr "Phạm vi màn Truyện Hư Cấu, đặt phạm vi cấp màn được phép thử"
 
 #: module/search/setting_text.py:3
 msgid "设备序列号或 IP:端口"
-msgstr ""
+msgstr "Số sê-ri thiết bị hoặc IP:cổng"
 
 #: app/content/settings_state.py:62
 msgid "设备连接由运行方式页面管理"
-msgstr ""
+msgstr "Kết nối thiết bị được quản lý ở trang Cách chạy"
 
 #: module/search/setting_text.py:3
 msgid "设置停止任务的全局快捷键（支持后台）"
-msgstr ""
+msgstr "Đặt phím tắt toàn cục để dừng nhiệm vụ (hỗ trợ chạy nền)"
 
 #: module/search/setting_text.py:3
 msgid "设置切换自动对话的全局快捷键（支持后台）"
-msgstr ""
+msgstr "Đặt phím tắt toàn cục để bật/tắt Tự động hội thoại (hỗ trợ chạy nền)"
 
 #: module/search/setting_text.py:3
 msgid "设置打开地图的按键"
-msgstr ""
+msgstr "Đặt phím mở bản đồ"
 
 #: module/search/setting_text.py:3
 msgid "设置打开短信的按键"
-msgstr ""
+msgstr "Đặt phím mở tin nhắn"
 
 #: module/search/setting_text.py:3
 msgid "设置打开跃迁的按键"
-msgstr ""
+msgstr "Đặt phím mở Warp"
 
 #: module/search/setting_text.py:3
 msgid "设置暂停/继续任务的全局快捷键（支持后台，仅内置任务有效）"
 msgstr ""
+"Đặt phím tắt toàn cục để tạm dừng/tiếp tục nhiệm vụ (hỗ trợ chạy nền, chỉ áp"
+" dụng cho nhiệm vụ tích hợp)"
 
 #: module/search/setting_text.py:3
 msgid "设置游戏内使用秘技的按键"
-msgstr ""
+msgstr "Đặt phím dùng bí kỹ trong game"
 
 #: module/search/setting_text.py:3
 msgid "设置自动战斗的按键"
-msgstr ""
+msgstr "Đặt phím tự động chiến đấu"
 
 #: app/content/settings_state.py:62
 msgid "语言切换需要重建界面"
-msgstr ""
+msgstr "Đổi ngôn ngữ cần dựng lại giao diện"
 
 #: module/notification/channels.py
 msgid "请填写此项"
-msgstr ""
+msgstr "Vui lòng điền mục này"
 
 #: module/notification/channels.py
 msgid "请求头应为 JSON 对象"
-msgstr ""
+msgstr "Header yêu cầu phải là đối tượng JSON"
 
 #: module/notification/channels.py
 msgid "请至少填写其中一项"
-msgstr ""
+msgstr "Vui lòng điền ít nhất một trong các mục này"
 
 #: module/notification/channels.py
 msgid "请输入完整的 HTTP 或 HTTPS 地址"
-msgstr ""
+msgstr "Vui lòng nhập địa chỉ HTTP hoặc HTTPS đầy đủ"
 
 #: module/notification/channels.py
 msgid "请输入整数"
-msgstr ""
+msgstr "Vui lòng nhập số nguyên"
 
 #: module/notification/channels.py
 msgid "请输入有效的 JSON"
-msgstr ""
+msgstr "Vui lòng nhập JSON hợp lệ"
 
 #: module/notification/channels.py
 msgid "请选择列表中的选项"
-msgstr ""
+msgstr "Vui lòng chọn một mục trong danh sách"
 
 #: module/notification/channels.py
 msgid "请选择开或关"
-msgstr ""
+msgstr "Vui lòng chọn bật hoặc tắt"
 
 #: module/content_pages.py:111
 msgid "资产处理"
-msgstr ""
+msgstr "Xử lý tài sản"
 
 #: module/content_pages.py:108
 msgid "资产管理"
-msgstr ""
+msgstr "Quản lý tài sản"
 
 #: module/content_pages.py:23
 msgid "运行方式"
-msgstr ""
+msgstr "Cách chạy"
 
 #: app/content/settings_state.py:62
 msgid "运行方式需要检查任务状态"
-msgstr ""
+msgstr "Cách chạy cần kiểm tra trạng thái nhiệm vụ"
 
 #: module/notification/results.py:12
 msgid "连接超时，请检查网络或代理"
-msgstr ""
+msgstr "Kết nối quá thời gian, vui lòng kiểm tra mạng hoặc proxy"
 
 #: app/content/backend.py
 msgid "通过 ADB 连接手机或模拟器。"
-msgstr ""
+msgstr "Kết nối điện thoại hoặc trình giả lập qua ADB."
 
 #: app/content/backend.py
 msgid "通过浏览器运行云游戏。"
-msgstr ""
+msgstr "Chạy game đám mây qua trình duyệt."
 
 #: module/search/setting_text.py:3
 msgid "遇到未完成对局时，\"restart\" 结算后重新开局，\"resume\" 按配置的策略继续进度"
 msgstr ""
+"Khi gặp ván chưa xong, \"restart\" sẽ kết toán rồi bắt đầu ván mới, "
+"\"resume\" sẽ tiếp tục tiến trình theo chiến thuật đã cấu hình"
 
 #: module/content_pages.py:112
 msgid "遗器清理"
-msgstr ""
+msgstr "Dọn Di Vật"
 
 #: module/search/setting_text.py:3
 msgid "锄大地运行方式，可选 \"源码\"（source）或 \"集成\"（exe）"
 msgstr ""
+"Cách chạy càn quét bản đồ, có thể chọn \"Mã nguồn\" (source) hoặc \"Tích "
+"hợp\" (exe)"
 
 #: module/search/setting_text.py:3
 msgid "问候区自选背景；留空时使用当前主题的星轨"
 msgstr ""
+"Ảnh nền tự chọn cho khu chào hỏi; để trống thì dùng vệt sao của giao diện "
+"hiện tại"
 
 #: module/content_pages.py:60
 msgid "隐私"
-msgstr ""
+msgstr "Quyền riêng tư"
 
 #: app/content/settings_state.py:62
 msgid "需要同步系统计划任务"
-msgstr ""
+msgstr "Cần đồng bộ tác vụ hẹn giờ của hệ thống"
 
 #: module/content_pages.py:79
 msgid "领取奖励"
-msgstr ""
+msgstr "Nhận thưởng"
 
 #: module/content_pages.py:81
 msgid "领取项目"
-msgstr ""
+msgstr "Mục nhận thưởng"
 
 #: module/content_pages.py:57
 msgid "高级"
-msgstr ""
+msgstr "Nâng cao"
 
 #: module/task_catalog.py
 msgid "，另可挑战 {count} 轮"
-msgstr ""
+msgstr ", có thể khiêu chiến thêm {count} lượt"
 
 #: module/search/setting_text.py:216
 msgid "使用截图、兑换码和角色面板导出等工具。"
-msgstr ""
+msgstr "Dùng các công cụ như chụp màn hình, mã đổi quà và xuất bảng nhân vật."
 
 #: module/search/setting_text.py:3
 msgid "切换后即时生效"
-msgstr ""
+msgstr "Có hiệu lực ngay sau khi đổi"
 
 #: module/search/setting_text.py:216
 msgid "创建、编辑和运行自定义流程。"
-msgstr ""
+msgstr "Tạo, sửa và chạy quy trình tùy chỉnh."
 
 #: module/search/setting_text.py:216
 msgid "创建第一个流程"
-msgstr ""
+msgstr "Tạo quy trình đầu tiên"
 
 #: module/search/setting_text.py:3
 msgid "刷周积分 / 刷晋升点 / 冲职级"
-msgstr ""
+msgstr "Cày điểm tuần / Cày điểm thăng tiến / Leo cấp bậc"
 
 #: module/search/setting_text.py:3
 msgid "加入用户交流群"
-msgstr ""
+msgstr "Tham gia nhóm giao lưu người dùng"
 
 #: module/search/__init__.py
 msgid "可选项包括 {items}"
-msgstr ""
+msgstr "Các lựa chọn gồm {items}"
 
 #: module/search/setting_text.py:3
 msgid "向所有已启用的渠道发送测试消息。"
-msgstr ""
+msgstr "Gửi tin nhắn thử tới mọi kênh đã bật."
 
 #: module/search/setting_text.py:3
 msgid "数据保存在哪里"
-msgstr ""
+msgstr "Dữ liệu được lưu ở đâu"
 
 #: module/search/setting_text.py:216
 msgid "查看、导入和导出跃迁记录。"
-msgstr ""
+msgstr "Xem, nhập và xuất lịch sử Warp."
 
 #: module/search/setting_text.py:216
 msgid "查看各版本的改动。"
-msgstr ""
+msgstr "Xem các thay đổi của từng phiên bản."
 
 #: module/search/setting_text.py:216
 msgid "查看开拓力、完整运行清单与最近结果。"
-msgstr ""
+msgstr "Xem Năng Lượng Khai Phá, danh sách Chạy toàn bộ và kết quả gần đây."
 
 #: module/search/setting_text.py:216
 msgid "查看本地后台模式与云游戏的使用条件。"
-msgstr ""
+msgstr "Xem điều kiện sử dụng chế độ nền cục bộ và game đám mây."
 
 #: module/search/setting_text.py:216
 msgid "查看运行日志、控制任务或管理定时计划。"
-msgstr ""
+msgstr "Xem nhật ký chạy, điều khiển nhiệm vụ hoặc quản lý lịch hẹn giờ."
 
 #: module/search/setting_text.py:216
 msgid "查阅使用教程和常见问题。"
-msgstr ""
+msgstr "Xem hướng dẫn sử dụng và câu hỏi thường gặp."
 
 #: module/search/setting_text.py:216
 msgid "检查版本，访问项目主页和社区。"
-msgstr ""
+msgstr "Kiểm tra phiên bản, truy cập trang chủ dự án và cộng đồng."
 
 #: module/search/setting_text.py:3
 msgid "管理已添加的推送渠道。"
-msgstr ""
+msgstr "Quản lý các kênh thông báo đã thêm."
 
 #: module/search/setting_text.py:216
 msgid "管理更新源、下载代理和版本检测。"
-msgstr ""
+msgstr "Quản lý nguồn cập nhật, proxy tải xuống và kiểm tra phiên bản."
 
 #: module/search/setting_text.py:216
 msgid "管理本地游戏账号。"
-msgstr ""
+msgstr "Quản lý tài khoản game trên máy."
 
 #: module/search/setting_text.py:3
 msgid "设备运行状态"
-msgstr ""
+msgstr "Trạng thái chạy của thiết bị"
 
 #: module/search/setting_text.py:216
 msgid "设置停止、暂停和自动对话的全局热键。"
-msgstr ""
+msgstr "Đặt phím tắt toàn cục để dừng, tạm dừng và Tự động hội thoại."
 
 #: module/search/setting_text.py:216
 msgid "设置日志、启动权限和隐私选项。"
-msgstr ""
+msgstr "Cài đặt nhật ký, quyền khởi động và tùy chọn quyền riêng tư."
 
 #: module/search/setting_text.py:3
 msgid "设置通知的标题和正文。"
-msgstr ""
+msgstr "Đặt tiêu đề và nội dung thông báo."
 
 #: module/search/setting_text.py:216
 msgid "调整助手的程序与环境设置。"
-msgstr ""
+msgstr "Điều chỉnh cài đặt chương trình và môi trường của trợ lý."
 
 #: module/search/setting_text.py:216
 msgid "运行前准备"
-msgstr ""
+msgstr "Chuẩn bị trước khi chạy"
 
 #: module/search/setting_text.py:3
 msgid "远程一号位锄地 / 黄泉一号位锄地 / 仅获取特殊物品"
 msgstr ""
+"Càn quét với nhân vật đánh xa ở vị trí 1 / Càn quét với Acheron ở vị trí 1 /"
+" Chỉ lấy vật phẩm đặc biệt"
 
 #: module/search/setting_text.py:216
 msgid "选择任务并调整完整运行的内容。"
-msgstr ""
+msgstr "Chọn nhiệm vụ và điều chỉnh nội dung của Chạy toàn bộ."
 
 msgid " 任务相关的内容请到「任务」页查看。"
-msgstr ""
+msgstr " Các nội dung liên quan đến nhiệm vụ hãy xem ở trang \"Nhiệm vụ\"."
 
 msgid "ADB"
-msgstr ""
+msgstr "ADB"
 
 msgid "HDR"
-msgstr ""
+msgstr "HDR"
 
 msgid "Windows / macOS / Linux"
-msgstr ""
+msgstr "Windows / macOS / Linux"
 
 msgid "proxy"
-msgstr ""
+msgstr "proxy"
 
 msgid "{count} 个渠道"
-msgstr ""
+msgstr "{count} kênh"
 
 msgid "{count} 次"
-msgstr ""
+msgstr "{count} lần"
 
 msgid "{enabled} / {total} 已开启"
-msgstr ""
+msgstr "Đã bật {enabled} / {total}"
 
 msgid "{name} 测试失败"
-msgstr ""
+msgstr "Thử {name} thất bại"
 
 msgid "{name} 测试消息已发出"
-msgstr ""
+msgstr "Đã gửi tin nhắn thử tới {name}"
 
 msgid "、"
-msgstr ""
+msgstr ", "
 
 msgid "上次发送失败：{reason}"
-msgstr ""
+msgstr "Lần gửi trước thất bại: {reason}"
 
 msgid "上次发送成功"
-msgstr ""
+msgstr "Lần gửi trước thành công"
 
 msgid "上次完成历战余响"
-msgstr ""
+msgstr "Lần cuối hoàn thành Dư Âm Chiến Trận"
 
 msgid "上次完成每日实训"
-msgstr ""
+msgstr "Lần cuối hoàn thành Huấn luyện hằng ngày"
 
 msgid "上次完成锄大地"
-msgstr ""
+msgstr "Lần cuối hoàn thành càn quét bản đồ"
 
 msgid "上次拿满本周积分"
-msgstr ""
+msgstr "Lần cuối đạt đủ điểm tuần"
 
 msgid "上次运行模拟宇宙"
-msgstr ""
+msgstr "Lần cuối chạy Vũ Trụ Mô Phỏng"
 
 msgid "不占鼠标"
-msgstr ""
+msgstr "Không chiếm chuột"
 
 msgid "也匹配了：{words}"
-msgstr ""
+msgstr "Cũng khớp: {words}"
 
 msgid "云游戏"
-msgstr ""
+msgstr "Game đám mây"
 
 msgid "仅 Windows"
-msgstr ""
+msgstr "Chỉ Windows"
 
 msgid "从未完成"
-msgstr ""
+msgstr "Chưa từng hoàn thành"
 
 msgid "代理"
-msgstr ""
+msgstr "Proxy"
 
 msgid "任务完成或失败时通知你。先添加一个常用的渠道，再点「测试」确认能收到。"
 msgstr ""
+"Thông báo cho bạn khi nhiệm vụ hoàn thành hoặc thất bại. Hãy thêm một kênh "
+"hay dùng, rồi bấm \"Thử\" để xác nhận nhận được."
 
 msgid "全部"
-msgstr ""
+msgstr "Tất cả"
 
 msgid "全部任务结束后要做什么，例如关机、退出小助手或运行脚本。"
 msgstr ""
+"Làm gì sau khi tất cả nhiệm vụ kết thúc, ví dụ tắt máy, thoát trợ lý hoặc "
+"chạy script."
 
 msgid "分辨率"
-msgstr ""
+msgstr "Độ phân giải"
 
 msgid "切换分类"
-msgstr ""
+msgstr "Đổi danh mục"
 
 msgid "刷本"
-msgstr ""
+msgstr "Cày phó bản"
 
 msgid "前往任务页 ›"
-msgstr ""
+msgstr "Đi tới trang Nhiệm vụ ›"
 
 msgid "副本"
-msgstr ""
+msgstr "Phó bản"
 
 msgid "发送测试"
-msgstr ""
+msgstr "Gửi thử"
 
 msgid "可后台"
-msgstr ""
+msgstr "Chạy nền được"
 
 msgid "启动游戏的方式和等待时间，以及运行期间对画面和按键的调整。"
 msgstr ""
+"Cách khởi động game và thời gian chờ, cùng các điều chỉnh về hình ảnh và "
+"phím trong lúc chạy."
 
 msgid "和默认值不同，悬停卡片可以恢复默认"
-msgstr ""
+msgstr "Khác với giá trị mặc định, di chuột lên thẻ để khôi phục mặc định"
 
 msgid "在帮助中查看这项设置的说明"
-msgstr ""
+msgstr "Xem giải thích cài đặt này trong Trợ giúp"
 
 msgid "在浏览器中运行云游戏，可以无窗口运行，也能用 Docker 部署。"
 msgstr ""
+"Chạy game đám mây trong trình duyệt, có thể chạy không cửa sổ và triển khai "
+"bằng Docker."
 
 msgid "在这台电脑上运行 PC 版游戏，支持全部任务。"
-msgstr ""
+msgstr "Chạy game bản PC trên máy tính này, hỗ trợ mọi nhiệm vụ."
 
 msgid "差分宇宙今日已完成"
-msgstr ""
+msgstr "Số lần Vũ Trụ Phân Kỳ đã hoàn thành hôm nay"
 
 msgid "已修改"
-msgstr ""
+msgstr "Đã sửa"
 
 msgid "已停用"
-msgstr ""
+msgstr "Đã tắt"
 
 msgid "已添加"
-msgstr ""
+msgstr "Đã thêm"
 
 msgid "已添加，点击编辑"
-msgstr ""
+msgstr "Đã thêm, bấm để sửa"
 
 msgid "开机自启"
-msgstr ""
+msgstr "Khởi động cùng máy"
 
 msgid "当前系统不支持这种运行方式"
-msgstr ""
+msgstr "Hệ điều hành hiện tại không hỗ trợ cách chạy này"
 
 msgid "当前运行方式不支持这项任务，或者已有任务正在运行"
 msgstr ""
+"Cách chạy hiện tại không hỗ trợ nhiệm vụ này, hoặc đã có nhiệm vụ đang chạy"
 
 msgid "当前配置无法识别：{error}。请重新选择运行方式。"
 msgstr ""
+"Không nhận ra cấu hình hiện tại: {error}. Vui lòng chọn lại cách chạy."
 
 msgid "想找什么？"
-msgstr ""
+msgstr "Bạn muốn tìm gì?"
 
 msgid "截屏"
-msgstr ""
+msgstr "Chụp màn hình"
 
 msgid "打开并定位"
-msgstr ""
+msgstr "Mở và định vị"
 
 msgid "打开开关的任务会加入「完整运行」，每项也可以单独立即运行"
 msgstr ""
+"Nhiệm vụ đã bật công tắc sẽ được đưa vào \"Chạy toàn bộ\", từng mục cũng có "
+"thể chạy riêng ngay"
 
 msgid "抽卡"
-msgstr ""
+msgstr "Warp"
 
 msgid "挂机"
-msgstr ""
+msgstr "Treo máy"
 
 msgid "按键"
-msgstr ""
+msgstr "Phím"
 
 msgid "换个说法试试，比如用功能的名字，或者下面这些常用词："
 msgstr ""
+"Thử cách gọi khác, ví dụ dùng tên tính năng, hoặc các từ hay dùng dưới đây:"
 
 msgid "换个说法试试：{words}"
-msgstr ""
+msgstr "Thử cách gọi khác: {words}"
 
 msgid "搜索「{query}」"
-msgstr ""
+msgstr "Tìm \"{query}\""
 
 msgid "搜索功能、设置、帮助"
-msgstr ""
+msgstr "Tìm tính năng, cài đặt, trợ giúp"
 
 msgid "搜索设置"
 msgstr ""
