@@ -1,6 +1,6 @@
 """Re-apply this repo's Android changes on top of upstream's code (run after each sync).
 
-- in-app updater: check and download from this repo's releases (Vietnamese notes from
+- in-app updaters (Android and desktop): check and download from this repo's releases (Vietnamese notes from
   Changelog_vi_VN.md), GitHub only, since MirrorChyan serves the official build;
 - a "vn" game client for the Vietnam build (3T Online, package com.HoYoverse.hkrpgvn);
 - a "Vietnamese localization" link under the project page in Settings;
@@ -14,7 +14,7 @@ from pathlib import Path
 
 root = Path(sys.argv[1] if len(sys.argv) > 1 else ".")
 UI = "Android/app/src/main/kotlin/top/m7a/ui/"
-REPO = "Eng77-gif/March7th-Assistant"
+REPO = "Vynoxel/March7th-Assistant"
 REPO_ID = "1491046892"  # numeric id GitHub redirects /repos/{owner}/{repo} to
 
 EDITS = {
@@ -75,6 +75,12 @@ EDITS = {
          "                onClick = { uriHandler.openUri(\"https://github.com/Vynoxel/March7th-Assistant\") },\n"
          "                trailing = { Icon(M7Icons.OpenInNew, null, Modifier.size(20.dp), tint = scheme.outline) },\n"
          "            )\n"),
+    ],
+    # Desktop updater: this repo's releases on GitHub (MirrorChyan serves the official build).
+    "module/update/version_check.py": [
+        ('GITHUB_REPO = "moesnow/March7thAssistant"', f'GITHUB_REPO = "{REPO}"'),
+        ('    if source == "MirrorChyan" and cdk:\n',
+         '    if False:  # Vietnamese build: MirrorChyan only has the official build\n'),
     ],
     "Android/app/src/main/AndroidManifest.xml": [
         ('        <package android:name="com.HoYoverse.hkrpgoversea" />\n',

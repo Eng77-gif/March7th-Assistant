@@ -14,7 +14,7 @@ import kotlin.coroutines.CoroutineContext
 /** GitHub 公开接口和桌面端使用的备用地址。响应须通过调用方校验才能采用。 */
 internal object GitHubUpdateApi {
     private const val HOST = "api.github.com"
-    private const val REPOSITORY = "/repos/Eng77-gif/March7th-Assistant"
+    private const val REPOSITORY = "/repos/Vynoxel/March7th-Assistant"
     private const val MAX_BYTES = 2 * 1024 * 1024
     private val bases = listOf("https://$HOST", "https://github.kotori.top/https://$HOST")
     private val acceptedPaths = mapOf(
