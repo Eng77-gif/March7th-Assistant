@@ -1,5 +1,7 @@
 # Builds the Android app (Vietnamese UI included) and publishes it as the "android-vi" release.
-# Debug-signed: install over it needs the same runner key, so uninstall the official app first.
+# Signed with .github/sync/android-vi.keystore when the ANDROID_VI_KEY_PASSWORD secret is set
+# (the first such run creates the keystore and commits it), so new builds install over old ones.
+# Without the secret it stays debug-signed with a throwaway key.
 name: Android APK (Tiếng Việt)
 
 on:
@@ -33,11 +35,11 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       TAG: android-vi
+      KEY_PASSWORD: ${{ secrets.ANDROID_VI_KEY_PASSWORD }}
     steps:
       - uses: actions/checkout@v6
         with:
           ref: main
-          persist-credentials: false
 
       - name: Skip if this commit is already released
         id: skip
@@ -80,13 +82,33 @@ jobs:
           "$python" app/prepare_wheels.py app/build/wheelhouse
           for attempt in 1 2 3; do
             ./gradlew --no-daemon '-Dorg.gradle.jvmargs=-Xmx3g -Dfile.encoding=UTF-8' :app:assembleDebug \
-              "-Pm7a.hostPython=$python" -Pm7a.versionCode=1 && break
+              "-Pm7a.hostPython=$python" -Pm7a.versionCode=${{ github.run_number }} && break
             (( attempt == 3 )) && exit 1
             sleep $((15 * attempt))
           done
           version=$(< ../assets/config/version.txt)
           cp app/build/universal/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/March7thAssistant_${version}_vi_android.apk"
           echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - name: Sign with the fixed key
+        if: steps.skip.outputs.skip != 'true' && env.KEY_PASSWORD != ''
+        run: |
+          ks=.github/sync/android-vi.keystore
+          if [[ ! -f "$ks" ]]; then
+            keytool -genkeypair -keystore "$ks" -storetype PKCS12 -alias m7a-vi -keyalg RSA -keysize 4096 \
+              -validity 36500 -dname "CN=March7th Assistant VI" -storepass:env KEY_PASSWORD -keypass:env KEY_PASSWORD
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add "$ks"
+            git commit -m "Add Android vi signing keystore (password is the ANDROID_VI_KEY_PASSWORD secret)"
+            git pull --rebase -q origin main && git push origin HEAD:main
+          fi
+          build_tools=$(sed -n 's/^m7a\.buildTools=//p' Android/gradle.properties)
+          apk=$(ls "$RUNNER_TEMP"/*_vi_android.apk)
+          "$ANDROID_HOME/build-tools/$build_tools/apksigner" sign --ks "$ks" --ks-key-alias m7a-vi \
+            --ks-pass env:KEY_PASSWORD --key-pass env:KEY_PASSWORD "$apk"
+          "$ANDROID_HOME/build-tools/$build_tools/apksigner" verify --print-certs "$apk" | head -3
+          echo "SIGNED=1" >> "$GITHUB_ENV"
 
       - uses: actions/upload-artifact@v7
         if: steps.skip.outputs.skip != 'true'
@@ -103,7 +125,12 @@ jobs:
 
           Phiên bản: $VERSION · commit ${{ steps.skip.outputs.sha }}
 
-          Lưu ý: bản này ký bằng khóa debug, khác bản chính thức. Hãy gỡ bản chính thức trước khi cài. Mỗi bản build mới có thể cần gỡ rồi cài lại."
+          Lưu ý: bản này ký bằng khóa riêng, khác bản chính thức, nên hãy gỡ bản chính thức trước khi cài lần đầu."
+          if [[ "$SIGNED" == 1 ]]; then
+            notes+=" Các bản sau cài đè lên được, không cần gỡ."
+          else
+            notes+=" Bản này ký bằng khóa tạm, mỗi bản build mới cần gỡ rồi cài lại."
+          fi
           gh release delete "$TAG" -R "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true
           gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "${{ steps.skip.outputs.sha }}" \
             --title "Android Tiếng Việt $VERSION" --notes "$notes" --prerelease "$RUNNER_TEMP"/*_vi_android.apk
