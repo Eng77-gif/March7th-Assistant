@@ -87,6 +87,13 @@ def _ocr_parameters():
     return params
 
 
+try:
+    from android_vi_logs import translate as _vi_log
+except ImportError:
+    def _vi_log(message):
+        return message
+
+
 class _TaskLog(logging.Handler):
     """把任务日志转给 Kotlin，并记下当前步骤里最后一条错误，作为这一步失败的原因。
 
@@ -150,7 +157,8 @@ class _TaskLog(logging.Handler):
             level = "WARNING"
         else:
             level = "INFO"
-        self.bridge.log(time_ms, level, "TASK", message, title is not None)
+        shown = _vi_log(message) if getattr(self, "vi", False) else message
+        self.bridge.log(time_ms, level, "TASK", shown, title is not None)
 
     def flush_diagnostics(self):
         if self.diagnostics:
@@ -470,6 +478,7 @@ def run(workdir, token, sdk, version, model, is_emulator, task, settings, panel_
     original_level = log.logger.level
     effective_level = log.logger.getEffectiveLevel()
     handler = _TaskLog(bridge, visible_level=effective_level)
+    handler.vi = language == "vi_VN"
     existing_levels = [(output, output.level) for output in log.logger.handlers]
     for output, level in existing_levels:
         output.setLevel(max(level, effective_level))

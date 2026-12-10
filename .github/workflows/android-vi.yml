@@ -1,4 +1,5 @@
-# Builds the Android app (Vietnamese UI included) and publishes it as the "android-vi" release.
+# Builds the Android app (Vietnamese UI included) and publishes it as a release of this repo,
+# tagged <upstream version>-<run number> with the asset name the in-app updater looks for.
 # Signed with .github/sync/android-vi.keystore when the ANDROID_VI_KEY_PASSWORD secret is set
 # (the first such run creates the keystore and commits it), so new builds install over old ones.
 # Without the secret it stays debug-signed with a throwaway key.
@@ -34,8 +35,8 @@ jobs:
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
-      TAG: android-vi
       KEY_PASSWORD: ${{ secrets.ANDROID_VI_KEY_PASSWORD }}
+      APK: March7thAssistant_full_android.apk
     steps:
       - uses: actions/checkout@v6
         with:
@@ -46,10 +47,14 @@ jobs:
         run: |
           sha=$(git rev-parse HEAD)
           if [[ "$GITHUB_EVENT_NAME" == workflow_run ]] &&
-             gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json body -q .body 2>/dev/null | grep -q "$sha"; then
+             gh release view -R "$GITHUB_REPOSITORY" --json body -q .body 2>/dev/null | grep -q "$sha"; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          base=$(< assets/config/version.txt)
+          echo "BASE_VERSION=$base" >> "$GITHUB_ENV"
+          # Post-release number (PEP 440 "-N"): newer than the base version, and than earlier builds.
+          echo "VERSION=$base-${{ github.run_number }}" >> "$GITHUB_ENV"
 
       - uses: actions/setup-java@v5
         if: steps.skip.outputs.skip != 'true'
@@ -77,6 +82,7 @@ jobs:
         if: steps.skip.outputs.skip != 'true'
         working-directory: Android
         run: |
+          echo "$VERSION" > ../assets/config/version.txt  # versionName must equal the release tag
           uv python install 3.14.8
           python=$(uv python find --no-project 3.14.8)
           "$python" app/prepare_wheels.py app/build/wheelhouse
@@ -86,9 +92,8 @@ jobs:
             (( attempt == 3 )) && exit 1
             sleep $((15 * attempt))
           done
-          version=$(< ../assets/config/version.txt)
-          cp app/build/universal/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/March7thAssistant_${version}_vi_android.apk"
-          echo "VERSION=$version" >> "$GITHUB_ENV"
+          cp app/build/universal/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/$APK"
+          git -C .. checkout -- assets/config/version.txt
 
       - name: Sign with the fixed key
         if: steps.skip.outputs.skip != 'true' && env.KEY_PASSWORD != ''
@@ -104,33 +109,42 @@ jobs:
             git pull --rebase -q origin main && git push origin HEAD:main
           fi
           build_tools=$(sed -n 's/^m7a\.buildTools=//p' Android/gradle.properties)
-          apk=$(ls "$RUNNER_TEMP"/*_vi_android.apk)
           "$ANDROID_HOME/build-tools/$build_tools/apksigner" sign --ks "$ks" --ks-key-alias m7a-vi \
-            --ks-pass env:KEY_PASSWORD --key-pass env:KEY_PASSWORD "$apk"
-          "$ANDROID_HOME/build-tools/$build_tools/apksigner" verify --print-certs "$apk" | head -3
+            --ks-pass env:KEY_PASSWORD --key-pass env:KEY_PASSWORD "$RUNNER_TEMP/$APK"
+          "$ANDROID_HOME/build-tools/$build_tools/apksigner" verify --print-certs "$RUNNER_TEMP/$APK" | head -3
           echo "SIGNED=1" >> "$GITHUB_ENV"
 
       - uses: actions/upload-artifact@v7
         if: steps.skip.outputs.skip != 'true'
         with:
           name: android-vi
-          path: ${{ runner.temp }}/*_vi_android.apk
+          path: ${{ runner.temp }}/${{ env.APK }}
           compression-level: 0
           if-no-files-found: error
 
       - name: Publish release
         if: steps.skip.outputs.skip != 'true'
         run: |
-          notes="Bản APK Android có giao diện Tiếng Việt (tự nhận khi điện thoại đặt ngôn ngữ Tiếng Việt).
-
-          Phiên bản: $VERSION · commit ${{ steps.skip.outputs.sha }}
-
-          Lưu ý: bản này ký bằng khóa riêng, khác bản chính thức, nên hãy gỡ bản chính thức trước khi cài lần đầu."
+          # Notes for the upstream version: Vietnamese changelog section, else the Chinese one.
+          section() { awk -v v="## $BASE_VERSION" '$0==v{on=1;next} on&&/^## /{exit} on' "$1"; }
+          changes=$(section assets/docs/Changelog_vi_VN.md)
+          [[ -n "${changes//[[:space:]]/}" ]] || changes=$(section assets/docs/Changelog.md)
           if [[ "$SIGNED" == 1 ]]; then
-            notes+=" Các bản sau cài đè lên được, không cần gỡ."
+            sign_note="Bản này ký bằng khóa riêng của repo: các bản sau cài đè lên được và cập nhật được ngay trong app."
           else
-            notes+=" Bản này ký bằng khóa tạm, mỗi bản build mới cần gỡ rồi cài lại."
+            sign_note="Bản này ký bằng khóa tạm: mỗi bản build mới cần gỡ rồi cài lại."
           fi
-          gh release delete "$TAG" -R "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true
-          gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "${{ steps.skip.outputs.sha }}" \
-            --title "Android Tiếng Việt $VERSION" --notes "$notes" --prerelease "$RUNNER_TEMP"/*_vi_android.apk
+          {
+            echo "Bản Android có giao diện Tiếng Việt (tự nhận khi điện thoại đặt ngôn ngữ Tiếng Việt), dựng từ phiên bản gốc $BASE_VERSION."
+            echo
+            echo "$changes"
+            echo
+            echo "---"
+            echo "Lần đầu cài: gỡ bản chính thức (三月七小助手) trước, vì bản này ký bằng khóa khác. $sign_note"
+            echo
+            echo "commit ${{ steps.skip.outputs.sha }}"
+          } > "$RUNNER_TEMP/notes.md"
+          gh release delete android-vi -R "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true  # old rolling release
+          gh release create "$VERSION" -R "$GITHUB_REPOSITORY" --target "${{ steps.skip.outputs.sha }}" \
+            --title "March7th Assistant $VERSION (Tiếng Việt)" --notes-file "$RUNNER_TEMP/notes.md" --latest \
+            "$RUNNER_TEMP/$APK"
