@@ -22,7 +22,7 @@ A: Điện thoại Android có thể cài thẳng bản Android (cần điện t
 
 Bản Android cần cấp quyền qua Shizuku (không cần Root) hoặc Root, từ Android 11 trở lên có thể làm toàn bộ chỉ bằng điện thoại; hiện hỗ trợ Hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực, hỗ trợ server chính thức Trung Quốc, server Bilibili, server quốc tế và Cloud Star Rail (ngôn ngữ trong game phải là Tiếng Trung giản thể).
 
-Các bước tải về và cấp quyền xem [Hướng dẫn sử dụng bản Android](https://m7a.top/docs/#/assets/docs/Android) (tiếng Trung). iPhone tạm thời chưa hỗ trợ.
+Các bước tải về và cấp quyền xem [Hướng dẫn sử dụng bản Android](/assets/docs/Android_vi_VN.md). iPhone tạm thời chưa hỗ trợ.
 
 ### Q: Trợ lý khởi động chậm / không tìm thấy tệp thực thi / khởi động tiến trình thất bại / luôn bị phần mềm diệt virus xóa, phải làm sao?
 
@@ -78,7 +78,7 @@ A: Game cục bộ mặc định dùng chế độ cửa sổ chính, trong lúc
 
 - **Chế độ nền Windows (khuyên dùng)**: chọn "Nền" ở `Cài đặt → Cách chạy → Chế độ thao tác cục bộ`, xác nhận lời giải thích, sẽ có hiệu lực từ lần khởi động nhiệm vụ tiếp theo (tự động hội thoại cần tắt bật lại một lần). Cửa sổ game có thể nằm sau các cửa sổ khác nhưng không được thu nhỏ, trong lúc chạy phải giữ hệ thống không khóa; bấm và kéo sẽ tạm mượn chuột trong chốc lát, khi bạn đang di chuột thì nhiệm vụ sẽ chờ, các nhiệm vụ có sẵn lật trang bằng cách kéo, không cần tạm chuyển lên trước.
 - **Cloud Star Rail**: các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ hỗ trợ chạy nền; càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn cần toàn màn hình ở cửa sổ chính.
-- **Phân thân màn hình (thử nghiệm)**: bấm "Mở" ở `Hộp công cụ → Phân thân màn hình`, game và trợ lý chạy trong một desktop Windows độc lập, hoàn toàn không chiếm bàn phím, chuột của desktop hiện tại, cửa sổ phân thân có thể ẩn hoặc thu nhỏ; cần Windows 10/11 bản Pro hoặc Enterprise, tài khoản phải đặt mật khẩu đăng nhập, chi tiết xem [Phân thân màn hình](https://m7a.top/docs/#/assets/docs/DesktopTwin) (tiếng Trung).
+- **Phân thân màn hình (thử nghiệm)**: bấm "Mở" ở `Hộp công cụ → Phân thân màn hình`, game và trợ lý chạy trong một desktop Windows độc lập, hoàn toàn không chiếm bàn phím, chuột của desktop hiện tại, cửa sổ phân thân có thể ẩn hoặc thu nhỏ; cần Windows 10/11 bản Pro hoặc Enterprise, tài khoản phải đặt mật khẩu đăng nhập, chi tiết xem [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md).
 - **Desktop nhiều người dùng cục bộ qua Remote (không khuyên dùng)**: chạy trong một phiên người dùng Windows khác, cần vá hệ thống, có Phân thân màn hình rồi thì thường không cần nữa.
 
 Giải thích chi tiết bốn cách xem [Chạy nền](/assets/docs/Background_vi_VN.md).
@@ -113,7 +113,7 @@ A: Phương án chung quyết định làm những nhiệm vụ nào, mỗi tài
 
 ### Q: Dòng lệnh m7a.exe và trợ lý AI có chạy nhiều tài khoản được không?
 
-A: Được. Trước tiên trên giao diện đồ họa hãy thêm tài khoản và bật công tắc theo mục "账号与多账号轮流" trong [Giải thích chức năng và cài đặt](https://m7a.top/docs/#/assets/docs/Reference?id=账号与多账号轮流) (tiếng Trung), sau đó `m7a.exe main --account all` sẽ cho các tài khoản tham gia luân phiên lần lượt Chạy toàn bộ, `--account <UID hoặc tên ghi chú>` chỉ chạy một tài khoản. Dòng lệnh và trợ lý AI không thể thêm tài khoản hay bật công tắc. Nếu báo "按账号运行需要…" (chạy theo tài khoản cần…), hãy xác nhận đang chạy ở desktop chính của Windows, "Cài đặt → Cách chạy" đang chọn "Client cục bộ", và đã bật "Chạy luân phiên nhiều tài khoản".
+A: Được. Trước tiên trên giao diện đồ họa hãy thêm tài khoản và bật công tắc theo mục "Tài khoản và luân phiên nhiều tài khoản" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#tài-khoản-và-luân-phiên-nhiều-tài-khoản), sau đó `m7a.exe main --account all` sẽ cho các tài khoản tham gia luân phiên lần lượt Chạy toàn bộ, `--account <UID hoặc tên ghi chú>` chỉ chạy một tài khoản. Dòng lệnh và trợ lý AI không thể thêm tài khoản hay bật công tắc. Nếu báo "按账号运行需要…" (chạy theo tài khoản cần…), hãy xác nhận đang chạy ở desktop chính của Windows, "Cài đặt → Cách chạy" đang chọn "Client cục bộ", và đã bật "Chạy luân phiên nhiều tài khoản".
 
 ### Q: Sao đổi máy tính rồi lại báo phải lưu lại mật khẩu?
 

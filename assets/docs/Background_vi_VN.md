@@ -5,11 +5,11 @@ Muốn tiếp tục dùng máy tính trong lúc trợ lý chạy nhiệm vụ, c
 | Cách | Áp dụng cho | Ảnh hưởng tới bàn phím, chuột của bạn | Độ khó cài đặt |
 |------|------|-----------|---------|
 | Chế độ nền Windows (khuyên dùng) | Game cục bộ trên Windows | Mượn chuột trong chốc lát khi bấm, xong thì trả lại | Chỉ cần đổi trong cài đặt |
-| [Phân thân màn hình](/assets/docs/DesktopTwin.md) (thử nghiệm) | Game cục bộ trên Windows bản Pro, Enterprise | Không chiếm | Mở trong Hộp công cụ, cần mật khẩu đăng nhập tài khoản |
+| [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md) (thử nghiệm) | Game cục bộ trên Windows bản Pro, Enterprise | Không chiếm | Mở trong Hộp công cụ, cần mật khẩu đăng nhập tài khoản |
 | Cloud Star Rail | Game đám mây | Không chiếm | Bật trong cài đặt |
 | Desktop nhiều người dùng cục bộ qua Remote (không khuyên dùng) | Game cục bộ trên Windows | Không chiếm desktop hiện tại | Cần vá hệ thống, đã được Phân thân màn hình thay thế |
 
-Thường dùng Chế độ nền Windows là đủ. Khi cần hoàn toàn không chiếm bàn phím, chuột, hãy dùng [Phân thân màn hình](/assets/docs/DesktopTwin.md) (tiếng Trung), các bước bật, thao tác cửa sổ và câu hỏi thường gặp đều có trong trang riêng của nó.
+Thường dùng Chế độ nền Windows là đủ. Khi cần hoàn toàn không chiếm bàn phím, chuột, hãy dùng [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md), các bước bật, thao tác cửa sổ và câu hỏi thường gặp đều có trong trang riêng của nó.
 
 ## Chế độ nền Windows (khuyên dùng)
 
@@ -72,11 +72,11 @@ Tạm dừng, dừng sẽ nhả phím và chuột mà phần xử lý đang gi�
 
 Sau khi bật `Cloud Star Rail`, các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ không còn cần cửa sổ cố định, hỗ trợ chạy nền, cũng có thể bật chế độ không cửa sổ; càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn phải giữ toàn màn hình ở cửa sổ chính.
 
-Game đám mây không phụ thuộc cửa sổ game trên máy, cũng có thể chạy trên macOS, Linux, [Docker](/assets/docs/Docker.md) và [Termux Android](/assets/docs/Termux.md), cách bật xem mục "云·星穹铁道" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference.md#云·星穹铁道) (tiếng Trung). Game đám mây chỉ chạy một tài khoản.
+Game đám mây không phụ thuộc cửa sổ game trên máy, cũng có thể chạy trên macOS, Linux, [Docker](/assets/docs/Docker_vi_VN.md) và [Termux Android](/assets/docs/Termux_vi_VN.md), cách bật xem mục "Cloud Star Rail" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#cloud-star-rail). Game đám mây chỉ chạy một tài khoản.
 
 ## Phân thân màn hình (thử nghiệm)
 
-Các bước bật, thao tác cửa sổ và câu hỏi thường gặp xem trang riêng [Phân thân màn hình](/assets/docs/DesktopTwin.md) (tiếng Trung), ở đây chỉ giới thiệu ngắn gọn.
+Các bước bật, thao tác cửa sổ và câu hỏi thường gặp xem trang riêng [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md), ở đây chỉ giới thiệu ngắn gọn.
 
 Bấm "Mở" ở `Hộp công cụ → Phân thân màn hình`, trợ lý sẽ dùng tài khoản Windows của bạn đăng nhập thêm một desktop độc lập trên máy này, game và trợ lý chạy bên trong ở chế độ cửa sổ chính, hình ảnh hiển thị trong một cửa sổ. Khi chạy nhiệm vụ không chiếm chuột, bàn phím và cửa sổ hiện tại của bạn; cửa sổ phân thân có thể ẩn hoặc thu nhỏ, không ảnh hưởng nhiệm vụ. Nó dùng phiên con cục bộ có sẵn của Windows, không cần vá hệ thống như Desktop nhiều người dùng cục bộ qua Remote.
 
@@ -88,7 +88,7 @@ Phân thân màn hình dùng chung phương án nhiệm vụ và trạng thái h
 
 ## Desktop nhiều người dùng cục bộ qua Remote (không khuyên dùng)
 
-> Từ khi có [Phân thân màn hình](/assets/docs/DesktopTwin.md), thường không cần cách này nữa, không khuyên người dùng mới sử dụng. Nó phải vá hệ thống để một máy tính có thể đăng nhập nhiều người dùng cùng lúc. Cài đặt phức tạp, sau khi cập nhật Windows bản vá thường mất tác dụng, hệ thống đã vá còn có thể không dùng được Phân thân màn hình. Các hướng dẫn bên thứ ba từng được giới thiệu đã hết hiệu lực, phần này chỉ để tham khảo cho người đang dùng cách này.
+> Từ khi có [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md), thường không cần cách này nữa, không khuyên người dùng mới sử dụng. Nó phải vá hệ thống để một máy tính có thể đăng nhập nhiều người dùng cùng lúc. Cài đặt phức tạp, sau khi cập nhật Windows bản vá thường mất tác dụng, hệ thống đã vá còn có thể không dùng được Phân thân màn hình. Các hướng dẫn bên thứ ba từng được giới thiệu đã hết hiệu lực, phần này chỉ để tham khảo cho người đang dùng cách này.
 
 Cách làm là trên cùng một máy tính, dùng remote desktop của chính máy đó để đăng nhập thêm một phiên người dùng Windows, cho game và trợ lý chạy ở chế độ cửa sổ chính trong phiên đó, hoàn toàn không chiếm bàn phím, chuột của desktop hiện tại.
 
@@ -103,4 +103,4 @@ Muốn tự sửa tệp hệ thống, có thể tham khảo [cách sửa tệp](
 - **Chuỗi cần tìm (regex):** `39 81 3C 06 00 00 0F (?:[0-9A-F]{2} ){4}00` (thực tế chỉ cần tìm `39 81 3C 06 00 00 0F`, rồi xác nhận hai số hex phía sau khớp regex)
 - **Thay bằng:** `8B 81 38 06 00 00 39 81 3C 06 00 00 75`
 
-Đã cài loại bản vá này mà muốn chuyển sang Phân thân màn hình, hãy dùng chức năng gỡ cài đặt hoặc khôi phục của công cụ gốc để trả lại dịch vụ remote desktop gốc của Windows trước, chi tiết xem phần câu hỏi thường gặp trong [Phân thân màn hình](/assets/docs/DesktopTwin.md) (tiếng Trung).
+Đã cài loại bản vá này mà muốn chuyển sang Phân thân màn hình, hãy dùng chức năng gỡ cài đặt hoặc khôi phục của công cụ gốc để trả lại dịch vụ remote desktop gốc của Windows trước, chi tiết xem phần câu hỏi thường gặp trong [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md).
