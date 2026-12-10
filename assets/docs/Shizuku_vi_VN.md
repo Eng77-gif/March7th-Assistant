@@ -1,6 +1,6 @@
 # Hướng dẫn kích hoạt Shizuku
 
-Hướng dẫn này viết cho người dùng điện thoại chưa từng đụng tới tùy chọn nhà phát triển, gỡ lỗi USB và ADB: bắt đầu từ lần đầu mở cài đặt điện thoại, từng bước khởi động Shizuku, cuối cùng cấp quyền cho Trợ lý March 7th. Mục "Bước 2: Hoàn tất cấp quyền" trong [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md) là bản rút gọn, làm theo mà bị kẹt thì quay lại đây đối chiếu theo hãng điện thoại và hiện tượng bạn gặp.
+Hướng dẫn này viết cho người dùng điện thoại chưa từng đụng tới tùy chọn nhà phát triển, gỡ lỗi USB và ADB: bắt đầu từ lần đầu mở cài đặt điện thoại, từng bước khởi động Shizuku, cuối cùng cấp quyền cho Trợ lý March 7th. Mục "Bước 2: Cấp quyền" trong [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md) là bản rút gọn, làm theo mà bị kẹt thì quay lại đây đối chiếu theo hãng điện thoại và hiện tượng bạn gặp.
 
 Hướng dẫn ưu tiên giới thiệu HyperOS của Xiaomi / Redmi, OriginOS của vivo / iQOO, dòng ColorOS của OPPO / OnePlus / realme, cùng MagicOS của Honor, HarmonyOS / EMUI của Huawei; phía sau bổ sung Lenovo, nubia / RedMagic, Samsung và các thiết bị khác.
 
@@ -65,7 +65,7 @@ Nếu liên kết không tự nhảy tới mốc thời gian, mở video rồi k
 
 Trước tiên tìm "Cài đặt" có biểu tượng bánh răng trên màn hình chính, vào "Giới thiệu về điện thoại / Thông tin điện thoại / Thiết bị của tôi". Máy tính bảng có thể gọi là "Giới thiệu về máy tính bảng".
 
-**Xác nhận thiết bị trước:** Trợ lý bản Android yêu cầu Android 10 trở lên, điện thoại hoặc máy tính bảng 64-bit. Thiết bị Android 9 hoặc cũ hơn, dù chạy được một số phiên bản Shizuku, cũng không đáp ứng yêu cầu sử dụng hiện tại của trợ lý, xem chi tiết ở [Chuẩn bị trước khi dùng](/assets/docs/Android_vi_VN.md) trong hướng dẫn bản Android.
+**Xác nhận thiết bị trước:** Trợ lý bản Android yêu cầu Android 10 trở lên, điện thoại hoặc máy tính bảng 64-bit. Thiết bị Android 9 hoặc cũ hơn, dù chạy được một số phiên bản Shizuku, cũng không đáp ứng yêu cầu sử dụng hiện tại của trợ lý, xem chi tiết ở [Chuẩn bị trước khi dùng](/assets/docs/Android_vi_VN.md#chuẩn-bị-trước-khi-dùng) trong hướng dẫn bản Android.
 
 Ở đây có thể hiển thị cùng lúc hai cái tên:
 
@@ -185,7 +185,7 @@ Không tìm thấy thì tìm "Tùy chọn nhà phát triển" ở ô tìm kiếm
 5. Nếu hệ thống yêu cầu đăng nhập tài khoản Xiaomi, xác minh qua mạng hoặc lắp thẻ SIM, hãy làm theo yêu cầu thực tế máy hiển thị; không phải phiên bản nào cũng có điều kiện xác minh giống nhau.
 6. Android 11 trở lên thì tìm tiếp "Gỡ lỗi không dây". Tìm thấy thì vào [Cách A](#_4-cách-a-chỉ-dùng-điện-thoại-kích-hoạt-qua-gỡ-lỗi-không-dây); Android 10 hoặc không tìm thấy lối vào này, vào [Cách B](#_5-cách-b-kích-hoạt-qua-máy-tính-và-cáp-usb).
 
-**"Gỡ lỗi USB" và "Gỡ lỗi USB (Cài đặt bảo mật)" là hai công tắc.** Cái trước đã bật không có nghĩa là cái sau cũng bật. Quan hệ giữa cài đặt bảo mật bổ sung và mô phỏng chạm xem [sổ tay Shizuku][S1] và mục [Lưu ý trong lúc chạy](/assets/docs/Android_vi_VN.md) của hướng dẫn bản Android.
+**"Gỡ lỗi USB" và "Gỡ lỗi USB (Cài đặt bảo mật)" là hai công tắc.** Cái trước đã bật không có nghĩa là cái sau cũng bật. Quan hệ giữa cài đặt bảo mật bổ sung và mô phỏng chạm xem [sổ tay Shizuku][S1] và mục [Lưu ý trong lúc chạy](/assets/docs/Android_vi_VN.md#lưu-ý-trong-lúc-chạy) của hướng dẫn bản Android.
 
 #### Hai vấn đề người dùng Xiaomi hay gặp nhất
 
@@ -326,7 +326,7 @@ Nếu công tắc gỡ lỗi USB không bật được, trước tiên xác nh�
 
 Một số hệ thống hiện chạy được một số APK qua môi trường tương thích như "卓易通" (Zhuoyitong), nhưng đó là một lớp môi trường chạy khác; ứng dụng Android cài vào môi trường tương thích không có nghĩa là đã có quyền Shizuku cho hệ thống điện thoại gốc. Xem [giải thích chính thức của Huawei][S22].
 
-Hiện chưa có cách kích hoạt Shizuku gốc nào đã được xác minh, người mới làm theo được, trợ lý bản Android tạm thời cũng không dùng được trên loại hệ thống này. Hãy chuyển sang thiết bị khác đáp ứng [yêu cầu bản Android](/assets/docs/Android_vi_VN.md), hoặc dùng [bản PC](/assets/docs/Tutorial_vi_VN.md); đừng vì hướng dẫn này mà hạ cấp, flash ROM.
+Hiện chưa có cách kích hoạt Shizuku gốc nào đã được xác minh, người mới làm theo được, trợ lý bản Android tạm thời cũng không dùng được trên loại hệ thống này. Hãy chuyển sang thiết bị khác đáp ứng [yêu cầu bản Android](/assets/docs/Android_vi_VN.md#chuẩn-bị-trước-khi-dùng), hoặc dùng [bản PC](/assets/docs/Tutorial_vi_VN.md); đừng vì hướng dẫn này mà hạ cấp, flash ROM.
 
 ### 3.6 Lenovo, nubia / RedMagic, Samsung và các Android khác
 
@@ -719,7 +719,7 @@ Trước tiên tìm các tùy chọn như "Pin", "Chạy nền", "Không hạn c
 
 **Khóa nền không phải công tắc đảm bảo chạy mãi mãi.** Vẫn cần xác nhận qua trạng thái trang chủ.
 
-Khi bản thân March 7th chạy nhiệm vụ, cũng có thể cần quyền chạy nền. Có thể vào "Chạy nền và tiết kiệm pin (后台运行与省电)" trong "Cài đặt (设置)" của trợ lý, xử lý theo giải thích trong ứng dụng; nếu là game bị dọn, thì kiểm tra riêng cho game đó, không cần đổi mọi ứng dụng trên điện thoại sang không hạn chế. Xem mục [Lưu ý trong lúc chạy](/assets/docs/Android_vi_VN.md) của hướng dẫn bản Android.
+Khi bản thân March 7th chạy nhiệm vụ, cũng có thể cần quyền chạy nền. Có thể vào "Chạy nền và tiết kiệm pin (后台运行与省电)" trong "Cài đặt (设置)" của trợ lý, xử lý theo giải thích trong ứng dụng; nếu là game bị dọn, thì kiểm tra riêng cho game đó, không cần đổi mọi ứng dụng trên điện thoại sang không hạn chế. Xem mục [Lưu ý trong lúc chạy](/assets/docs/Android_vi_VN.md#lưu-ý-trong-lúc-chạy) của hướng dẫn bản Android.
 
 ### 7.4 Dịch vụ khởi động xong thì dừng rất nhanh
 
@@ -982,7 +982,7 @@ Trang chủ bản thedjchi hiển thị phiên bản dịch vụ vẫn là **13.
 
 **Chương này chỉ dành cho người dùng đã Root xong.** Không biết Root là gì thì tiếp tục dùng cách không dây hoặc máy tính ở trên.
 
-Điện thoại đã Root có thể chọn thẳng **Root** ở đầu hướng dẫn quyền của trợ lý, không cần Shizuku, các bước xem mục "Cách 2: Root" trong [hướng dẫn bản Android](/assets/docs/Android_vi_VN.md). Khi cách Root gặp vấn đề, muốn chuyển sang Shizuku, có thể dùng Root để khởi động Shizuku:
+Điện thoại đã Root có thể chọn thẳng **Root** ở đầu hướng dẫn quyền của trợ lý, không cần Shizuku, các bước xem mục [Cách 2: Root](/assets/docs/Android_vi_VN.md#cách-2-root) trong hướng dẫn bản Android. Khi cách Root gặp vấn đề, muốn chuyển sang Shizuku, có thể dùng Root để khởi động Shizuku:
 
 1. Mở Shizuku.
 2. Tìm mục "Khởi động (cho thiết bị đã root)" (Start for rooted devices), bấm "Khởi động".

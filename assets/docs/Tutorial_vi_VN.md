@@ -1,10 +1,10 @@
 # Hướng dẫn sử dụng
 
-> Muốn dùng trên điện thoại Android? Hãy xem [Hướng dẫn bản Android](/assets/docs/Android.md) (tiếng Trung). Trang này nói về bản máy tính.
+> Muốn dùng trên điện thoại Android? Hãy xem [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md). Trang này nói về bản máy tính.
 
 Bài hướng dẫn này bắt đầu từ bước tải về, dẫn bạn từng bước tới mục tiêu "mỗi ngày để Trợ lý March 7th tự làm xong nhiệm vụ hằng ngày". Nếu dùng lần đầu, chỉ cần đọc một lượt từ trên xuống là đủ.
 
-Muốn tra toàn bộ tùy chọn của một cài đặt, hoặc tìm hiểu cách dùng nâng cao như dòng lệnh, thư mục dữ liệu, hãy xem [Giải thích chức năng và cài đặt](/assets/docs/Reference.md) (tiếng Trung).
+Muốn tra toàn bộ tùy chọn của một cài đặt, hoặc tìm hiểu cách dùng nâng cao như dòng lệnh, thư mục dữ liệu, hãy xem [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md).
 
 ## Chuẩn bị trước khi bắt đầu
 
@@ -105,7 +105,7 @@ Bước trước không dùng được hoặc đã cày xong thì mới tới b�
 
 Mới bắt đầu dùng thì chỉ cần chọn phó bản muốn cày ở "Phó bản mặc định" là được, hai bước đầu có thể tạm bỏ qua. Muốn dùng Năng Lượng Khai Phá dự trữ hoặc Nhiên Liệu khi không đủ Năng Lượng Khai Phá, hãy bật ở "Nhiệm vụ → Tiêu thể lực → Khi không đủ Năng Lượng Khai Phá".
 
-Muốn xem toàn bộ tùy chọn của Tiêu thể lực, xem mục "清体力" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference.md#清体力).
+Muốn xem toàn bộ tùy chọn của Tiêu thể lực, xem mục "Tiêu thể lực" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#tiêu-thể-lực).
 
 ## Tự động chạy mỗi ngày
 
@@ -141,7 +141,7 @@ Nội dung hằng tuần mặc định không bật hết. Muốn Chạy toàn b
 
 > "Vũ Trụ Mô Phỏng" trong cùng trang đã ngừng bảo trì, gặp vấn đề hãy chuyển sang dùng Vũ Trụ Phân Kỳ.
 
-Toàn bộ tùy chọn của từng nhiệm vụ, xem mục "任务" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference.md#任务).
+Toàn bộ tùy chọn của từng nhiệm vụ, xem mục "Nhiệm vụ" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#nhiệm-vụ).
 
 ## Xem kết quả chạy
 
@@ -162,7 +162,7 @@ Nếu bạn có nhiều tài khoản, trợ lý có thể làm lần lượt cho
 3. Trong game đổi sang đăng nhập tài khoản tiếp theo, lặp lại bước 2. Khi đăng xuất tài khoản server chính thức Trung Quốc, nhớ chọn "Đăng xuất và giữ bản ghi đăng nhập".
 4. Bật "Chạy luân phiên nhiều tài khoản", rồi bấm "Chạy luân phiên tất cả".
 
-Khi thêm còn phải điền thông tin gì, hai cách đổi tài khoản khác nhau thế nào, xem mục "账号与多账号轮流" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference.md#账号与多账号轮流).
+Khi thêm còn phải điền thông tin gì, hai cách đổi tài khoản khác nhau thế nào, xem mục "Tài khoản và luân phiên nhiều tài khoản" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#tài-khoản-và-luân-phiên-nhiều-tài-khoản).
 
 ## Gặp sự cố
 
@@ -189,11 +189,11 @@ Khi tạm thời không báo cáo được (ví dụ mạng kém), bấm "Xuất
 
 ## Tài liệu khác
 
-- [Giải thích chức năng và cài đặt](/assets/docs/Reference.md) (tiếng Trung): giải thích đầy đủ từng trang, từng cài đặt, cùng dòng lệnh và thư mục dữ liệu.
+- [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md): giải thích đầy đủ từng trang, từng cài đặt, cùng dòng lệnh và thư mục dữ liệu.
 - [Câu hỏi thường gặp](/assets/docs/FAQ_vi_VN.md): cách giải quyết lỗi, nhận diện thất bại, nhiều tài khoản…
 - [Chạy nền](/assets/docs/Background_vi_VN.md): vừa treo máy vừa dùng máy tính.
 - [Quy trình](/assets/docs/Workflow_vi_VN.md): tự ghép các bước tự động hóa.
-- [Hướng dẫn bản Android](/assets/docs/Android.md) (tiếng Trung): dùng trực tiếp trên điện thoại Android.
-- [Trợ lý AI](/assets/docs/Agent.md) (tiếng Trung): để trợ lý AI giúp bạn điều khiển trợ lý.
-- [Phân thân màn hình](/assets/docs/DesktopTwin.md) (tiếng Trung): chạy game trong một màn hình khác, hoàn toàn không chiếm màn hình hiện tại.
-- [Triển khai Docker](/assets/docs/Docker.md) và [Triển khai Termux trên Android](/assets/docs/Termux.md) (tiếng Trung): chạy bằng game đám mây trên máy chủ hoặc điện thoại.
+- [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md): dùng trực tiếp trên điện thoại Android.
+- [Trợ lý AI](/assets/docs/Agent_vi_VN.md): để trợ lý AI giúp bạn điều khiển trợ lý.
+- [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md): chạy game trong một màn hình khác, hoàn toàn không chiếm màn hình hiện tại.
+- [Triển khai Docker](/assets/docs/Docker_vi_VN.md) và [Triển khai Termux trên Android](/assets/docs/Termux_vi_VN.md): chạy bằng game đám mây trên máy chủ hoặc điện thoại.
