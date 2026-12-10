@@ -61,6 +61,14 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+          cache: gradle
+
+      # Native wheels come from pypi.flet.dev, which is often unreachable; keep them between runs.
+      - uses: actions/cache@v4
+        if: steps.skip.outputs.skip != 'true'
+        with:
+          path: Android/app/build/wheelhouse/.upstream
+          key: native-wheels-${{ hashFiles('Android/app/native-wheels.txt') }}
 
       - uses: astral-sh/setup-uv@v8.1.0
         if: steps.skip.outputs.skip != 'true'
@@ -91,7 +99,8 @@ jobs:
           mkdir -p "$cache"
           while IFS= read -r ref; do
             url=${ref%%#*}
-            curl -4 -fsSL --retry 5 --retry-all-errors --retry-delay 5 -o "$cache/${url##*/}" "$url"
+            [[ -s "$cache/${url##*/}" ]] ||
+              curl -4 -fsSL --retry 5 --retry-all-errors --retry-delay 5 -o "$cache/${url##*/}" "$url" || true
           done < app/native-wheels.txt
           "$python" app/prepare_wheels.py app/build/wheelhouse
           for attempt in 1 2 3; do
