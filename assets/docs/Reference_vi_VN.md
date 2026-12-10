@@ -32,7 +32,7 @@ Game cục bộ muốn vừa dùng máy tính vừa chạy, có thể chọn "N�
 Tổng quan là trang đầu tiên bạn thấy khi mở trợ lý.
 
 - **Khu chào hỏi** hiển thị trạng thái chạy hiện tại. Khi sẵn sàng thì bấm "Bắt đầu Chạy toàn bộ", hoặc bấm "Chạy một mục" để chọn nhiệm vụ mà cách kết nối hiện tại hỗ trợ. Chạy xong có thể xem kết quả, thử lại hoặc chạy tiếp, bấm "Về trang chủ" cạnh nút chính để chọn lại nhiệm vụ. Bấm "Về kết quả chạy" để quay lại trang kết quả vừa rồi. Khi lần chạy chưa hoàn thành, khu chào hỏi hiện "Cần xử lý", bấm "Báo cáo sự cố" để gửi lần chạy này cho nhà phát triển, xem mục "Báo cáo sự cố" bên dưới. Nhấp chuột phải vào khu chào hỏi để đổi hình nền, khôi phục hình nền mặc định, hoặc hiện/ẩn nhân vật chibi.
-- **Năng Lượng Khai Phá**: tính từ giá trị ghi lần trước, ước tính hồi 1 điểm mỗi 6 phút, có thể lệch vài điểm so với trong game. Phải chạy Tiêu thể lực một lần mới hiển thị.
+- **Sức Mạnh Khai Phá**: tính từ giá trị ghi lần trước, ước tính hồi 1 điểm mỗi 6 phút, có thể lệch vài điểm so với trong game. Phải chạy Tiêu thể lực một lần mới hiển thị.
 - **Huấn luyện hằng ngày, nội dung hằng tuần tuần này và lần chạy hẹn giờ tiếp theo**: nhìn qua là biết hôm nay và tuần này còn gì.
 - **Chạy toàn bộ sẽ làm** liệt kê kế hoạch lần chạy tiếp theo theo thứ tự. "Hôm nay đã xong ↻" nghĩa là hôm nay đã làm, lần Chạy toàn bộ tiếp theo vẫn sẽ chạy. Nhiệm vụ hằng tuần "Tuần này đã xong" sẽ bị bỏ qua, cho tới lần làm mới tuần tiếp theo. Mở liên kết ở dưới để xem các mục chưa bật hoặc đã ngừng. "Sắp xếp lại" ở góc trên bên phải dùng để đổi thứ tự các mục, xem mục "Sắp xếp lại" bên dưới.
 - **Khởi động nhanh**: mặc định có hai nút khởi động một chạm "Hằng ngày", "Tiêu thể lực", và hai menu thả xuống "Chiến Tranh Tiền Tệ", "Vũ Trụ Phân Kỳ", chỉ hiện các thao tác mà cách kết nối hiện tại hỗ trợ. Bấm "Sửa" để thêm thao tác hay dùng, đổi tên, chọn biểu tượng có sẵn, đổi thứ tự, hoặc gom nhiều thao tác vào một menu, bấm "Lưu" mới có hiệu lực.
@@ -57,15 +57,15 @@ Nhiệm vụ chưa bật sẽ tự bỏ qua. Nhiệm vụ đã xác định là 
 Muốn làm xong nhiệm vụ hằng ngày trước rồi mới chạy nội dung hằng tuần tốn thời gian, có thể bấm "Sắp xếp lại" ở góc trên bên phải mục "Chạy toàn bộ sẽ làm" ở Tổng quan, dùng Lên, Xuống sắp xếp xong rồi bấm "Lưu". Thứ tự cũng như các cài đặt nhiệm vụ khác, được lưu theo phương án của tài khoản hiện tại; "Khôi phục mặc định" quay về thứ tự mặc định ở trên.
 
 - Các mục từ mã đổi quà tới Tiêu thể lực gọi chung là "Chuẩn bị hằng ngày", di chuyển cả nhóm: tra huấn luyện hỗ trợ sẽ xem Huấn luyện hằng ngày có cần mượn nhân vật hỗ trợ không, sự kiện, Dư Âm Chiến Trận và Tiêu thể lực dựa vào đó để quyết định có mượn không, dọn Di Vật hằng tuần và mục tiêu bồi dưỡng cũng phải làm xong trước khi đánh.
-- Huấn luyện hằng ngày luôn nằm sau Chuẩn bị hằng ngày, vì các nhiệm vụ huấn luyện như tiêu Năng Lượng Khai Phá, mượn nhân vật hỗ trợ phải chờ Tiêu thể lực xong.
+- Huấn luyện hằng ngày luôn nằm sau Chuẩn bị hằng ngày, vì các nhiệm vụ huấn luyện như tiêu Sức Mạnh Khai Phá, mượn nhân vật hỗ trợ phải chờ Tiêu thể lực xong.
 - Khi Huấn luyện hằng ngày hoặc nhận thưởng hằng ngày được xếp trước nhiệm vụ khác, cuối Chạy toàn bộ sẽ thêm một mục "Nhận thưởng kết thúc", nhận lại phần thưởng Huấn luyện và Huân Chương Vô Danh mà các nhiệm vụ sau tiện tay hoàn thành.
-- Nhiệm vụ xếp trước dùng Năng Lượng Khai Phá trước. Ví dụ khi bật "Tự chạy Chiết Xuất Trang Sức nhanh", xếp phần thưởng điểm Chiến Tranh Tiền Tệ trước Chuẩn bị hằng ngày thì Năng Lượng Khai Phá sẽ được dùng cho Chiết Xuất Trang Sức trước.
+- Nhiệm vụ xếp trước dùng Sức Mạnh Khai Phá trước. Ví dụ khi bật "Tự chạy Chiết Xuất Trang Sức nhanh", xếp phần thưởng điểm Chiến Tranh Tiền Tệ trước Chuẩn bị hằng ngày thì Sức Mạnh Khai Phá sẽ được dùng cho Chiết Xuất Trang Sức trước.
 
 Khi cách chạy là "Thiết bị Android" hoặc dùng app bản Android, thứ tự Chạy toàn bộ cố định, không điều chỉnh được.
 
 ### Tiêu thể lực
 
-Tiêu thể lực tiêu Năng Lượng Khai Phá theo thứ tự trong "Cày gì", số lần khiêu chiến tự tính, các tùy chọn như Năng Lượng Khai Phá dự trữ, Nhiên Liệu và nhân vật hỗ trợ cũng có hiệu lực cùng lúc.
+Tiêu thể lực tiêu Sức Mạnh Khai Phá theo thứ tự trong "Cày gì", số lần khiêu chiến tự tính, các tùy chọn như Sức Mạnh Khai Phá dự trữ, Nhiên Liệu và nhân vật hỗ trợ cũng có hiệu lực cùng lúc.
 
 Nếu tắt công tắc ở "Nhiệm vụ → Tiêu thể lực → Đưa vào Chạy toàn bộ", `Chạy toàn bộ` và `Hằng ngày` sẽ bỏ qua cả Dư Âm Chiến Trận lẫn Tiêu thể lực. Chạy riêng `Tiêu thể lực` không bị ảnh hưởng bởi công tắc này.
 
@@ -75,7 +75,7 @@ Nếu tắt công tắc ở "Nhiệm vụ → Tiêu thể lực → Đưa vào C
 
 1. **Kế hoạch thể lực**: cày theo phó bản và số lần trong danh sách. Khi không đánh dấu "Xong kế hoạch rồi cày tiếp", cày xong kế hoạch là dừng.
 2. **Mục tiêu bồi dưỡng**: bật "Bật mục tiêu bồi dưỡng" thì tự khớp phó bản Vết Tích hoặc Di Vật theo mục tiêu bồi dưỡng trong game. Chưa bật hoặc không nhận diện được mục tiêu bồi dưỡng thì bỏ qua, quay về phó bản mặc định.
-3. **Phó bản mặc định**: dùng "Loại phó bản" và "Tên phó bản" để chọn phó bản cần cày, chương trình tự tính số lần theo Năng Lượng Khai Phá.
+3. **Phó bản mặc định**: dùng "Loại phó bản" và "Tên phó bản" để chọn phó bản cần cày, chương trình tự tính số lần theo Sức Mạnh Khai Phá.
 
 Nếu phát hiện sự kiện nhân đôi như `位面分裂` (Planar Fissure), sẽ dùng phó bản đã chọn cho loại tương ứng trong "Tên phó bản" để hoàn thành.
 
@@ -85,10 +85,10 @@ Chi tiết mục tiêu bồi dưỡng:
 - "Số lần Chiết Xuất Trang Sức mỗi tuần": số lần chạy Chiết Xuất Trang Sức sau khi đủ tài nguyên mục tiêu, thời gian còn lại cày Hang Xâm Thực.
 - "Chỉ dùng phó bản tùy chỉnh khi nhận diện được Hang Xâm Thực/Chiết Xuất Trang Sức": khi mục tiêu bồi dưỡng chỉ gồm hai loại phó bản này, chuyển sang cày phó bản mặc định bạn đã cấu hình.
 
-#### Khi không đủ Năng Lượng Khai Phá
+#### Khi không đủ Sức Mạnh Khai Phá
 
-- "Dùng Năng Lượng Khai Phá dự trữ": mỗi mục phó bản bổ sung tối đa một lần, số lượng theo cửa sổ bật lên trong game.
-- "Dùng Nhiên Liệu": khi bật cùng Năng Lượng Khai Phá dự trữ, dùng hết Năng Lượng Khai Phá dự trữ mới dùng Nhiên Liệu.
+- "Dùng Sức Mạnh Khai Phá dự trữ": mỗi mục phó bản bổ sung tối đa một lần, số lượng theo cửa sổ bật lên trong game.
+- "Dùng Nhiên Liệu": khi bật cùng Sức Mạnh Khai Phá dự trữ, dùng hết Sức Mạnh Khai Phá dự trữ mới dùng Nhiên Liệu.
 - "Ưu tiên dùng vé trợ nhiên (thử nghiệm)": ở bản máy tính, Đài Hoa và Bóng Ngưng Trệ ưu tiên cày nhanh, sẽ giữ lại huấn luyện hỗ trợ, không đủ vé thì chuyển sang khiêu chiến thường.
 
 #### Chiến đấu và nhân vật hỗ trợ
@@ -115,7 +115,7 @@ Trang này còn có hai cách hoàn thành bổ sung:
 Bật lên sẽ kiểm tra các sự kiện sau:
 
 - "Điểm danh hằng ngày": tự nhận "Vé Tàu Sao Đặc Biệt" hoặc "Ngọc Sao", gồm các quà đăng nhập theo sự kiện và quà lễ hội.
-- "花藏繁生" (Garden of Plenty), "异器盈界" (Realm of the Strange), "位面分裂" (Planar Fissure): khi có số lần nhân đôi, Năng Lượng Khai Phá lần lượt được ưu tiên dùng cho Đài Hoa, Hang Xâm Thực và Chiết Xuất Trang Sức.
+- "花藏繁生" (Garden of Plenty), "异器盈界" (Realm of the Strange), "位面分裂" (Planar Fissure): khi có số lần nhân đôi, Sức Mạnh Khai Phá lần lượt được ưu tiên dùng cho Đài Hoa, Hang Xâm Thực và Chiết Xuất Trang Sức.
 - "Thông báo điểm nóng sự kiện": mỗi lần chạy gửi một thông báo kèm ảnh chụp điểm nóng sự kiện.
 
 ### Nhận phần thưởng
@@ -139,7 +139,7 @@ Trước khi dùng hãy mở hết các điểm neo cần thiết, và hoàn th�
 
 ### Dư Âm Chiến Trận
 
-Bật lên thì Chạy toàn bộ sẽ ưu tiên dùng Năng Lượng Khai Phá hoàn thành ba lượt `Dư Âm Chiến Trận` mỗi tuần.
+Bật lên thì Chạy toàn bộ sẽ ưu tiên dùng Sức Mạnh Khai Phá hoàn thành ba lượt `Dư Âm Chiến Trận` mỗi tuần.
 
 - "Phó bản Dư Âm Chiến Trận": chọn mỗi tuần đánh boss nào. Khi bật `Nhiệm vụ → Tiêu thể lực → Cày gì → Bật mục tiêu bồi dưỡng`, mục tiêu bồi dưỡng có Dư Âm Chiến Trận thì đánh nó, không có mới đánh boss chọn ở đây.
 - "Bắt đầu Dư Âm Chiến Trận từ thứ mấy": hoãn ngày bắt đầu đánh. Ví dụ chọn thứ Năm, thứ Hai tới thứ Tư không đánh, thứ Năm tới Chủ nhật mới đánh.
@@ -155,7 +155,7 @@ Cấu hình thường dùng:
 - "Cấu hình nhanh" có "Cày điểm tuần", "Cày điểm thăng cấp", "Leo cấp bậc". Cày điểm thăng cấp dùng Ván cờ ép xung A4-6, chưa mở khóa thì dùng mức cao nhất đã mở khóa.
 - "Loại": Ván cờ tiêu chuẩn hoặc Ván cờ ép xung. Mặc định dùng Ván cờ ép xung, phải mở khóa trong game trước.
 - "Độ khó cấp bậc": cấp bậc hiện tại, cấp bậc thấp nhất, cấp bậc cao nhất hoặc mức trần điểm thăng cấp, mặc định cấp bậc thấp nhất.
-- "Tự chạy Chiết Xuất Trang Sức nhanh": sau khi nhận phần thưởng điểm, tự dùng Máy Nhập Vai Sâu (深度沉浸器) để Chiết Xuất Trang Sức nhanh.
+- "Tự chạy Chiết Xuất Trang Sức nhanh": sau khi nhận phần thưởng điểm, tự dùng Thiết Bị Kết Nối Sâu (深度沉浸器) để Chiết Xuất Trang Sức nhanh.
 - "Thứ tự ưu tiên lựa chọn đầu tư": thứ tự chọn môi trường đầu tư và chiến lược đầu tư.
 - "Ván chưa xong": khi gặp ván chưa đánh xong, chọn kết toán rồi bắt đầu ván mới, hoặc tiếp tục tiến độ theo chiến lược hiện tại.
 - "Bật chế độ speedrun" trong "Chiến đấu và nâng cao" chỉ xử lý trang bị ở nút boss; "Tổng thời gian giới hạn" là số phút của một lần chạy, 0 nghĩa là không giới hạn.
@@ -176,7 +176,7 @@ Bật "Đưa vào Chạy toàn bộ" thì Chạy toàn bộ sẽ kiểm tra ph�
 - "Loại": Suy diễn thường hoặc Suy diễn chu kỳ, mặc định Suy diễn chu kỳ.
 - "Cấp độ khó": 1 tới 6, số càng lớn càng khó, 6 tương ứng chế độ Bậc Sao của Suy diễn thường, mặc định 5.
 - "Thứ tự ưu tiên trạm": tùy chỉnh thứ tự trạm khi "Chọn trạm tiếp theo".
-- "Tự chạy Chiết Xuất Trang Sức": sau khi nhận phần thưởng điểm tự Chiết Xuất Trang Sức, tiêu hao Máy Nhập Vai.
+- "Tự chạy Chiết Xuất Trang Sức": sau khi nhận phần thưởng điểm tự Chiết Xuất Trang Sức, tiêu hao Thiết Bị Kết Nối.
 - "Bật chế độ tương thích hiệu năng thấp": chỉ nên bật trên thiết bị yếu, có thể tăng tỉ lệ thành công khi tương tác sự kiện và cửa không gian. Game đám mây bắt buộc dùng chế độ này.
 - "Tự ghi bản lưu Vũ Trụ Phân Kỳ": khám phá thành công thì lưu vào ô lưu trống đầu tiên, đầy ô lưu thì bỏ qua.
 

@@ -414,7 +414,7 @@ _TABLE = {
     '饰品提取已结算 {a} 次':
         'Chiết Xuất Trang Sức đã kết toán {a} lần',
     '饰品提取 · {a}，挑战 {b} 次，使用沉浸器 {c} 个和开拓力 {d} 点':
-        'Chiết Xuất Trang Sức · {a}, đánh {b} lần, dùng {c} Máy Đắm Chìm và {d} Năng Lượng Khai Phá',
+        'Chiết Xuất Trang Sức · {a}, đánh {b} lần, dùng {c} Thiết Bị Kết Nối và {d} Sức Mạnh Khai Phá',
     '饰品提取查找{a}失败：{b}，检查当前编队':
         'Chiết Xuất Trang Sức không tìm được {a}: {b}, kiểm tra đội hình hiện tại',
     '已确认饰品提取战败，重试 {a}/{b}':
@@ -452,9 +452,9 @@ _TABLE = {
     '生存索引查找副本超时：已超出等待预算 {a}s':
         'Tìm phó bản trong Chỉ Mục Sinh Tồn quá thời gian: đã vượt thời gian chờ {a}s',
     '补充开拓力出现异常，将重新进入生存索引：{a}':
-        'Bổ sung Năng Lượng Khai Phá gặp lỗi, sẽ vào lại Chỉ Mục Sinh Tồn: {a}',
+        'Bổ sung Sức Mạnh Khai Phá gặp lỗi, sẽ vào lại Chỉ Mục Sinh Tồn: {a}',
     '开拓力不足，结束本副本项':
-        'Không đủ Năng Lượng Khai Phá, kết thúc phó bản này',
+        'Không đủ Sức Mạnh Khai Phá, kết thúc phó bản này',
     '生存索引分类点按未送达，重试 {a}/3':
         'Bấm mục phân loại Chỉ Mục Sinh Tồn không tới, thử lại {a}/3',
     '副本进入等待预算已到期，终态复核确认已到达目标副本 {a}':
@@ -718,15 +718,15 @@ _TABLE = {
     '资源不足，保留当前计划的 {a} 次及后续计划':
         'Không đủ tài nguyên, giữ lại {a} lần của kế hoạch hiện tại và các kế hoạch sau',
     '沉浸器：{a}/12':
-        'Máy Đắm Chìm: {a}/12',
+        'Thiết Bị Kết Nối: {a}/12',
     '沉浸器库存按 0 个安排挑战（{a}）':
-        'Xếp lượt đánh với 0 Máy Đắm Chìm trong kho ({a})',
+        'Xếp lượt đánh với 0 Thiết Bị Kết Nối trong kho ({a})',
     '开拓力由 {a} 补充至 {b}':
-        'Năng Lượng Khai Phá được bổ sung từ {a} lên {b}',
+        'Sức Mạnh Khai Phá được bổ sung từ {a} lên {b}',
     '补充步骤出现异常（{a}），按已确认的开拓力继续清体力':
-        'Bước bổ sung gặp lỗi ({a}), tiêu thể lực theo Năng Lượng Khai Phá đã xác nhận',
+        'Bước bổ sung gặp lỗi ({a}), tiêu thể lực theo Sức Mạnh Khai Phá đã xác nhận',
     '补充开拓力弹窗识别画面已过期，等待新画面后再关闭':
-        'Hình ảnh nhận dạng popup bổ sung Năng Lượng Khai Phá đã cũ, chờ khung hình mới rồi đóng',
+        'Hình ảnh nhận dạng popup bổ sung Sức Mạnh Khai Phá đã cũ, chờ khung hình mới rồi đóng',
     '{a}：未能切换到队伍 {b}（{c}：{d}）':
         '{a}: không chuyển được sang đội {b} ({c}: {d})',
     '已领取{a}':

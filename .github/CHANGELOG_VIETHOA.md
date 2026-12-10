@@ -2,6 +2,8 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Đổi cách đánh số bản: `v2026.12.10.1`, `.2`... thay cho `-<số lần build>`
+- Sửa thuật ngữ theo bản VN chính thức: Sức Mạnh Khai Phá, Thiết Bị Kết Nối, Phụ Kiện Vị Diện
 - Android: dịch nốt log tiếng Trung còn sót (OCR, vào game, nhận thưởng, tiêu thể lực, kết thúc lượt...)
 - Tách release note: Việt hóa / bản gốc
 - Android: tự resume khi tải update bị rớt mạng (thử lại 5 lần)
