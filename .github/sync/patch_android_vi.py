@@ -25,9 +25,15 @@ EDITS = {
     UI + "UpdateHistory.kt": [
         ('CHANGELOG_PATH = "assets/docs/Changelog.md"', 'CHANGELOG_PATH = "assets/docs/Changelog_vi_VN.md"'),
         ('"https://github.com/moesnow/March7thAssistant/blob/', f'"https://github.com/{REPO}/blob/'),
-        # Our tags (v<upstream>-<build>) have no changelog heading; show the history as partial.
+        # Our tags (v<upstream>.<n>) have no changelog heading; show the history as partial.
         ('    require(recorded != null || target.isPrerelease) { "累计更新日志未包含目标版本" }\n',
          '    // vi build: a tag without its own changelog heading still shows its release notes\n'),
+        # Card 1 "vX.Y.Z.n (Việt hóa)": our notes (upstream part is in an m7a:hide block); card 2: the upstream base version.
+        ('    val latest = VersionNote(release.version, ',
+         '    val latest = VersionNote("${release.version} (Việt hóa)", '),
+        ('    return UpdateHistory(listOf(latest) + skipped, partial = recorded == null || versions.firstKey() > installed)\n',
+         '    val base = versions.lowerEntry(target)?.takeIf { recorded == null && it.key <= installed }?.value\n'
+         '    return UpdateHistory(listOf(latest) + listOfNotNull(base) + skipped, partial = versions.firstKey() > installed)\n'),
     ],
     # A 164 MB download over mobile data often drops once; resume it a few times before giving up.
     UI + "UpdateApkStore.kt": [
