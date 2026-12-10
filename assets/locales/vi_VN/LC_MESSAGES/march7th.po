@@ -535,7 +535,7 @@ msgstr "Ghi nhớ lựa chọn, lần sau không hỏi lại"
 
 #: app/card/messagebox_custom.py:1414
 msgid "当没有匹配到任何规则时，默认出战队伍："
-msgstr "Đội xuất chiến mặc định khi không khớp quy tắc nào:"
+msgstr "Đội xuất chiến mặc định khi không khớp quy tắc nào: "
 
 #: app/card/messagebox_custom.py:1435
 msgid "添加"
@@ -543,7 +543,7 @@ msgstr "Thêm"
 
 #: app/card/messagebox_custom.py:1503
 msgid "队伍："
-msgstr "Đội:"
+msgstr "Đội: "
 
 #: app/card/pushsettingcard1.py:155
 msgid "查询天数"
@@ -2575,904 +2575,949 @@ msgstr "ID phòng"
 
 #: app/setting_interface.py:1250
 msgid "目标房间 ID，例如 !xxx:matrix.org"
-msgstr ""
+msgstr "ID phòng đích, ví dụ !xxx:matrix.org"
 
 #: app/setting_interface.py:1252
 msgid "文字与图片分开发送"
-msgstr ""
+msgstr "Gửi chữ và ảnh riêng"
 
 #: app/setting_interface.py:1252
 msgid "是否分开发送文字和图片，避免部分客户端不显示文字"
 msgstr ""
+"Có gửi chữ và ảnh riêng hay không, để tránh một số ứng dụng không hiển thị "
+"chữ"
 
 #: app/setting_interface.py:1316
 msgid "Server酱·Turbo版"
-msgstr ""
+msgstr "Server酱·Turbo"
 
 #: app/setting_interface.py:1317
 msgid "微信推送，适合轻量通知"
-msgstr ""
+msgstr "Thông báo qua WeChat, phù hợp với thông báo nhẹ"
 
 #: app/setting_interface.py:1319
 msgid "SendKey"
-msgstr ""
+msgstr "SendKey"
 
 #: app/setting_interface.py:1319
 msgid "在 https://sct.ftqq.com/ 获取的 SendKey"
-msgstr ""
+msgstr "SendKey lấy tại https://sct.ftqq.com/"
 
 #: app/setting_interface.py:1320
 msgid "发送通道"
-msgstr ""
+msgstr "Kênh gửi"
 
 #: app/setting_interface.py:1320
 msgid "可选参数"
-msgstr ""
+msgstr "Tùy chọn"
 
 #: app/setting_interface.py:1321
 msgid "接收人 OpenID"
-msgstr ""
+msgstr "OpenID người nhận"
 
 #: app/setting_interface.py:1374
 msgid "Server酱³"
-msgstr ""
+msgstr "Server酱³"
 
 #: app/setting_interface.py:1375
 msgid "Server酱³ APP 推送"
-msgstr ""
+msgstr "Thông báo qua ứng dụng Server酱³"
 
 #: app/setting_interface.py:1377
 msgid "在 https://sc3.ft07.com/ 获取的 SendKey"
-msgstr ""
+msgstr "SendKey lấy tại https://sc3.ft07.com/"
 
 #: app/setting_interface.py:1422
 msgid "适合 iOS 设备推送"
-msgstr ""
+msgstr "Phù hợp để gửi thông báo tới thiết bị iOS"
 
 #: app/setting_interface.py:1424
 msgid "推送密钥"
-msgstr ""
+msgstr "Khóa thông báo"
 
 #: app/setting_interface.py:1424
 msgid "在 Bark APP 中获取的唯一标识符"
-msgstr ""
+msgstr "Mã định danh duy nhất lấy trong ứng dụng Bark"
 
 #: app/setting_interface.py:1425
 msgid "分组名"
-msgstr ""
+msgstr "Tên nhóm"
 
 #: app/setting_interface.py:1425
 msgid "可选参数，Bark 通知的分组名"
-msgstr ""
+msgstr "Tùy chọn, tên nhóm của thông báo Bark"
 
 #: app/setting_interface.py:1426
 msgid "图标地址"
-msgstr ""
+msgstr "Địa chỉ biểu tượng"
 
 #: app/setting_interface.py:1426
 msgid "可选参数，通知图标的 URL"
-msgstr ""
+msgstr "Tùy chọn, URL biểu tượng thông báo"
 
 #: app/setting_interface.py:1427
 msgid "归档"
-msgstr ""
+msgstr "Lưu trữ"
 
 #: app/setting_interface.py:1427
 msgid "可选参数：1 归档，0 不归档"
-msgstr ""
+msgstr "Tùy chọn: 1 là lưu trữ, 0 là không lưu trữ"
 
 #: app/setting_interface.py:1428
 msgid "提示音"
-msgstr ""
+msgstr "Âm báo"
 
 #: app/setting_interface.py:1428
 msgid "可选参数，自定义提示音名称"
-msgstr ""
+msgstr "Tùy chọn, tên âm báo tùy chỉnh"
 
 #: app/setting_interface.py:1429
 msgid "跳转链接"
-msgstr ""
+msgstr "Liên kết chuyển tới"
 
 #: app/setting_interface.py:1429
 msgid "可选参数，通知点击后跳转的 URL"
-msgstr ""
+msgstr "Tùy chọn, URL mở ra khi bấm vào thông báo"
 
 #: app/setting_interface.py:1430
 msgid "服务地址"
-msgstr ""
+msgstr "Địa chỉ dịch vụ"
 
 #: app/setting_interface.py:1430
 msgid "可选参数，自定义 Bark 服务的 URL"
-msgstr ""
+msgstr "Tùy chọn, URL dịch vụ Bark tùy chỉnh"
 
 #: app/setting_interface.py:1431
 msgid "复制内容"
-msgstr ""
+msgstr "Nội dung sao chép"
 
 #: app/setting_interface.py:1431
 msgid "可选参数，通知点击后复制内容"
-msgstr ""
+msgstr "Tùy chọn, nội dung được sao chép khi bấm vào thông báo"
 
 #: app/setting_interface.py:1432
 msgid "自动复制"
-msgstr ""
+msgstr "Tự động sao chép"
 
 #: app/setting_interface.py:1432
 msgid "可选参数，是否自动复制"
-msgstr ""
+msgstr "Tùy chọn, có tự động sao chép hay không"
 
 #: app/setting_interface.py:1433
 msgid "加密密钥"
-msgstr ""
+msgstr "Khóa mã hóa"
 
 #: app/setting_interface.py:1433
 msgid "可选参数，推送加密密钥，需在 Bark APP 中配置相同的密钥"
 msgstr ""
+"Tùy chọn, khóa mã hóa thông báo, cần cấu hình cùng khóa trong ứng dụng Bark"
 
 #: app/setting_interface.py:1434
 msgid "加密算法"
-msgstr ""
+msgstr "Thuật toán mã hóa"
 
 #: app/setting_interface.py:1434
 msgid "可选参数，支持 cbc 或 ecb，需与 Bark APP 中配置的算法一致"
 msgstr ""
+"Tùy chọn, hỗ trợ cbc hoặc ecb, cần khớp với thuật toán đã cấu hình trong ứng"
+" dụng Bark"
 
 #: app/setting_interface.py:1491
 msgid "常用于邮箱提醒"
-msgstr ""
+msgstr "Thường dùng để nhắc qua email"
 
 #: app/setting_interface.py:1494
 msgid "SMTP 服务器"
-msgstr ""
+msgstr "Máy chủ SMTP"
 
 #: app/setting_interface.py:1495
 msgid "用户名/邮箱"
-msgstr ""
+msgstr "Tên người dùng/Email"
 
 #: app/setting_interface.py:1496
 msgid "密码/授权码"
-msgstr ""
+msgstr "Mật khẩu/Mã ủy quyền"
 
 #: app/setting_interface.py:1496
 msgid "部分邮箱需要填写授权码（如 QQ 邮箱）"
-msgstr ""
+msgstr "Một số dịch vụ email cần điền mã ủy quyền (ví dụ QQ Mail)"
 
 #: app/setting_interface.py:1497
 msgid "发件人"
-msgstr ""
+msgstr "Người gửi"
 
 #: app/setting_interface.py:1497
 msgid "可选参数，发件人邮箱，默认使用 user"
-msgstr ""
+msgstr "Tùy chọn, email người gửi, mặc định dùng user"
 
 #: app/setting_interface.py:1498
 msgid "收件人"
-msgstr ""
+msgstr "Người nhận"
 
 #: app/setting_interface.py:1498
 msgid "可选参数，收件人邮箱，默认使用 user"
-msgstr ""
+msgstr "Tùy chọn, email người nhận, mặc định dùng user"
 
 #: app/setting_interface.py:1499
 msgid "端口"
-msgstr ""
+msgstr "Cổng"
 
 #: app/setting_interface.py:1499
 msgid "可选参数，端口，默认 465"
-msgstr ""
+msgstr "Tùy chọn, cổng, mặc định 465"
 
 #: app/setting_interface.py:1500
 msgid "启用 SSL"
-msgstr ""
+msgstr "Bật SSL"
 
 #: app/setting_interface.py:1500
 msgid "可选参数，是否启用 SSL"
-msgstr ""
+msgstr "Tùy chọn, có bật SSL hay không"
 
 #: app/setting_interface.py:1501
 msgid "启用 STARTTLS"
-msgstr ""
+msgstr "Bật STARTTLS"
 
 #: app/setting_interface.py:1501
 msgid "可选参数，是否启用 STARTTLS"
-msgstr ""
+msgstr "Tùy chọn, có bật STARTTLS hay không"
 
 #: app/setting_interface.py:1502
 msgid "跳过证书验证"
-msgstr ""
+msgstr "Bỏ qua xác minh chứng chỉ"
 
 #: app/setting_interface.py:1502
 msgid "可选参数，是否跳过 SSL 证书验证"
-msgstr ""
+msgstr "Tùy chọn, có bỏ qua xác minh chứng chỉ SSL hay không"
 
 #: app/setting_interface.py:1503
 msgid "纯文本模式"
-msgstr ""
+msgstr "Chế độ văn bản thuần"
 
 #: app/setting_interface.py:1503
 msgid "可选参数，是否以纯文本格式发送邮件（适用于 Outlook 等邮箱）"
 msgstr ""
+"Tùy chọn, có gửi email ở dạng văn bản thuần hay không (phù hợp với Outlook "
+"và các dịch vụ email tương tự)"
 
 #: app/setting_interface.py:1563
 msgid "适用于 OneBot 协议"
-msgstr ""
+msgstr "Dùng cho giao thức OneBot"
 
 #: app/setting_interface.py:1566
 msgid "OneBot 服务端点地址，例如 http://127.0.0.1:3000"
-msgstr ""
+msgstr "Địa chỉ endpoint dịch vụ OneBot, ví dụ http://127.0.0.1:3000"
 
 #: app/setting_interface.py:1567
 msgid "可选参数，Access Token"
-msgstr ""
+msgstr "Tùy chọn, Access Token"
 
 #: app/setting_interface.py:1568
 msgid "私聊用户 ID"
-msgstr ""
+msgstr "ID người dùng chat riêng"
 
 #: app/setting_interface.py:1568
 msgid "可选参数，私聊接收用户 ID"
-msgstr ""
+msgstr "Tùy chọn, ID người dùng nhận tin nhắn riêng"
 
 #: app/setting_interface.py:1569
 msgid "群组 ID"
-msgstr ""
+msgstr "ID nhóm"
 
 #: app/setting_interface.py:1569
 msgid "可选参数，群聊接收群组 ID"
-msgstr ""
+msgstr "Tùy chọn, ID nhóm nhận tin nhắn nhóm"
 
 #: app/setting_interface.py:1629
 msgid "QQ 官方机器人"
-msgstr ""
+msgstr "Bot chính thức QQ"
 
 #: app/setting_interface.py:1630
 msgid "QQ 开放平台官方机器人推送"
-msgstr ""
+msgstr "Gửi thông báo qua bot chính thức của QQ Open Platform"
 
 #: app/setting_interface.py:1633
 msgid "机器人 AppID"
-msgstr ""
+msgstr "AppID của bot"
 
 #: app/setting_interface.py:1633
 msgid "QQ 开放平台的机器人 AppID"
-msgstr ""
+msgstr "AppID của bot trên QQ Open Platform"
 
 #: app/setting_interface.py:1634
 msgid "机器人 AppSecret"
-msgstr ""
+msgstr "AppSecret của bot"
 
 #: app/setting_interface.py:1634
 msgid "QQ 开放平台的机器人 AppSecret"
-msgstr ""
+msgstr "AppSecret của bot trên QQ Open Platform"
 
 #: app/setting_interface.py:1635
 msgid "单聊用户 openid"
-msgstr ""
+msgstr "openid người dùng chat riêng"
 
 #: app/setting_interface.py:1635
 msgid "可选参数，单聊消息的接收用户 openid"
-msgstr ""
+msgstr "Tùy chọn, openid của người dùng nhận tin nhắn riêng"
 
 #: app/setting_interface.py:1636
 msgid "群聊 group_openid"
-msgstr ""
+msgstr "group_openid của nhóm chat"
 
 #: app/setting_interface.py:1636
 msgid "可选参数，群聊消息的接收群 group_openid"
-msgstr ""
+msgstr "Tùy chọn, group_openid của nhóm nhận tin nhắn nhóm"
 
 #: app/setting_interface.py:1686
 msgid "Go-cqhttp 项目已停止维护"
-msgstr ""
+msgstr "Dự án Go-cqhttp đã ngừng bảo trì"
 
 #: app/setting_interface.py:1690
 msgid "消息类型"
-msgstr ""
+msgstr "Loại tin nhắn"
 
 #: app/setting_interface.py:1690
 msgid "消息类型：private 或 group"
-msgstr ""
+msgstr "Loại tin nhắn: private hoặc group"
 
 #: app/setting_interface.py:1738
 msgid "钉钉"
-msgstr ""
+msgstr "DingTalk"
 
 #: app/setting_interface.py:1739
 msgid "钉钉机器人推送"
-msgstr ""
+msgstr "Gửi thông báo qua bot DingTalk"
 
 #: app/setting_interface.py:1742
 msgid "加签密钥"
-msgstr ""
+msgstr "Khóa ký"
 
 #: app/setting_interface.py:1742
 msgid "可选参数，安全加签密钥"
-msgstr ""
+msgstr "Tùy chọn, khóa ký bảo mật"
 
 #: app/setting_interface.py:1787
 msgid "Pushplus 通知服务"
-msgstr ""
+msgstr "Dịch vụ thông báo Pushplus"
 
 #: app/setting_interface.py:1789
 msgid "推送令牌"
-msgstr ""
+msgstr "Token thông báo"
 
 #: app/setting_interface.py:1790
 msgid "推送渠道"
-msgstr ""
+msgstr "Kênh thông báo"
 
 #: app/setting_interface.py:1791
 msgid "Webhook 地址"
-msgstr ""
+msgstr "Địa chỉ Webhook"
 
 #: app/setting_interface.py:1791
 msgid "可选参数，Webhook URL"
-msgstr ""
+msgstr "Tùy chọn, URL Webhook"
 
 #: app/setting_interface.py:1792
 msgid "回调地址"
-msgstr ""
+msgstr "Địa chỉ callback"
 
 #: app/setting_interface.py:1792
 msgid "可选参数，回调 URL"
-msgstr ""
+msgstr "Tùy chọn, URL callback"
 
 #: app/setting_interface.py:1840
 msgid "Qmsg 酱 QQ 推送"
-msgstr ""
+msgstr "Thông báo QQ qua Qmsg酱"
 
 #: app/setting_interface.py:1842
 msgid "Qmsg 酱分配的 Key"
-msgstr ""
+msgstr "Key do Qmsg酱 cấp"
 
 #: app/setting_interface.py:1843
 msgid "QQ 号"
-msgstr ""
+msgstr "Số QQ"
 
 #: app/setting_interface.py:1843
 msgid "可选参数，指定接收通知的 QQ 号，不填则发送到该 Key 绑定的默认 QQ"
 msgstr ""
+"Tùy chọn, số QQ nhận thông báo, để trống thì gửi tới QQ mặc định đã liên kết"
+" với Key"
 
 #: app/setting_interface.py:1844
 msgid "发送模式"
-msgstr ""
+msgstr "Chế độ gửi"
 
 #: app/setting_interface.py:1844
 msgid "可选参数，例如 send（默认）或 group"
-msgstr ""
+msgstr "Tùy chọn, ví dụ send (mặc định) hoặc group"
 
 #: app/setting_interface.py:1884
 msgid "企业微信机器人"
-msgstr ""
+msgstr "Bot WeCom"
 
 #: app/setting_interface.py:1885
 msgid "企业微信机器人消息推送"
-msgstr ""
+msgstr "Gửi tin nhắn qua bot WeCom"
 
 #: app/setting_interface.py:1888
 msgid "机器人 Key"
-msgstr ""
+msgstr "Key của bot"
 
 #: app/setting_interface.py:1889
 msgid "可选参数，企业微信机器人 Webhook URL"
-msgstr ""
+msgstr "Tùy chọn, URL Webhook của bot WeCom"
 
 #: app/setting_interface.py:1927
 msgid "企业微信应用"
-msgstr ""
+msgstr "Ứng dụng WeCom"
 
 #: app/setting_interface.py:1928
 msgid "企业微信应用消息推送"
-msgstr ""
+msgstr "Gửi tin nhắn qua ứng dụng WeCom"
 
 #: app/setting_interface.py:1931
 msgid "企业 ID"
-msgstr ""
+msgstr "ID doanh nghiệp"
 
 #: app/setting_interface.py:1932
 msgid "应用密钥"
-msgstr ""
+msgstr "Khóa bí mật ứng dụng"
 
 #: app/setting_interface.py:1933
 msgid "应用 AgentId"
-msgstr ""
+msgstr "AgentId của ứng dụng"
 
 #: app/setting_interface.py:1934
 msgid "接收用户"
-msgstr ""
+msgstr "Người nhận"
 
 #: app/setting_interface.py:1934
 msgid "可选参数，接收用户，@all 表示全员"
-msgstr ""
+msgstr "Tùy chọn, người nhận, @all là tất cả mọi người"
 
 #: app/setting_interface.py:1935
 msgid "可选参数，自定义企业微信 API 地址，用于反向代理绕过可信 IP 限制"
 msgstr ""
+"Tùy chọn, địa chỉ API WeCom tùy chỉnh, dùng cho reverse proxy để vượt giới "
+"hạn IP tin cậy"
 
 #: app/setting_interface.py:1979
 msgid "Gotify 私有通知服务"
-msgstr ""
+msgstr "Dịch vụ thông báo tự lưu trữ Gotify"
 
 #: app/setting_interface.py:1981
 msgid "Gotify 服务器 URL，例如 https://gotify.example.com"
-msgstr ""
+msgstr "URL máy chủ Gotify, ví dụ https://gotify.example.com"
 
 #: app/setting_interface.py:1982
 msgid "Gotify 应用的 Access Token"
-msgstr ""
+msgstr "Access Token của ứng dụng Gotify"
 
 #: app/setting_interface.py:1983
 msgid "可选参数，通知优先级，范围 1-10，越高优先级越高。1-3:仅图标，4-7:图标 + 声音，8-10:图标 + 声音 + 震动"
 msgstr ""
+"Tùy chọn, mức ưu tiên thông báo từ 1-10, càng cao càng ưu tiên. 1-3: chỉ "
+"biểu tượng, 4-7: biểu tượng + âm thanh, 8-10: biểu tượng + âm thanh + rung"
 
 #: app/setting_interface.py:2032
 msgid "Discord Webhook 推送"
-msgstr ""
+msgstr "Gửi thông báo qua Discord Webhook"
 
 #: app/setting_interface.py:2035
 msgid "显示用户名"
-msgstr ""
+msgstr "Tên hiển thị"
 
 #: app/setting_interface.py:2035
 msgid "可选参数，显示用户名"
-msgstr ""
+msgstr "Tùy chọn, tên hiển thị"
 
 #: app/setting_interface.py:2036
 msgid "头像地址"
-msgstr ""
+msgstr "Địa chỉ ảnh đại diện"
 
 #: app/setting_interface.py:2036
 msgid "可选参数，头像 URL"
-msgstr ""
+msgstr "Tùy chọn, URL ảnh đại diện"
 
 #: app/setting_interface.py:2037
 msgid "消息颜色"
-msgstr ""
+msgstr "Màu tin nhắn"
 
 #: app/setting_interface.py:2037
 msgid "可选参数，嵌入消息颜色，十六进制颜色值（如：0x3498db）"
 msgstr ""
+"Tùy chọn, màu tin nhắn nhúng, giá trị màu hệ thập lục phân (ví dụ: 0x3498db)"
 
 #: app/setting_interface.py:2079
 msgid "Pushdeer 通知服务"
-msgstr ""
+msgstr "Dịch vụ thông báo Pushdeer"
 
 #: app/setting_interface.py:2081
 msgid "Pushdeer Token"
-msgstr ""
+msgstr "Token Pushdeer"
 
 #: app/setting_interface.py:2082
 msgid "可选参数，自定义 Pushdeer 服务地址"
-msgstr ""
+msgstr "Tùy chọn, địa chỉ dịch vụ Pushdeer tùy chỉnh"
 
 #: app/setting_interface.py:2120
 msgid "飞书"
-msgstr ""
+msgstr "Feishu"
 
 #: app/setting_interface.py:2121
 msgid "飞书机器人推送"
-msgstr ""
+msgstr "Gửi thông báo qua bot Feishu"
 
 #: app/setting_interface.py:2125
 msgid "消息内容"
-msgstr ""
+msgstr "Nội dung tin nhắn"
 
 #: app/setting_interface.py:2126
 msgid "关键词"
-msgstr ""
+msgstr "Từ khóa"
 
 #: app/setting_interface.py:2126
 msgid "可选参数，关键词安全校验内容"
-msgstr ""
+msgstr "Tùy chọn, từ khóa dùng để xác minh bảo mật"
 
 #: app/setting_interface.py:2127
 msgid "签名"
-msgstr ""
+msgstr "Chữ ký"
 
 #: app/setting_interface.py:2127
 msgid "可选参数，签名安全校验参数"
-msgstr ""
+msgstr "Tùy chọn, chữ ký dùng để xác minh bảo mật"
 
 #: app/setting_interface.py:2128
 msgid "启用图片"
-msgstr ""
+msgstr "Bật gửi ảnh"
 
 #: app/setting_interface.py:2128
 msgid "是否发送图片"
-msgstr ""
+msgstr "Có gửi ảnh hay không"
 
 #: app/setting_interface.py:2129
 msgid "应用 AppId"
-msgstr ""
+msgstr "AppId của ứng dụng"
 
 #: app/setting_interface.py:2129
 msgid "发送图片时必填：飞书应用 AppId"
-msgstr ""
+msgstr "Bắt buộc khi gửi ảnh: AppId của ứng dụng Feishu"
 
 #: app/setting_interface.py:2130
 msgid "应用 Secret"
-msgstr ""
+msgstr "Secret của ứng dụng"
 
 #: app/setting_interface.py:2130
 msgid "发送图片时必填：飞书应用 Secret"
-msgstr ""
+msgstr "Bắt buộc khi gửi ảnh: Secret của ứng dụng Feishu"
 
 #: app/setting_interface.py:2171
 msgid "适合 鸿蒙NEXT 设备推送"
-msgstr ""
+msgstr "Phù hợp để gửi thông báo tới thiết bị HarmonyOS NEXT"
 
 #: app/setting_interface.py:2173
 msgid "昵称"
-msgstr ""
+msgstr "Biệt danh"
 
 #: app/setting_interface.py:2204
 msgid "KOOK 机器人推送"
-msgstr ""
+msgstr "Gửi thông báo qua bot KOOK"
 
 #: app/setting_interface.py:2207
 msgid "KOOK 机器人的 Token"
-msgstr ""
+msgstr "Token của bot KOOK"
 
 #: app/setting_interface.py:2208
 msgid "目标 ID"
-msgstr ""
+msgstr "ID đích"
 
 #: app/setting_interface.py:2208
 msgid "接收消息的用户 ID 或频道 ID"
-msgstr ""
+msgstr "ID người dùng hoặc ID kênh nhận tin nhắn"
 
 #: app/setting_interface.py:2209
 msgid "聊天类型"
-msgstr ""
+msgstr "Loại chat"
 
 #: app/setting_interface.py:2209
 msgid "可选参数，1 为私聊，9 为频道"
-msgstr ""
+msgstr "Tùy chọn, 1 là chat riêng, 9 là kênh"
 
 #: app/setting_interface.py:2255
 msgid "可自定义请求方法、请求头和请求体"
-msgstr ""
+msgstr "Có thể tùy chỉnh phương thức, header và body của yêu cầu"
 
 #: app/setting_interface.py:2258
 msgid "接收地址"
-msgstr ""
+msgstr "Địa chỉ nhận"
 
 #: app/setting_interface.py:2259
 msgid "请求方法"
-msgstr ""
+msgstr "Phương thức yêu cầu"
 
 #: app/setting_interface.py:2259
 msgid "可选参数，HTTP 方法，默认 POST"
-msgstr ""
+msgstr "Tùy chọn, phương thức HTTP, mặc định POST"
 
 #: app/setting_interface.py:2260
 msgid "请求头"
-msgstr ""
+msgstr "Header yêu cầu"
 
 #: app/setting_interface.py:2260
 msgid "可选参数，请求头 JSON 格式字符串，如：{\"Authorization\": \"Bearer token\"}"
 msgstr ""
+"Tùy chọn, header yêu cầu dạng chuỗi JSON, ví dụ: {\"Authorization\": "
+"\"Bearer token\"}"
 
 #: app/setting_interface.py:2261
 msgid "请求体"
-msgstr ""
+msgstr "Body yêu cầu"
 
 #: app/setting_interface.py:2261
 msgid "可选参数，请求体模板 JSON 格式字符串，支持 {title}/{content}/{image} 占位符"
 msgstr ""
+"Tùy chọn, mẫu body yêu cầu dạng chuỗi JSON, hỗ trợ các chỗ điền "
+"{title}/{content}/{image}"
 
 #: app/setting_interface.py:2321
 msgid "自定义通知"
-msgstr ""
+msgstr "Thông báo tùy chỉnh"
 
 #: app/setting_interface.py:2322
 msgid "自定义 HTTP 请求推送"
-msgstr ""
+msgstr "Gửi thông báo bằng yêu cầu HTTP tùy chỉnh"
 
 #: app/setting_interface.py:2325
 msgid "请求地址"
-msgstr ""
+msgstr "Địa chỉ yêu cầu"
 
 #: app/setting_interface.py:2325
 msgid "请求地址，OneBot 可填写 send_msg 接口 URL"
-msgstr ""
+msgstr "Địa chỉ yêu cầu, với OneBot có thể điền URL của API send_msg"
 
 #: app/setting_interface.py:2326
 msgid "请求方法，通常 get 或 post"
-msgstr ""
+msgstr "Phương thức yêu cầu, thường là get hoặc post"
 
 #: app/setting_interface.py:2327
 msgid "数据类型"
-msgstr ""
+msgstr "Kiểu dữ liệu"
 
 #: app/setting_interface.py:2327
 msgid "数据类型，通常为 data 或 json"
-msgstr ""
+msgstr "Kiểu dữ liệu, thường là data hoặc json"
 
 #: app/setting_interface.py:2328
 msgid "图片模板"
-msgstr ""
+msgstr "Mẫu ảnh"
 
 #: app/setting_interface.py:2328
 msgid "可选参数，图片消息模板，{image} 会替换为 Base64"
-msgstr ""
+msgstr "Tùy chọn, mẫu tin nhắn ảnh, {image} sẽ được thay bằng Base64"
 
 #: app/setting_interface.py:2329
 msgid "数据模板"
-msgstr ""
+msgstr "Mẫu dữ liệu"
 
 #: app/setting_interface.py:2329
 msgid "请求体模板，{message} 会替换为标题和内容"
-msgstr ""
+msgstr "Mẫu body yêu cầu, {message} sẽ được thay bằng tiêu đề và nội dung"
 
 #: app/setting_interface.py:2385
 msgid "（支持图片）"
-msgstr ""
+msgstr " (hỗ trợ ảnh)"
 
 #: app/setting_interface.py:2396
 msgid "启用 {name} 通知"
-msgstr ""
+msgstr "Bật thông báo {name}"
 
 #: app/setting_interface.py:2403
 msgid "教程"
-msgstr ""
+msgstr "Hướng dẫn"
 
 #: app/setting_interface.py:2444
 msgid "杂项"
-msgstr ""
+msgstr "Khác"
 
 #: app/setting_interface.py:2447
 msgid "启用自动战斗和二倍速检测"
-msgstr ""
+msgstr "Bật kiểm tra tự động chiến đấu và tốc độ x2"
 
 #: app/setting_interface.py:2454
 msgid "OCR 加速模式"
-msgstr ""
+msgstr "Chế độ tăng tốc OCR"
 
 #: app/setting_interface.py:2455
 msgid "设置 OCR 引擎与加速后端。自动模式会优先尝试 DirectML，若不可用则回退到 CPU 引擎。"
 msgstr ""
+"Đặt engine OCR và backend tăng tốc. Chế độ tự động sẽ thử DirectML trước, "
+"nếu không dùng được thì quay về engine CPU."
 
 #: app/setting_interface.py:2457
 msgid "自动"
-msgstr ""
+msgstr "Tự động"
 
 #: app/setting_interface.py:2458
 msgid "GPU"
-msgstr ""
+msgstr "GPU"
 
 #: app/setting_interface.py:2459
 msgid "ONNXRuntime（DirectML）"
-msgstr ""
+msgstr "ONNXRuntime (DirectML)"
 
 #: app/setting_interface.py:2460
 msgid "CPU"
-msgstr ""
+msgstr "CPU"
 
 #: app/setting_interface.py:2461
 msgid "OpenVINO（CPU）"
-msgstr ""
+msgstr "OpenVINO (CPU)"
 
 #: app/setting_interface.py:2462
 msgid "ONNXRuntime（CPU）"
-msgstr ""
+msgstr "ONNXRuntime (CPU)"
 
 #: app/setting_interface.py:2467
 msgid "启用自动修改分辨率并关闭自动 HDR"
-msgstr ""
+msgstr "Bật tự đổi độ phân giải và tắt Auto HDR"
 
 #: app/content/settings/game.py:95
 msgid "运行任务时尝试将游戏窗口调整至 1920×1080。小助手为任务启动游戏时关闭自动 HDR。"
 msgstr ""
+"Khi chạy nhiệm vụ sẽ thử chỉnh cửa sổ game về 1920×1080. Tắt Auto HDR khi "
+"trợ lý khởi động game cho nhiệm vụ."
 
 #: app/setting_interface.py:2473
 msgid "启用自动配置游戏路径"
-msgstr ""
+msgstr "Bật tự cấu hình đường dẫn game"
 
 #: app/setting_interface.py:2474
 msgid "通过快捷方式、官方启动器、运行中的游戏进程等方式尝试自动配置游戏路径（支持国服和国际服）"
 msgstr ""
+"Thử tự cấu hình đường dẫn game qua lối tắt, launcher chính thức, tiến trình "
+"game đang chạy... (hỗ trợ server Trung Quốc và server quốc tế)"
 
 #: app/setting_interface.py:2479
 msgid "优先使用后台截图"
-msgstr ""
+msgstr "Ưu tiên chụp màn hình nền"
 
 #: app/setting_interface.py:2480
 msgid "默认开启，可以避免悬浮窗等干扰"
-msgstr ""
+msgstr "Bật mặc định, tránh bị cửa sổ nổi và các lớp phủ tương tự gây nhiễu"
 
 #: app/setting_interface.py:2484
 msgid "本地操作模式"
-msgstr ""
+msgstr "Chế độ thao tác cục bộ"
 
 #: app/setting_interface.py:2485
 msgid "后台操作遇到鼠标干扰时会等待并重试；下次启动任务生效。"
 msgstr ""
+"Thao tác nền sẽ chờ và thử lại khi chuột đang bận; có hiệu lực từ lần chạy "
+"nhiệm vụ tiếp theo."
 
 #: app/setting_interface.py:2486
 msgid "前台"
-msgstr ""
+msgstr "Cửa sổ chính"
 
 #: app/setting_interface.py:2486
 msgid "后台"
-msgstr ""
+msgstr "Nền"
 
 #: app/setting_interface.py:2490
 msgid "重试失败时短暂锁定鼠标"
-msgstr ""
+msgstr "Tạm khóa chuột khi thử lại thất bại"
 
 #: app/setting_interface.py:2491
 msgid "仅保护必要的鼠标操作，保留键盘和暂停热键。"
 msgstr ""
+"Chỉ bảo vệ các thao tác chuột cần thiết, bàn phím và phím tắt tạm dừng vẫn "
+"dùng được."
 
 #: app/setting_interface.py:2569
 msgid "后台操作模式已移至「游戏连接」"
-msgstr ""
+msgstr "Chế độ thao tác nền đã chuyển sang \"Kết nối game\""
 
 #: app/setting_interface.py:2502
 msgid "在用户登录时启动"
-msgstr ""
+msgstr "Khởi động khi người dùng đăng nhập"
 
 #: app/setting_interface.py:2503
 msgid "登录后自动启动，点击「配置」进行详细设置；无人值守可能需要自行配置 Windows 自动登录"
 msgstr ""
+"Tự khởi động sau khi đăng nhập, bấm \"Cấu hình\" để cài đặt chi tiết; chạy "
+"không cần người trông có thể cần bạn tự cấu hình Windows tự động đăng nhập"
 
 #: app/setting_interface.py:2507
 msgid "免 UAC 运行"
-msgstr ""
+msgstr "Chạy không cần UAC"
 
 #: app/setting_interface.py:2508
 msgid "开启后，AI 助手或脚本通过 m7a.exe 运行任务时不再弹出 UAC 确认，适合让 AI 助手远程运行任务"
 msgstr ""
+"Khi bật, trợ lý AI hoặc script chạy nhiệm vụ qua m7a.exe sẽ không bật hộp "
+"thoại xác nhận UAC nữa, phù hợp để trợ lý AI chạy nhiệm vụ từ xa"
 
 #: app/setting_interface.py:2513
 msgid "启用调试模式"
-msgstr ""
+msgstr "Bật chế độ gỡ lỗi"
 
 #: app/setting_interface.py:2514
 msgid "开启后会在屏幕上实时绘制检测范围框（透明悬浮窗），用于调试自动化识别效果。仅 Windows 生效。"
 msgstr ""
+"Khi bật, khung vùng nhận diện sẽ được vẽ trực tiếp lên màn hình (cửa sổ nổi "
+"trong suốt), dùng để gỡ lỗi hiệu quả nhận diện tự động. Chỉ có hiệu lực trên"
+" Windows."
 
 #: app/setting_interface.py:2519
 msgid "修改按键"
-msgstr ""
+msgstr "Đổi phím"
 
 #: app/setting_interface.py:2520
 msgid "配置秘技、地图、跃迁、停止任务等按键设置"
-msgstr ""
+msgstr "Cấu hình phím cho bí kỹ, bản đồ, Warp, dừng nhiệm vụ..."
 
 #: app/setting_interface.py:2523
 msgid "关于"
-msgstr ""
+msgstr "Giới thiệu"
 
 #: app/setting_interface.py:2525
 msgid "项目主页"
-msgstr ""
+msgstr "Trang chủ dự án"
 
 #: app/setting_interface.py:2531
 msgid "复制提示词"
-msgstr ""
+msgstr "Sao chép lời nhắc"
 
 #: app/setting_interface.py:2533
 msgid "AI 助手"
-msgstr ""
+msgstr "Trợ lý AI"
 
 #: module/search/setting_text.py:43
 msgid "复制一段提示词发给 DeepSeek Harness、Codex、Claude Code 等 AI 助手，让它学会操作三月七小助手"
 msgstr ""
+"Sao chép một đoạn lời nhắc gửi cho các trợ lý AI như DeepSeek Harness, "
+"Codex, Claude Code để chúng biết cách điều khiển Trợ lý March 7th"
 
 #: app/content/settings/about.py
 #, python-brace-format
 msgid "复制一段提示词发给 DeepSeek Harness、Codex、Claude Code 等 AI 助手，让它学会操作{name}"
 msgstr ""
+"Sao chép một đoạn lời nhắc gửi cho các trợ lý AI như DeepSeek Harness, "
+"Codex, Claude Code để chúng biết cách điều khiển {name}"
 
 #: app/setting_interface.py:2537
 msgid "立即前往"
-msgstr ""
+msgstr "Đi ngay"
 
 #: app/setting_interface.py:2539
 msgid "哔哩哔哩"
-msgstr ""
+msgstr "Bilibili"
 
 #: app/setting_interface.py:2540
 msgid "欢迎关注我们的B站账号，获取最新动态和教程"
 msgstr ""
+"Hãy theo dõi tài khoản Bilibili của chúng tôi để nhận tin tức và hướng dẫn "
+"mới nhất"
 
 #: app/setting_interface.py:2543
 msgid "加入群聊"
-msgstr ""
+msgstr "Tham gia nhóm chat"
 
 #: app/setting_interface.py:2545
 msgid "QQ群"
-msgstr ""
+msgstr "Nhóm QQ"
 
 #: app/setting_interface.py:2555
 msgid "检查更新"
-msgstr ""
+msgstr "Kiểm tra cập nhật"
 
 #: app/setting_interface.py:2563
 msgid "更新源"
-msgstr ""
+msgstr "Nguồn cập nhật"
 
 #: app/setting_interface.py:2566
 msgid "海外源"
-msgstr ""
+msgstr "Nguồn quốc tế"
 
 #: app/setting_interface.py:2566
 msgid "Mirror 酱"
-msgstr ""
+msgstr "Mirror酱"
 
 #: app/setting_interface.py:2568
 msgid "正式版"
-msgstr ""
+msgstr "Bản chính thức"
 
 #: app/setting_interface.py:2568
 msgid "公测版"
-msgstr ""
+msgstr "Bản thử nghiệm công khai"
 
 #: app/setting_interface.py:2572
 msgid "启动时检测更新"
-msgstr ""
+msgstr "Kiểm tra cập nhật khi khởi động"
 
 #: app/setting_interface.py:2578
 msgid "更新时下载完整包"
-msgstr ""
+msgstr "Tải gói đầy đủ khi cập nhật"
 
 #: app/setting_interface.py:2579
 msgid "更新将包含依赖组件，建议保持开启。若关闭此选项，需自行手动更新依赖组件，可能会导致出现不可预期的错误。"
 msgstr ""
+"Bản cập nhật sẽ kèm các thành phần phụ thuộc, nên giữ bật. Nếu tắt, bạn phải"
+" tự cập nhật các thành phần phụ thuộc, có thể gây ra lỗi không lường trước."
 
 #: app/setting_interface.py:2585
 msgid "下载代理"
-msgstr ""
+msgstr "Proxy tải xuống"
 
 #: app/setting_interface.py:2587
 msgid "留空则使用系统代理；支持 http:// 和 socks5://"
-msgstr ""
+msgstr "Để trống thì dùng proxy hệ thống; hỗ trợ http:// và socks5://"
 
 #: app/setting_interface.py:2592
 msgid "Mirror 酱 CDK"
-msgstr ""
+msgstr "CDK Mirror酱"
 
 #: app/setting_interface.py:2604
 msgid "查看说明"
-msgstr ""
+msgstr "Xem giải thích"
 
 #: app/setting_interface.py:2606
 msgid "匿名使用数据收集"
-msgstr ""
+msgstr "Thu thập dữ liệu sử dụng ẩn danh"
 
 #: app/setting_interface.py:2607
 msgid "帮助开发者了解程序使用情况，改进功能"
 msgstr ""
+"Giúp nhà phát triển hiểu cách chương trình được sử dụng để cải thiện tính "
+"năng"
 
 #: app/setting_interface.py:2870
 msgid "体力"
-msgstr ""
+msgstr "Thể lực"
 
 #: app/setting_interface.py:2872
 msgid "日常"
-msgstr ""
+msgstr "Hằng ngày"
 
 #: app/setting_interface.py:2873
 msgid "货币战争"
-msgstr ""
+msgstr "Chiến Tranh Tiền Tệ"
 
 #: app/setting_interface.py:2876
 msgid "锄大地"
-msgstr ""
+msgstr "Càn quét bản đồ"
 
 #: app/setting_interface.py:2889
 msgid "推送"
-msgstr ""
+msgstr "Thông báo"
 
 #: app/setting_interface.py:2895
 msgid "账号"
-msgstr ""
+msgstr "Tài khoản"
 
 #: app/setting_interface.py:2989
 msgid "启用前请确认用途"
-msgstr ""
+msgstr "Hãy xác nhận mục đích trước khi bật"
 
 #: app/setting_interface.py:2990
 msgid ""
@@ -3480,10 +3525,13 @@ msgid ""
 "默认运行次数为每周 34 次。\n"
 "请确认你已经清楚了解这个功能的作用，并确保知道自己在做什么后再开启。"
 msgstr ""
+"Tùy chọn này và các tùy chọn con dùng để cấu hình cày lặp lại EXP Di Vật và Lệ Linh Châu cho đến khi đạt giới hạn tuần.\n"
+"Số lần chạy mặc định là 34 lần mỗi tuần.\n"
+"Hãy chắc chắn bạn hiểu rõ tác dụng của tính năng này và biết mình đang làm gì rồi mới bật."
 
 #: app/setting_interface.py:3007
 msgid "启用后台模式前请确认"
-msgstr ""
+msgstr "Hãy xác nhận trước khi bật chế độ nền"
 
 #: app/setting_interface.py:3008
 msgid ""
@@ -3496,14 +3544,22 @@ msgid ""
 "\n"
 "设置在下次启动任务时生效，自动对话需重新开启。完整说明见使用文档“后台运行”。"
 msgstr ""
+"Ở chế độ nền, bạn vẫn có thể dùng máy tính khi nhiệm vụ đang chạy, nhưng vẫn có các giới hạn sau:\n"
+"\n"
+"• Bấm và kéo sẽ mượn chuột trong chốc lát rồi trả lại; khi bạn đang di chuột, nhiệm vụ sẽ chờ chuột dừng rồi mới thao tác.\n"
+"• Khi nhấn phím trong thế giới mở, con trỏ sẽ bị khóa tạm ở giữa cửa sổ game.\n"
+"• Cửa sổ game có thể nằm sau các cửa sổ khác nhưng không được thu nhỏ; trong lúc chạy hãy giữ hệ thống không khóa.\n"
+"• Các chương trình độc lập như càn quét bản đồ, Vũ Trụ Mô Phỏng của bên thứ ba không chịu ảnh hưởng của cài đặt này, vẫn cần chạy ở cửa sổ chính.\n"
+"\n"
+"Cài đặt có hiệu lực từ lần chạy nhiệm vụ tiếp theo, Tự động hội thoại cần bật lại. Xem chi tiết ở mục \"Chạy nền\" trong tài liệu hướng dẫn."
 
 #: app/setting_interface.py:3016
 msgid "我已了解，启用后台模式"
-msgstr ""
+msgstr "Tôi đã hiểu, bật chế độ nền"
 
 #: app/setting_interface.py:3029
 msgid "关闭更新检测前请确认"
-msgstr ""
+msgstr "Hãy xác nhận trước khi tắt kiểm tra cập nhật"
 
 #: app/setting_interface.py:3030
 msgid ""
@@ -3515,24 +3571,31 @@ msgid ""
 "\n"
 "很多看似“突然不能用了”的情况，本质上都是版本过旧导致的。若你已经了解这些影响，再继续关闭更新检测。"
 msgstr ""
+"Vẫn nên giữ \"Kiểm tra cập nhật khi khởi động\".\n"
+"\n"
+"Tính năng này không lén tự cập nhật phần mềm ở chế độ nền. Khi bật, nó chỉ kiểm tra cập nhật một lần khi bạn tự mở phần mềm và nhắc bạn khi có phiên bản mới, không tự cài đặt và cũng không ảnh hưởng đến chạy lặp.\n"
+"\n"
+"Các công cụ dựa trên nhận diện hình ảnh như thế này rất nhạy với thay đổi giao diện game. Sau khi game cập nhật, chỉ cần giao diện, nút bấm hay bố cục thay đổi là phiên bản cũ dễ bị nhận diện sai, quy trình bất thường.\n"
+"\n"
+"Nhiều trường hợp tưởng như \"tự nhiên không dùng được nữa\" thực chất là do phiên bản quá cũ. Nếu bạn đã hiểu các ảnh hưởng này, hãy tiếp tục tắt kiểm tra cập nhật."
 
 #: app/setting_interface.py:3033
 msgid "我已了解，继续关闭"
-msgstr ""
+msgstr "Tôi đã hiểu, vẫn tắt"
 
 #: app/setting_interface.py:3046
 msgid "今日已完成 {count} 次"
 msgid_plural "今日已完成 {count} 次|plural"
-msgstr[0] ""
+msgstr[0] "Hôm nay đã hoàn thành {count} lần"
 
 #: app/setting_interface.py:3047
 msgid "本周已完成 {count} 次"
 msgid_plural "本周已完成 {count} 次|plural"
-msgstr[0] ""
+msgstr[0] "Tuần này đã hoàn thành {count} lần"
 
 #: app/setting_interface.py:3052
 msgid "匿名使用数据收集说明"
-msgstr ""
+msgstr "Giải thích về thu thập dữ liệu sử dụng ẩn danh"
 
 #: app/setting_interface.py:3053
 msgid ""
@@ -3544,154 +3607,169 @@ msgid ""
 "\n"
 "这些数据仅用于分析功能使用情况、发现兼容性问题、评估版本稳定性和排查共性故障。"
 msgstr ""
+"Chúng tôi chỉ thu thập thông tin thống kê ẩn danh dùng để cải thiện độ ổn định, khả năng tương thích và trải nghiệm tính năng, không dùng để xác định danh tính thật của bạn, không dùng cho quảng cáo, lập hồ sơ hay chia sẻ với bên thứ ba.\n"
+"\n"
+"Không tải lên tài khoản, mật khẩu, ảnh chụp màn hình, hình ảnh game, nội dung tệp hay nội dung lỗi gốc. Thông tin liên quan đến lỗi được xử lý trên máy trước, rồi chỉ gửi dưới dạng loại lỗi hoặc dấu vân tay ẩn danh.\n"
+"\n"
+"Nội dung có thể được thu thập hiện gồm: phiên bản chương trình, loại hệ điều hành, ngôn ngữ giao diện, chế độ OCR, ảnh chụp cấu hình của một số công tắc tính năng và tùy chọn thông báo, kết quả chạy nhiệm vụ, và thông tin lỗi đã được ẩn danh.\n"
+"\n"
+"Dữ liệu này chỉ dùng để phân tích việc sử dụng tính năng, phát hiện vấn đề tương thích, đánh giá độ ổn định của phiên bản và tìm lỗi chung."
 
 #: app/setting_interface.py:3120
 msgid "该参数用于配置该通知方式的请求字段"
-msgstr ""
+msgstr "Tham số này dùng để cấu hình trường yêu cầu của cách thông báo này"
 
 #: app/setting_interface.py:3158
 msgid "绑定单聊"
-msgstr ""
+msgstr "Liên kết chat riêng"
 
 #: app/setting_interface.py:3158
 msgid "绑定群聊"
-msgstr ""
+msgstr "Liên kết chat nhóm"
 
 #: app/setting_interface.py:3160
 msgid "自动绑定收件标识"
-msgstr ""
+msgstr "Tự động liên kết mã người nhận"
 
 #: app/setting_interface.py:3169
 msgid "正在绑定中"
-msgstr ""
+msgstr "Đang liên kết"
 
 #: app/setting_interface.py:3170
 msgid "请等待当前绑定完成后再试"
-msgstr ""
+msgstr "Vui lòng chờ lần liên kết hiện tại hoàn tất rồi thử lại"
 
 #: app/setting_interface.py:3183
 msgid "无法绑定"
-msgstr ""
+msgstr "Không thể liên kết"
 
 #: app/setting_interface.py:3184
 msgid "请先填写机器人 AppID 与 AppSecret"
-msgstr ""
+msgstr "Vui lòng điền AppID và AppSecret của bot trước"
 
 #: app/setting_interface.py:3197
 msgid "点击「开始监听」后，请在 {seconds} 秒内用 QQ 私聊机器人并发送验证码 {code}"
 msgstr ""
+"Sau khi bấm \"Bắt đầu lắng nghe\", hãy nhắn riêng cho bot qua QQ mã xác minh"
+" {code} trong vòng {seconds} giây"
 
 #: app/setting_interface.py:3199
 msgid "点击「开始监听」后，请在 {seconds} 秒内在群聊中 @ 机器人并发送验证码 {code}，或将机器人拉进目标群"
 msgstr ""
+"Sau khi bấm \"Bắt đầu lắng nghe\", hãy @ bot trong nhóm chat và gửi mã xác "
+"minh {code} trong vòng {seconds} giây, hoặc mời bot vào nhóm đích"
 
 #: app/setting_interface.py:3203
 msgid "开始监听"
-msgstr ""
+msgstr "Bắt đầu lắng nghe"
 
 #: app/setting_interface.py:3215
 msgid "监听中，请私聊机器人发送验证码 {code}（{seconds} 秒内）"
 msgstr ""
+"Đang lắng nghe, hãy nhắn riêng cho bot mã xác minh {code} (trong vòng "
+"{seconds} giây)"
 
 #: app/setting_interface.py:3217
 msgid "监听中，请在群聊中 @ 机器人发送验证码 {code}（{seconds} 秒内）"
 msgstr ""
+"Đang lắng nghe, hãy @ bot trong nhóm chat và gửi mã xác minh {code} (trong "
+"vòng {seconds} giây)"
 
 #: app/setting_interface.py:3233
 msgid "绑定成功"
-msgstr ""
+msgstr "Liên kết thành công"
 
 #: app/setting_interface.py:3233
 msgid "绑定失败"
-msgstr ""
+msgstr "Liên kết thất bại"
 
 #: app/setting_interface.py:3304
 msgid "{name} 配置教程"
-msgstr ""
+msgstr "Hướng dẫn cấu hình {name}"
 
 #: app/setting_interface.py:3346
 msgid "选择游戏路径"
-msgstr ""
+msgstr "Chọn đường dẫn game"
 
 #: app/setting_interface.py:3348
 msgid "脚本或可执行文件 (*.exe *.bat *.cmd *.ps1)"
-msgstr ""
+msgstr "Script hoặc tệp thực thi (*.exe *.bat *.cmd *.ps1)"
 
 #: app/setting_interface.py:3358
 msgid "选择启动器路径"
-msgstr ""
+msgstr "Chọn đường dẫn launcher"
 
 #: app/setting_interface.py:3377
 msgid "复制成功(＾∀＾●)"
-msgstr ""
+msgstr "Sao chép thành công (＾∀＾●)"
 
 #: app/setting_interface.py:3378
 msgid "粘贴给你的 AI 助手即可"
-msgstr ""
+msgstr "Dán vào trợ lý AI của bạn là được"
 
 #: app/setting_interface.py:3387
 msgid "复制失败(╥╯﹏╰╥)"
-msgstr ""
+msgstr "Sao chép thất bại (╥╯﹏╰╥)"
 
 #: app/setting_interface.py:3406
 msgid "脚本或程序路径"
-msgstr ""
+msgstr "Đường dẫn script hoặc chương trình"
 
 #: app/setting_interface.py:3443
 msgid "已应用快捷配置"
-msgstr ""
+msgstr "Đã áp dụng cấu hình nhanh"
 
 #: app/setting_interface.py:3444
 msgid "当前为“{name}”模式"
-msgstr ""
+msgstr "Đang ở chế độ \"{name}\""
 
 #: app/sub_interfaces/accounts_interface.py:45
 msgid "自动登录"
-msgstr ""
+msgstr "Tự động đăng nhập"
 
 #: app/sub_interfaces/accounts_interface.py:46
 msgid "刷新"
-msgstr ""
+msgstr "Làm mới"
 
 #: app/sub_interfaces/accounts_interface.py:77
 msgid "导出"
-msgstr ""
+msgstr "Xuất"
 
 #: app/sub_interfaces/accounts_interface.py:105
 msgid "账户名不能为空"
-msgstr ""
+msgstr "Tên tài khoản không được để trống"
 
 #: app/sub_interfaces/hotkey_interface.py:20
 msgid "秘技（只对清体力和逐光捡金场景生效）"
-msgstr ""
+msgstr "Bí kỹ (chỉ có hiệu lực khi tiêu thể lực và Treasures Lightward)"
 
 #: app/sub_interfaces/hotkey_interface.py:21
 msgid "地图"
-msgstr ""
+msgstr "Bản đồ"
 
 #: app/sub_interfaces/hotkey_interface.py:22
 msgid "跃迁"
-msgstr ""
+msgstr "Warp"
 
 #: app/sub_interfaces/hotkey_interface.py:23
 msgid "自动战斗"
-msgstr ""
+msgstr "Tự động chiến đấu"
 
 #: app/sub_interfaces/hotkey_interface.py:24
 msgid "停止任务（全局热键，支持后台）"
-msgstr ""
+msgstr "Dừng nhiệm vụ (phím tắt toàn cục, hỗ trợ chạy nền)"
 
 #: app/sub_interfaces/hotkey_interface.py:25
 msgid "暂停/继续任务（全局热键，支持后台）"
-msgstr ""
+msgstr "Tạm dừng/tiếp tục nhiệm vụ (phím tắt toàn cục, hỗ trợ chạy nền)"
 
 #: app/sub_interfaces/hotkey_interface.py:26
 msgid "自动对话（全局热键，支持后台）"
-msgstr ""
+msgstr "Tự động hội thoại (phím tắt toàn cục, hỗ trợ chạy nền)"
 
 #: app/sub_interfaces/hotkey_interface.py:29
 msgid "按键设置"
-msgstr ""
+msgstr "Cài đặt phím"
 
 #: app/tools/agent_prompt.py:16
 msgid ""
@@ -3699,1316 +3777,1365 @@ msgid ""
 "请先阅读 {skill_file} ，按其中的说明帮我操作它。\n"
 "如果你支持 Skill（技能），请把文件夹 {skill_dir} 复制到你的用户级技能目录（例如 ~/.agents/skills/ 或 ~/.claude/skills/），以后就不需要我再提供这段说明。"
 msgstr ""
+"Tôi đã cài \"Trợ lý March 7th\" (công cụ tự động hóa Honkai: Star Rail) trên máy tính này, phiên bản {version}, thư mục cài đặt: {install_dir}\n"
+"Hãy đọc {skill_file} trước, rồi làm theo hướng dẫn trong đó để giúp tôi điều khiển nó.\n"
+"Nếu bạn hỗ trợ Skill (kỹ năng), hãy sao chép thư mục {skill_dir} vào thư mục kỹ năng cấp người dùng của bạn (ví dụ ~/.agents/skills/ hoặc ~/.claude/skills/), để sau này tôi không cần đưa lại đoạn hướng dẫn này."
 
 #: app/tools/check_update.py:62
 msgid "历史更新记录暂时无法加载，仍可正常更新"
 msgstr ""
+"Tạm thời không tải được ghi chú cập nhật cũ, vẫn có thể cập nhật bình thường"
 
 #: app/tools/check_update.py:204
 msgid "该渠道版本与目标版本不一致，请稍后重试"
 msgstr ""
+"Phiên bản trên kênh này không khớp với phiên bản đích, vui lòng thử lại sau"
 
 #: app/tools/check_update.py:237
 msgid "尚未配置 Mirror酱 更新源 (╥╯﹏╰╥)"
-msgstr ""
+msgstr "Chưa cấu hình nguồn cập nhật Mirror酱 (╥╯﹏╰╥)"
 
 #: app/tools/check_update.py:238
 msgid "请在“设置 → 更新 → 更新源”中选择 Mirror酱 并填写有效 CDK"
 msgstr ""
+"Vui lòng vào \"Cài đặt → Cập nhật → Nguồn cập nhật\", chọn Mirror酱 và điền "
+"CDK hợp lệ"
 
 #: app/tools/check_update.py:272
 msgid "当前是最新版本(＾∀＾●)"
-msgstr ""
+msgstr "Đang là phiên bản mới nhất (＾∀＾●)"
 
 #: app/tools/check_update.py:285
 msgid "检测更新失败(╥╯﹏╰╥)"
-msgstr ""
+msgstr "Kiểm tra cập nhật thất bại (╥╯﹏╰╥)"
 
 #: app/tools/check_update.py:301
 msgid "正在检测更新"
-msgstr ""
+msgstr "Đang kiểm tra cập nhật"
 
 #: app/tools/check_update.py:302
 msgid "请稍候，更新检查仍在进行中"
-msgstr ""
+msgstr "Vui lòng chờ, đang kiểm tra cập nhật"
 
 #: app/tools/disclaimer.py:46
 msgid "确认状态保存失败"
-msgstr ""
+msgstr "Lưu trạng thái xác nhận thất bại"
 
 #: app/tools/disclaimer.py:47
 msgid "解决前每次启动都要重新确认，任务也无法运行。请检查杀毒软件拦截和目录权限：{error}"
 msgstr ""
+"Trước khi khắc phục, mỗi lần khởi động đều phải xác nhận lại và nhiệm vụ "
+"cũng không chạy được. Hãy kiểm tra phần mềm diệt virus có chặn không và "
+"quyền của thư mục: {error}"
 
 #: app/tools/warp_export.py:117
 msgid "角色活动跃迁"
-msgstr ""
+msgstr "Warp Sự Kiện Nhân Vật"
 
 #: app/tools/warp_export.py:118
 msgid "光锥活动跃迁"
-msgstr ""
+msgstr "Warp Sự Kiện Nón Ánh Sáng"
 
 #: app/tools/warp_export.py:119
 msgid "Fate[UBW]角色联动跃迁"
-msgstr ""
+msgstr "Warp Hợp Tác Nhân Vật Fate[UBW]"
 
 #: app/tools/warp_export.py:120
 msgid "Fate[UBW]光锥联动跃迁"
-msgstr ""
+msgstr "Warp Hợp Tác Nón Ánh Sáng Fate[UBW]"
 
 #: app/tools/warp_export.py:121
 msgid "常驻跃迁"
-msgstr ""
+msgstr "Warp Thường Trực"
 
 #: app/tools/warp_export.py:122
 msgid "新手跃迁"
-msgstr ""
+msgstr "Warp Tân Thủ"
 
 #: app/tools/warp_export.py:193
 msgid "抽"
-msgstr ""
+msgstr "lượt"
 
 #: app/tools/warp_export.py:318
 msgid "请重新打开游戏抽卡记录"
-msgstr ""
+msgstr "Vui lòng mở lại lịch sử Warp trong game"
 
 #: app/tools/warp_export.py:318
 msgid "身份认证已过期"
-msgstr ""
+msgstr "Xác thực đã hết hạn"
 
 #: app/tools/warp_export.py:321
 msgid "请求出错"
-msgstr ""
+msgstr "Yêu cầu bị lỗi"
 
 #: app/tools/warp_export.py:324
 msgid "正在获取{gacha_name}第{page}页"
-msgstr ""
+msgstr "Đang lấy trang {page} của {gacha_name}"
 
 #: app/tools/warp_export.py:327
 msgid "等待5秒后重试，剩余重试次数："
-msgstr ""
+msgstr "Thử lại sau 5 giây, số lần thử lại còn: "
 
 #: app/tools/warp_export.py:338
 msgid "UID与原始数据不一致"
-msgstr ""
+msgstr "UID không khớp với dữ liệu gốc"
 
 #: app/tools/warp_export.py:344
 msgid "语言与原始数据不一致"
-msgstr ""
+msgstr "Ngôn ngữ không khớp với dữ liệu gốc"
 
 #: app/tools/warp_export.py:350
 msgid "时区与原始数据不一致"
-msgstr ""
+msgstr "Múi giờ không khớp với dữ liệu gốc"
 
 #: app/tools/warp_export.py:473
 msgid "请确认是否已打开游戏抽卡记录"
-msgstr ""
+msgstr "Vui lòng xác nhận đã mở lịch sử Warp trong game"
 
 #: app/tools/warp_export.py:473
 msgid "未找到URL"
-msgstr ""
+msgstr "Không tìm thấy URL"
 
 #: app/tools/warp_export.py:499
 msgid "跃迁数据获取失败(´▔∀▔`)"
-msgstr ""
+msgstr "Lấy dữ liệu Warp thất bại (´▔∀▔`)"
 
 #: app/tools_interface.py:36
 msgid "自动对话"
-msgstr ""
+msgstr "Tự động hội thoại"
 
 #: app/tools_interface.py:37
 msgid "进入剧情页面后自动开始运行，支持大于等于 1920*1080 的 16:9 分辨率，不支持云·星穹铁道"
 msgstr ""
+"Tự chạy khi vào trang cốt truyện, hỗ trợ độ phân giải 16:9 từ 1920*1080 trở "
+"lên, không hỗ trợ Cloud Star Rail"
 
 #: app/tools_interface.py:42
 msgid "游戏截图"
-msgstr ""
+msgstr "Ảnh chụp game"
 
 #: app/tools_interface.py:43
 msgid "检查程序获取的图像是否正确，支持OCR识别文字（可用于自行排查异常）"
 msgstr ""
+"Kiểm tra hình ảnh chương trình chụp được có đúng không, hỗ trợ nhận diện chữ"
+" OCR (có thể dùng để tự tìm lỗi)"
 
 #: app/tools_interface.py:46
 msgid "解锁"
-msgstr ""
+msgstr "Mở khóa"
 
 #: app/tools_interface.py:48
 msgid "解锁帧率"
-msgstr ""
+msgstr "Mở khóa FPS"
 
 #: app/tools_interface.py:49
 msgid "通过修改注册表解锁120帧率，如已解锁，再次点击将恢复60帧率（支持国服和国际服）"
 msgstr ""
+"Mở khóa 120 FPS bằng cách sửa registry, nếu đã mở khóa thì bấm lần nữa sẽ "
+"khôi phục 60 FPS (hỗ trợ server Trung Quốc và server quốc tế)"
 
 #: app/tools_interface.py:52
 msgid "执行"
-msgstr ""
+msgstr "Thực hiện"
 
 #: app/tools_interface.py:59
 msgid "启动"
-msgstr ""
+msgstr "Khởi động"
 
 #: app/tools_interface.py:61
 msgid "触屏模式"
-msgstr ""
+msgstr "Chế độ cảm ứng"
 
 #: app/tools_interface.py:62
 msgid "以云游戏移动端 UI 的方式启动游戏，可搭配 UU远程 平板触控模式，启动后会将命令复制到剪贴板内"
 msgstr ""
+"Khởi động game với giao diện di động của game đám mây, có thể dùng cùng chế "
+"độ cảm ứng máy tính bảng của UU Remote, sau khi khởi động lệnh sẽ được sao "
+"chép vào bộ nhớ tạm"
 
 #: app/tools_interface.py:65
 msgid "测试"
-msgstr ""
+msgstr "Kiểm thử"
 
 #: app/tools_interface.py:67
 msgid "界面可切换性测试"
-msgstr ""
+msgstr "Kiểm thử khả năng chuyển giao diện"
 
 #: app/tools_interface.py:68
 msgid "以最短路径遍历所有可达界面，验证界面切换是否正常"
 msgstr ""
+"Duyệt qua mọi giao diện có thể tới bằng đường ngắn nhất, để kiểm tra việc "
+"chuyển giao diện có bình thường không"
 
 #: app/tools_interface.py:73
 msgid "角色面板导出"
-msgstr ""
+msgstr "Xuất bảng nhân vật"
 
 #: app/tools_interface.py:74
 msgid "读取全部角色的属性、光锥、星魂、技能和遗器，保存到程序目录的 characters.json"
 msgstr ""
+"Đọc chỉ số, Nón Ánh Sáng, Tinh Hồn, kỹ năng và Di Vật của mọi nhân vật, lưu "
+"vào characters.json trong thư mục chương trình"
 
 #: app/tools_interface.py:139
 msgid "恢复60成功 (＾∀＾●)"
-msgstr ""
+msgstr "Khôi phục 60 FPS thành công (＾∀＾●)"
 
 #: app/tools_interface.py:150
 msgid "解锁120成功 (＾∀＾●)"
-msgstr ""
+msgstr "Mở khóa 120 FPS thành công (＾∀＾●)"
 
 #: app/tools_interface.py:160
 msgid "请将游戏图像质量修改为自定义后重试"
-msgstr ""
+msgstr "Vui lòng đổi chất lượng hình ảnh game thành Tùy chỉnh rồi thử lại"
 
 #: app/tools_interface.py:167
 msgid "{error}（详情见日志）"
-msgstr ""
+msgstr "{error} (xem chi tiết trong nhật ký)"
 
 #: app/tools_interface.py:169
 msgid "解锁失败"
-msgstr ""
+msgstr "Mở khóa thất bại"
 
 #: app/tools_interface.py:187
 msgid "此功能依赖第三方程序实现"
-msgstr ""
+msgstr "Tính năng này dựa vào chương trình bên thứ ba"
 
 #: app/tools_interface.py:188
 msgid ""
 "https://github.com/winTEuser/Genshin_StarRail_fps_unlocker\n"
 "使用本功能产生的所有问题与本项目与开发者团队无关，是否继续？"
 msgstr ""
+"https://github.com/winTEuser/Genshin_StarRail_fps_unlocker\n"
+"Mọi vấn đề phát sinh khi dùng tính năng này không liên quan đến dự án và nhóm phát triển, tiếp tục?"
 
 #: app/tools_interface.py:189
 msgid "再次确认：可能存在风险"
-msgstr ""
+msgstr "Xác nhận lần nữa: có thể có rủi ro"
 
 #: app/tools_interface.py:190
 msgid "工作原理是通过 WriteProcessMemory 把代码写进游戏，是否继续？"
 msgstr ""
+"Nguyên lý hoạt động là ghi mã vào game bằng WriteProcessMemory, tiếp tục?"
 
 #: app/tools_interface.py:191
 msgid "最终确认：请谨慎操作"
-msgstr ""
+msgstr "Xác nhận cuối cùng: hãy thao tác cẩn thận"
 
 #: app/tools_interface.py:192
 msgid "确认继续并允许启用触屏模式？"
-msgstr ""
+msgstr "Xác nhận tiếp tục và cho phép bật chế độ cảm ứng?"
 
 #: app/tools_interface.py:208
 msgid "请在“设置”→“程序”中配置正确的游戏路径"
-msgstr ""
+msgstr "Vui lòng cấu hình đúng đường dẫn game trong \"Cài đặt\" → \"Chương trình\""
 
 #: app/tools_interface.py:248
 msgid "已将命令复制到剪贴板"
-msgstr ""
+msgstr "Đã sao chép lệnh vào bộ nhớ tạm"
 
 #: app/tools_interface.py:268
 msgid "截图来源"
-msgstr ""
+msgstr "Nguồn ảnh chụp"
 
 #: app/tools_interface.py:268
 msgid "请选择截图方式"
-msgstr ""
+msgstr "Vui lòng chọn cách chụp"
 
 #: app/tools_interface.py:271
 msgid "捕获游戏窗口"
-msgstr ""
+msgstr "Chụp cửa sổ game"
 
 #: app/tools_interface.py:274
 msgid "手动选择图片"
-msgstr ""
+msgstr "Tự chọn ảnh"
 
 #: app/tools_interface.py:322
 msgid "自动对话已启动"
-msgstr ""
+msgstr "Đã bật Tự động hội thoại"
 
 #: app/tools_interface.py:334
 msgid "自动对话已停止"
-msgstr ""
+msgstr "Đã tắt Tự động hội thoại"
 
 #: app/warp_interface.py:117
 msgid "导入抽卡记录"
-msgstr ""
+msgstr "Nhập lịch sử Warp"
 
 #: app/warp_interface.py:117
 msgid "UIGF / SRGF 格式 (*.json)"
-msgstr ""
+msgstr "Định dạng UIGF / SRGF (*.json)"
 
 #: app/warp_interface.py:173
 msgid "导出抽卡记录"
-msgstr ""
+msgstr "Xuất lịch sử Warp"
 
 #: app/warp_interface.py:182
 msgid "UIGF 格式 (*.json)"
-msgstr ""
+msgstr "Định dạng UIGF (*.json)"
 
 #: app/warp_interface.py:228
 msgid "导出为 Excel 文件"
-msgstr ""
+msgstr "Xuất ra tệp Excel"
 
 #: app/warp_interface.py:229
 msgid "未知"
-msgstr ""
+msgstr "Không rõ"
 
 #: app/warp_interface.py:230
 msgid "Excel 文件 (*.xlsx)"
-msgstr ""
+msgstr "Tệp Excel (*.xlsx)"
 
 #: app/warp_interface.py:252
 msgid "时间"
-msgstr ""
+msgstr "Thời gian"
 
 #: app/warp_interface.py:252
 msgid "星级"
-msgstr ""
+msgstr "Số sao"
 
 #: app/warp_interface.py:252
 msgid "卡池"
-msgstr ""
+msgstr "Banner"
 
 #: app/warp_interface.py:252
 msgid "总次数"
-msgstr ""
+msgstr "Tổng số lượt"
 
 #: app/warp_interface.py:252
 msgid "保底内"
-msgstr ""
+msgstr "Lượt trong bảo hiểm"
 
 #: app/warp_interface.py:350
 msgid "清空抽卡记录"
-msgstr ""
+msgstr "Xóa lịch sử Warp"
 
 #: app/warp_interface.py:351
 msgid "确定要清空抽卡记录吗？此操作不可撤销。"
-msgstr ""
+msgstr "Bạn có chắc muốn xóa lịch sử Warp? Không thể hoàn tác thao tác này."
 
 #: app/workflow_interface.py:86
 msgid "流程信息"
-msgstr ""
+msgstr "Thông tin quy trình"
 
 #: app/workflow_interface.py:88
 msgid "作者（可不填）"
-msgstr ""
+msgstr "Tác giả (có thể bỏ trống)"
 
 #: app/workflow_interface.py:92
 msgid "例：1.0.0（可不填）"
-msgstr ""
+msgstr "Ví dụ: 1.0.0 (có thể bỏ trống)"
 
 #: app/workflow_interface.py:95
 msgid "版本号格式不正确，请使用 SemVer 格式（如 1.0.0）"
 msgstr ""
+"Định dạng số phiên bản không đúng, vui lòng dùng định dạng SemVer (ví dụ "
+"1.0.0)"
 
 #: app/workflow_interface.py:100
 msgid "使用说明（可不填）"
-msgstr ""
+msgstr "Hướng dẫn sử dụng (có thể bỏ trống)"
 
 #: app/workflow_interface.py:106
 msgid "作者"
-msgstr ""
+msgstr "Tác giả"
 
 #: app/workflow_interface.py:108
 msgid "版本号"
-msgstr ""
+msgstr "Số phiên bản"
 
 #: app/workflow_interface.py:111
 msgid "使用说明"
-msgstr ""
+msgstr "Hướng dẫn sử dụng"
 
 #: app/workflow_interface.py:179
 msgid "编辑步骤"
-msgstr ""
+msgstr "Sửa bước"
 
 #: app/workflow_interface.py:197
 msgid ""
 "支持 if / for / while，以及图片点击、文字点击等能力。\n"
 "检测区域可先点击“采集图像模板”，再用“复制坐标”获取。"
 msgstr ""
+"Hỗ trợ if / for / while, cùng các khả năng bấm theo ảnh, bấm theo chữ...\n"
+"Với vùng nhận diện, có thể bấm \"Chụp mẫu ảnh\" trước, rồi dùng \"Sao chép tọa độ\" để lấy."
 
 #: app/workflow_interface.py:212
 msgid "选择已保存的模板图片路径"
-msgstr ""
+msgstr "Chọn đường dẫn ảnh mẫu đã lưu"
 
 #: app/workflow_interface.py:213
 msgid "浏览"
-msgstr ""
+msgstr "Duyệt"
 
 #: app/workflow_interface.py:215
 msgid "输入文字内容（搜索、消息或点击文字）"
-msgstr ""
+msgstr "Nhập nội dung chữ (tìm kiếm, tin nhắn hoặc chữ cần bấm)"
 
 #: app/workflow_interface.py:217
 msgid "输入音频文件路径，默认 ./assets/audio/pa.mp3"
-msgstr ""
+msgstr "Nhập đường dẫn tệp âm thanh, mặc định ./assets/audio/pa.mp3"
 
 #: app/workflow_interface.py:221
 msgid "留空表示全屏，例如 (100 / 1920, 200 / 1080, 300 / 1920, 120 / 1080)"
 msgstr ""
+"Để trống là toàn màn hình, ví dụ (100 / 1920, 200 / 1080, 300 / 1920, 120 / "
+"1080)"
 
 #: app/workflow_interface.py:234
 msgid "无限"
-msgstr ""
+msgstr "Vô hạn"
 
 #: app/workflow_interface.py:238
 msgid "使用包含匹配"
-msgstr ""
+msgstr "Dùng khớp chứa"
 
 #: app/workflow_interface.py:239
 msgid "发送截图"
-msgstr ""
+msgstr "Gửi ảnh chụp"
 
 #: app/workflow_interface.py:241
 msgid "输入按键名，如 enter, space, a, b 等"
-msgstr ""
+msgstr "Nhập tên phím, ví dụ enter, space, a, b..."
 
 #: app/workflow_interface.py:247
 msgid "点击"
-msgstr ""
+msgstr "Bấm"
 
 #: app/workflow_interface.py:247
 msgid "按下"
-msgstr ""
+msgstr "Nhấn"
 
 #: app/workflow_interface.py:247
 msgid "松开"
-msgstr ""
+msgstr "Thả"
 
 #: app/workflow_interface.py:255
 msgid "例如 100 / 1920, 540 / 1080"
-msgstr ""
+msgstr "Ví dụ 100 / 1920, 540 / 1080"
 
 #: app/workflow_interface.py:257
 msgid "例如 900 / 1920, 540 / 1080"
-msgstr ""
+msgstr "Ví dụ 900 / 1920, 540 / 1080"
 
 #: app/workflow_interface.py:263
 msgid "步骤类型"
-msgstr ""
+msgstr "Loại bước"
 
 #: app/workflow_interface.py:264
 msgid "条件类型"
-msgstr ""
+msgstr "Loại điều kiện"
 
 #: app/workflow_interface.py:265
 msgid "模板路径"
-msgstr ""
+msgstr "Đường dẫn mẫu"
 
 #: app/workflow_interface.py:266
 msgid "目标文字"
-msgstr ""
+msgstr "Chữ cần tìm"
 
 #: app/workflow_interface.py:267
 msgid "音频路径"
-msgstr ""
+msgstr "Đường dẫn âm thanh"
 
 #: app/workflow_interface.py:268
 msgid "目标界面"
-msgstr ""
+msgstr "Giao diện đích"
 
 #: app/workflow_interface.py:269
 msgid "检测区域"
-msgstr ""
+msgstr "Vùng nhận diện"
 
 #: app/workflow_interface.py:270
 msgid "图片阈值"
-msgstr ""
+msgstr "Ngưỡng ảnh"
 
 #: app/workflow_interface.py:271
 msgid "重试次数"
-msgstr ""
+msgstr "Số lần thử lại"
 
 #: app/workflow_interface.py:272
 msgid "等待秒数"
-msgstr ""
+msgstr "Số giây chờ"
 
 #: app/workflow_interface.py:273
 msgid "循环次数"
-msgstr ""
+msgstr "Số lần lặp"
 
 #: app/workflow_interface.py:274
 msgid "最大循环次数"
-msgstr ""
+msgstr "Số lần lặp tối đa"
 
 #: app/workflow_interface.py:275
 msgid "文字匹配"
-msgstr ""
+msgstr "Khớp chữ"
 
 #: app/workflow_interface.py:277
 msgid "按键名"
-msgstr ""
+msgstr "Tên phím"
 
 #: app/workflow_interface.py:278
 msgid "按键时长"
-msgstr ""
+msgstr "Thời lượng nhấn phím"
 
 #: app/workflow_interface.py:279
 msgid "按键动作"
-msgstr ""
+msgstr "Thao tác phím"
 
 #: app/workflow_interface.py:280
 msgid "点击动作"
-msgstr ""
+msgstr "Thao tác bấm"
 
 #: app/workflow_interface.py:281
 msgid "按下时长"
-msgstr ""
+msgstr "Thời lượng nhấn"
 
 #: app/workflow_interface.py:282
 msgid "滑动起点"
-msgstr ""
+msgstr "Điểm bắt đầu kéo"
 
 #: app/workflow_interface.py:283
 msgid "滑动终点"
-msgstr ""
+msgstr "Điểm kết thúc kéo"
 
 #: app/workflow_interface.py:284
 msgid "滑动时长"
-msgstr ""
+msgstr "Thời lượng kéo"
 
 #: app/workflow_interface.py:412
 msgid "选择模板图片"
-msgstr ""
+msgstr "Chọn ảnh mẫu"
 
 #: app/workflow_interface.py:422
 msgid "选择音频文件"
-msgstr ""
+msgstr "Chọn tệp âm thanh"
 
 #: app/workflow_interface.py:453
 msgid "请选择模板图片"
-msgstr ""
+msgstr "Vui lòng chọn ảnh mẫu"
 
 #: app/workflow_interface.py:456
 msgid "请输入目标文字"
-msgstr ""
+msgstr "Vui lòng nhập chữ cần tìm"
 
 #: app/workflow_interface.py:459
 msgid "点击坐标需要填写检测区域"
-msgstr ""
+msgstr "Bấm theo tọa độ cần điền vùng nhận diện"
 
 #: app/workflow_interface.py:463
 msgid "滑动鼠标需要填写起点和终点"
-msgstr ""
+msgstr "Kéo chuột cần điền điểm bắt đầu và điểm kết thúc"
 
 #: app/workflow_interface.py:468
 msgid "滑动鼠标坐标必须在 0 到 1 之间"
-msgstr ""
+msgstr "Tọa độ kéo chuột phải nằm trong khoảng 0 đến 1"
 
 #: app/workflow_interface.py:473
 msgid "请输入音频文件路径"
-msgstr ""
+msgstr "Vui lòng nhập đường dẫn tệp âm thanh"
 
 #: app/workflow_interface.py:476
 msgid "请输入消息内容"
-msgstr ""
+msgstr "Vui lòng nhập nội dung tin nhắn"
 
 #: app/workflow_interface.py:481
 msgid "请选择目标界面"
-msgstr ""
+msgstr "Vui lòng chọn giao diện đích"
 
 #: app/workflow_interface.py:483
 msgid "目标界面不可切换"
-msgstr ""
+msgstr "Không thể chuyển tới giao diện đích"
 
 #: app/workflow_interface.py:486
 msgid "请输入按键名"
-msgstr ""
+msgstr "Vui lòng nhập tên phím"
 
 #: app/workflow_interface.py:490
 msgid "图片条件需要选择模板图片"
-msgstr ""
+msgstr "Điều kiện ảnh cần chọn ảnh mẫu"
 
 #: app/workflow_interface.py:492
 msgid "文字条件需要填写目标文字"
-msgstr ""
+msgstr "Điều kiện chữ cần điền chữ cần tìm"
 
 #: app/workflow_interface.py:588
 msgid "像快捷指令一样拼流程"
-msgstr ""
+msgstr "Ghép quy trình như phím tắt"
 
 #: app/workflow_interface.py:596
 msgid "新建流程"
-msgstr ""
+msgstr "Tạo quy trình mới"
 
 #: app/workflow_interface.py:597
 msgid "重命名"
-msgstr ""
+msgstr "Đổi tên"
 
 #: app/workflow_interface.py:598
 msgid "删除流程"
-msgstr ""
+msgstr "Xóa quy trình"
 
 #: app/workflow_interface.py:600
 msgid "当前流程"
-msgstr ""
+msgstr "Quy trình hiện tại"
 
 #: app/workflow_interface.py:609
 msgid "运行流程"
-msgstr ""
+msgstr "Chạy quy trình"
 
 #: app/workflow_interface.py:610
 msgid "采集图像模板"
-msgstr ""
+msgstr "Chụp mẫu ảnh"
 
 #: app/workflow_interface.py:611
 msgid "打开模板目录"
-msgstr ""
+msgstr "Mở thư mục mẫu"
 
 #: app/workflow_interface.py:612
 msgid "导入流程"
-msgstr ""
+msgstr "Nhập quy trình"
 
 #: app/workflow_interface.py:613
 msgid "导出流程"
-msgstr ""
+msgstr "Xuất quy trình"
 
 #: app/workflow_interface.py:632
 msgid "步骤树"
-msgstr ""
+msgstr "Cây các bước"
 
 #: app/workflow_interface.py:633
 msgid "控制节点支持添加子步骤"
-msgstr ""
+msgstr "Nút điều khiển hỗ trợ thêm bước con"
 
 #: app/workflow_interface.py:641
 msgid "添加步骤"
-msgstr ""
+msgstr "Thêm bước"
 
 #: app/workflow_interface.py:642
 msgid "添加子步骤"
-msgstr ""
+msgstr "Thêm bước con"
 
 #: app/workflow_interface.py:644
 msgid "删除步骤"
-msgstr ""
+msgstr "Xóa bước"
 
 #: app/workflow_interface.py:646
 msgid "下移"
-msgstr ""
+msgstr "Xuống"
 
 #: app/workflow_interface.py:657
 msgid "步骤"
-msgstr ""
+msgstr "Bước"
 
 #: app/workflow_interface.py:657
 msgid "说明"
-msgstr ""
+msgstr "Giải thích"
 
 #: app/workflow_interface.py:744
 msgid "无法添加子步骤"
-msgstr ""
+msgstr "Không thể thêm bước con"
 
 #: app/workflow_interface.py:745
 msgid "请先选中一个 if / for / while 节点"
-msgstr ""
+msgstr "Vui lòng chọn một nút if / for / while trước"
 
 #: app/workflow_interface.py:758
 msgid "只有 if / for / while 才能包含子步骤"
-msgstr ""
+msgstr "Chỉ if / for / while mới chứa được bước con"
 
 #: app/workflow_interface.py:918
 msgid "请输入流程名称"
-msgstr ""
+msgstr "Vui lòng nhập tên quy trình"
 
 #: app/workflow_interface.py:933
 msgid "重命名流程"
-msgstr ""
+msgstr "Đổi tên quy trình"
 
 #: app/workflow_interface.py:933
 msgid "请输入新的流程名称"
-msgstr ""
+msgstr "Vui lòng nhập tên quy trình mới"
 
 #: app/workflow_interface.py:949
 msgid "无法删除"
-msgstr ""
+msgstr "Không thể xóa"
 
 #: app/workflow_interface.py:950
 msgid "至少需要保留一个流程"
-msgstr ""
+msgstr "Cần giữ lại ít nhất một quy trình"
 
 #: app/workflow_interface.py:960
 msgid "确认删除当前流程吗？此操作会同时删除已保存的模板图片。"
 msgstr ""
+"Xác nhận xóa quy trình hiện tại? Thao tác này cũng sẽ xóa các ảnh mẫu đã "
+"lưu."
 
 #: app/workflow_interface.py:997
 msgid "ZIP 文件 (*.zip)"
-msgstr ""
+msgstr "Tệp ZIP (*.zip)"
 
 #: app/workflow_interface.py:1006
 msgid "导出成功"
-msgstr ""
+msgstr "Xuất thành công"
 
 #: app/workflow_interface.py:1015
 msgid "导出失败"
-msgstr ""
+msgstr "Xuất thất bại"
 
 #: app/workflow_interface.py:1028
 msgid "导入失败"
-msgstr ""
+msgstr "Nhập thất bại"
 
 #: app/workflow_interface.py:1045
 msgid "流程说明"
-msgstr ""
+msgstr "Giải thích quy trình"
 
 #: app/workflow_interface.py:1104
 msgid "执行选中步骤"
-msgstr ""
+msgstr "Chạy bước đã chọn"
 
 #: app/workflow_interface.py:1161
 msgid "确认删除当前步骤吗？"
-msgstr ""
+msgstr "Xác nhận xóa bước hiện tại?"
 
 #: app/workflow_interface.py:1224
 msgid "无法获取游戏窗口截图，请确认游戏窗口已打开"
-msgstr ""
+msgstr "Không chụp được cửa sổ game, hãy chắc chắn cửa sổ game đang mở"
 
 #: app/workflow_interface.py:1277
 msgid "截图窗口已打开，请框选后保存为流程素材"
-msgstr ""
+msgstr "Đã mở cửa sổ chụp, hãy khoanh vùng rồi lưu làm tư liệu quy trình"
 
 #: app/workflow_interface.py:1280
 msgid "已打开截图工具"
-msgstr ""
+msgstr "Đã mở công cụ chụp"
 
 #: module/automation/background_input.py:471
 msgid "正在短暂保护鼠标，键盘和暂停热键仍可用"
-msgstr ""
+msgstr "Đang tạm bảo vệ chuột, bàn phím và phím tắt tạm dừng vẫn dùng được"
 
 #: module/automation/background_input.py:472
 msgid "等待鼠标空闲，任务将自动继续"
-msgstr ""
+msgstr "Đang chờ chuột rảnh, nhiệm vụ sẽ tự tiếp tục"
 
 #: module/automation/scroll_banner.py:21
 msgid "滚轮操作需临时切换游戏到前台"
-msgstr ""
+msgstr "Thao tác cuộn chuột cần tạm đưa game ra cửa sổ chính"
 
 #: module/update/downloader.py:71
 msgid "更新失败"
-msgstr ""
+msgstr "Cập nhật thất bại"
 
 #: module/update/downloader.py:71
 msgid "请检查网络连接是否正常，或切换更新源后重试"
-msgstr ""
+msgstr "Vui lòng kiểm tra kết nối mạng, hoặc đổi nguồn cập nhật rồi thử lại"
 
 #: module/update/downloader.py:79
 msgid "下载文件校验失败"
-msgstr ""
+msgstr "Kiểm tra tệp tải về thất bại"
 
 #: module/update/downloader.py:80
 msgid "期望 SHA-256"
-msgstr ""
+msgstr "SHA-256 mong đợi"
 
 #: module/update/downloader.py:80
 msgid "实际 SHA-256"
-msgstr ""
+msgstr "SHA-256 thực tế"
 
 #: module/update/downloader.py:483
 msgid "下载文件校验失败，请重新下载或切换更新源后重试"
 msgstr ""
+"Kiểm tra tệp tải về thất bại, vui lòng tải lại hoặc đổi nguồn cập nhật rồi "
+"thử lại"
 
 #: module/update/helper_app.py:246
 msgid "正在准备更新"
-msgstr ""
+msgstr "Đang chuẩn bị cập nhật"
 
 #: module/update/helper_app.py:247
 msgid "即将开始下载和安装新版本"
-msgstr ""
+msgstr "Sắp bắt đầu tải và cài đặt phiên bản mới"
 
 #: module/update/helper_app.py:261
 msgid "正在更新 March7th Assistant"
-msgstr ""
+msgstr "Đang cập nhật March7th Assistant"
 
 #: module/update/helper_app.py:262
 msgid "正在等待主程序退出..."
-msgstr ""
+msgstr "Đang chờ chương trình chính thoát..."
 
 #: module/update/helper_app.py:426
 msgid "更新已取消"
-msgstr ""
+msgstr "Đã hủy cập nhật"
 
 #: module/update/helper_app.py:431
 msgid "当前已是最新版本"
-msgstr ""
+msgstr "Đang là phiên bản mới nhất"
 
 #: module/update/helper_app.py:446
 msgid "更新完成"
-msgstr ""
+msgstr "Cập nhật hoàn tất"
 
 #: module/update/helper_app.py:447
 msgid "新版本已启动，此窗口将自动关闭"
-msgstr ""
+msgstr "Phiên bản mới đã khởi động, cửa sổ này sẽ tự đóng"
 
 #: module/update/helper_app.py:547
 msgid "已请求取消更新，正在等待当前步骤结束"
-msgstr ""
+msgstr "Đã yêu cầu hủy cập nhật, đang chờ bước hiện tại kết thúc"
 
 #: module/update/helper_app.py:591
 msgid "无需更新"
-msgstr ""
+msgstr "Không cần cập nhật"
 
 #: module/update/helper_app.py:648
 msgid "{count} 秒后自动退出"
 msgid_plural "{count} 秒后自动退出|plural"
-msgstr[0] ""
+msgstr[0] "Tự thoát sau {count} giây"
 
 #: module/update/helper_app.py:660
 msgid "更新被阻塞"
-msgstr ""
+msgstr "Cập nhật bị chặn"
 
 #: module/update/update_engine.py:213
 msgid "检测更新失败"
-msgstr ""
+msgstr "Kiểm tra cập nhật thất bại"
 
 #: module/update/update_engine.py:263
 msgid "正在下载更新包..."
-msgstr ""
+msgstr "Đang tải gói cập nhật..."
 
 #: module/update/update_engine.py:301
 msgid "正在解压更新包..."
-msgstr ""
+msgstr "Đang giải nén gói cập nhật..."
 
 #: module/update/update_engine.py:317
 msgid "正在关闭相关进程..."
-msgstr ""
+msgstr "Đang đóng các tiến trình liên quan..."
 
 #: module/update/update_engine.py:368
 msgid "正在检测文件占用..."
-msgstr ""
+msgstr "Đang kiểm tra tệp bị chiếm dụng..."
 
 #: module/update/update_engine.py:382
 msgid "以下目标文件正在被占用，暂时无法覆盖。请打开任务管理器尝试关闭相关进程后重试，或直接重启电脑后再试。"
 msgstr ""
+"Các tệp đích sau đang bị chiếm dụng nên tạm thời chưa ghi đè được. Hãy mở "
+"Task Manager thử đóng các tiến trình liên quan rồi thử lại, hoặc khởi động "
+"lại máy rồi thử lại."
 
 #: module/update/update_engine.py:390
 msgid "正在覆盖安装新版本..."
-msgstr ""
+msgstr "Đang ghi đè cài đặt phiên bản mới..."
 
 #: module/update/update_engine.py:411
 msgid "无法为当前更新程序创建备份，请关闭占用后重试"
 msgstr ""
+"Không thể tạo bản sao lưu cho trình cập nhật hiện tại, vui lòng đóng chương "
+"trình đang chiếm dụng rồi thử lại"
 
 #: module/update/update_engine.py:425
 msgid "正在清理临时文件..."
-msgstr ""
+msgstr "Đang dọn tệp tạm..."
 
 #: module/update/update_engine.py:441
 msgid "正在启动新版本..."
-msgstr ""
+msgstr "Đang khởi động phiên bản mới..."
 
 #: module/update/update_engine.py:510
 msgid "更新包信息不完整"
-msgstr ""
+msgstr "Thông tin gói cập nhật không đầy đủ"
 
 #: module/update/update_engine.py:668
 msgid "临时文件被占用，无法清理"
-msgstr ""
+msgstr "Tệp tạm đang bị chiếm dụng, không thể dọn"
 
 #: module/update/update_window.py:156
 msgid "更新日志会显示在这里"
-msgstr ""
+msgstr "Nhật ký cập nhật sẽ hiển thị ở đây"
 
 #: module/update/update_window.py:161
 msgid "开始安装"
-msgstr ""
+msgstr "Bắt đầu cài đặt"
 
 #: module/update/update_window.py:165
 msgid "重试"
-msgstr ""
+msgstr "Thử lại"
 
 #: module/update/update_window.py:169
 msgid "后台更新"
-msgstr ""
+msgstr "Cập nhật nền"
 
 #: module/update/update_window.py:232
 msgid "点击此处可重新打开更新窗口"
-msgstr ""
+msgstr "Bấm vào đây để mở lại cửa sổ cập nhật"
 
 #: module/update/update_window.py:250
 msgid "后台更新中"
-msgstr ""
+msgstr "Đang cập nhật nền"
 
 #: module/update/update_window.py:319
 msgid "请勿关闭此窗口，更新完成后会自动启动新版本"
 msgstr ""
+"Đừng đóng cửa sổ này, phiên bản mới sẽ tự khởi động sau khi cập nhật xong"
 
 #: module/update/update_window.py:371
 msgid "未找到更新程序"
-msgstr ""
+msgstr "Không tìm thấy trình cập nhật"
 
 #: module/update/update_window.py:407
 msgid "更新已准备完成"
-msgstr ""
+msgstr "Bản cập nhật đã sẵn sàng"
 
 #: module/update/update_window.py:408
 msgid "更新包已下载并解压完成，点击“开始安装”后将关闭主程序并安装新版本"
 msgstr ""
+"Gói cập nhật đã được tải và giải nén xong, bấm \"Bắt đầu cài đặt\" sẽ đóng "
+"chương trình chính và cài phiên bản mới"
 
 #: module/update/update_window.py:415
 msgid "更新已准备完成，等待开始安装"
-msgstr ""
+msgstr "Bản cập nhật đã sẵn sàng, đang chờ bắt đầu cài đặt"
 
 #: module/update/update_window.py:429
 msgid "启动更新器失败"
-msgstr ""
+msgstr "Khởi động trình cập nhật thất bại"
 
 #: module/update/update_window.py:468
 msgid "请检查日志后重试"
-msgstr ""
+msgstr "Vui lòng xem nhật ký rồi thử lại"
 
 #: module/update/version_check.py:227
 msgid "Mirror酱 API 请求失败"
-msgstr ""
+msgstr "Yêu cầu API Mirror酱 thất bại"
 
 #: module/update/version_check.py:331
 msgid "更新接口未返回有效版本信息，请稍后重试"
 msgstr ""
+"Dịch vụ cập nhật không trả về thông tin phiên bản hợp lệ, vui lòng thử lại "
+"sau"
 
 #: module/update/version_check.py:340
 msgid "没有找到合适的下载URL"
-msgstr ""
+msgstr "Không tìm thấy URL tải xuống phù hợp"
 
 #: module/workflow/__init__.py:608
 msgid "全屏"
-msgstr ""
+msgstr "Toàn màn hình"
 
 #: module/workflow/__init__.py:807
 msgid "工作流目录不存在"
-msgstr ""
+msgstr "Thư mục quy trình không tồn tại"
 
 #: module/workflow/__init__.py:834
 msgid "不是有效的 ZIP 文件"
-msgstr ""
+msgstr "Không phải tệp ZIP hợp lệ"
 
 #: module/workflow/__init__.py:851
 msgid "ZIP 文件包含不安全路径，已拒绝导入"
-msgstr ""
+msgstr "Tệp ZIP chứa đường dẫn không an toàn, đã từ chối nhập"
 
 #: module/workflow/__init__.py:860
 msgid "ZIP 中未找到 workflow.yaml"
-msgstr ""
+msgstr "Không tìm thấy workflow.yaml trong ZIP"
 
 #: module/workflow/__init__.py:865
 msgid "workflow.yaml 格式无效"
-msgstr ""
+msgstr "Định dạng workflow.yaml không hợp lệ"
 
 #: module/workflow/__init__.py:903
 msgid "未选择模板"
-msgstr ""
+msgstr "Chưa chọn mẫu"
 
 #: module/workflow/__init__.py:905
 msgid "阈值"
-msgstr ""
+msgstr "Ngưỡng"
 
 #: module/workflow/__init__.py:909
 msgid "包含"
-msgstr ""
+msgstr "Chứa "
 
 #: module/workflow/__init__.py:909
 msgid "精确"
-msgstr ""
+msgstr "Chính xác"
 
 #: module/workflow/__init__.py:910
 msgid "未填写文字"
-msgstr ""
+msgstr "Chưa điền chữ"
 
 #: module/workflow/__init__.py:912
 msgid "匹配"
-msgstr ""
+msgstr "Khớp"
 
 #: module/workflow/__init__.py:912
 msgid "次"
-msgstr ""
+msgstr "lần"
 
 #: module/workflow/__init__.py:921
 msgid "未填写起点"
-msgstr ""
+msgstr "Chưa điền điểm bắt đầu"
 
 #: module/workflow/__init__.py:922
 msgid "未填写终点"
-msgstr ""
+msgstr "Chưa điền điểm kết thúc"
 
 #: module/workflow/__init__.py:923
 msgid "时长"
-msgstr ""
+msgstr "Thời lượng"
 
 #: module/workflow/__init__.py:939
 msgid "未填写音频路径"
-msgstr ""
+msgstr "Chưa điền đường dẫn âm thanh"
 
 #: module/workflow/__init__.py:943
 msgid "未填写消息内容"
-msgstr ""
+msgstr "Chưa điền nội dung tin nhắn"
 
 #: module/workflow/__init__.py:944
 msgid "包含截图"
-msgstr ""
+msgstr "Kèm ảnh chụp"
 
 #: module/workflow/__init__.py:944
 msgid "不含截图"
-msgstr ""
+msgstr "Không kèm ảnh chụp"
 
 #: module/workflow/__init__.py:950
 msgid "未选择目标界面"
-msgstr ""
+msgstr "Chưa chọn giao diện đích"
 
 #: module/workflow/__init__.py:961
 msgid "未填写按键"
-msgstr ""
+msgstr "Chưa điền phím"
 
 #: module/workflow/__init__.py:966
 msgid "秒"
-msgstr ""
+msgstr "giây"
 
 #: module/workflow/__init__.py:966
 msgid "用于给界面或动画留出时间"
-msgstr ""
+msgstr "Dùng để chừa thời gian cho giao diện hoặc hiệu ứng"
 
 #: module/workflow/__init__.py:971
 msgid "子步骤"
-msgstr ""
+msgstr "Bước con"
 
 #: module/workflow/__init__.py:971
 msgid "个"
-msgstr ""
+msgstr "mục"
 
 #: module/workflow/__init__.py:979
 msgid "上一步返回 True"
-msgstr ""
+msgstr "Bước trước trả về True"
 
 #: module/workflow/__init__.py:981
 msgid "上一步返回 False"
-msgstr ""
+msgstr "Bước trước trả về False"
 
 #: module/workflow/__init__.py:986
 msgid "无限次"
-msgstr ""
+msgstr "Không giới hạn"
 
 #: module/workflow/__init__.py:986
 msgid "最多"
-msgstr ""
+msgstr "Tối đa"
 
 #: module/workflow/__init__.py:1036
 msgid "成功"
-msgstr ""
+msgstr "Thành công"
 
 #: module/workflow/__init__.py:1036
 msgid "失败"
-msgstr ""
+msgstr "Thất bại"
 
 #: module/workflow/__init__.py:1043
 msgid "条件"
-msgstr ""
+msgstr "Điều kiện"
 
 #: tasks/game/__init__.py:112
 msgid "检测到游戏客户端版本过低，请前往启动器下载最新客户端"
 msgstr ""
+"Phát hiện phiên bản game quá cũ, vui lòng vào launcher để tải bản mới nhất"
 
 #: tasks/tool/__init__.py:84
 msgid "图片文件不存在，请重新选择"
-msgstr ""
+msgstr "Tệp ảnh không tồn tại, vui lòng chọn lại"
 
 #: tasks/tool/__init__.py:132
 msgid "截图失败(╥╯﹏╰╥)"
-msgstr ""
+msgstr "Chụp màn hình thất bại (╥╯﹏╰╥)"
 
 #: tasks/tool/screenshot.py:160
 msgid "显示坐标"
-msgstr ""
+msgstr "Hiện tọa độ"
 
 #: tasks/tool/screenshot.py:161
 msgid "复制坐标"
-msgstr ""
+msgstr "Sao chép tọa độ"
 
 #: tasks/tool/screenshot.py:162
 msgid "输入坐标"
-msgstr ""
+msgstr "Nhập tọa độ"
 
 #: tasks/tool/screenshot.py:163
 msgid "模板匹配"
-msgstr ""
+msgstr "Khớp mẫu"
 
 #: tasks/tool/screenshot.py:164
 msgid "OCR识别"
-msgstr ""
+msgstr "Nhận diện OCR"
 
 #: tasks/tool/screenshot.py:165
 msgid "识别随意门"
-msgstr ""
+msgstr "Nhận diện Cửa Tùy Ý"
 
 #: tasks/tool/screenshot.py:166
 msgid "识别事件"
-msgstr ""
+msgstr "Nhận diện sự kiện"
 
 #: tasks/tool/screenshot.py:167
 msgid "保存完整截图"
-msgstr ""
+msgstr "Lưu ảnh chụp đầy đủ"
 
 #: tasks/tool/screenshot.py:168
 msgid "保存选取截图"
-msgstr ""
+msgstr "Lưu ảnh chụp vùng chọn"
 
 #: tasks/tool/screenshot.py:238
 msgid "⭐保存为流程图像模板⭐"
-msgstr ""
+msgstr "⭐Lưu làm mẫu ảnh quy trình⭐"
 
 #: tasks/tool/screenshot.py:240
 msgid "⭐保存为流程 OCR 区域⭐"
-msgstr ""
+msgstr "⭐Lưu làm vùng OCR quy trình⭐"
 
 #: tasks/tool/screenshot.py:384
 msgid "结果"
-msgstr ""
+msgstr "Kết quả"
 
 #: tasks/tool/screenshot.py:386
 msgid "还没有选择区域呢"
-msgstr ""
+msgstr "Chưa chọn vùng nào"
 
 #: tasks/tool/screenshot.py:397
 msgid "复制到剪贴板成功"
-msgstr ""
+msgstr "Đã sao chép vào bộ nhớ tạm"
 
 #: tasks/tool/screenshot.py:410
 msgid "请输入 crop 值"
-msgstr ""
+msgstr "Vui lòng nhập giá trị crop"
 
 #: tasks/tool/screenshot.py:418
 msgid "crop 值必须包含 4 个部分"
-msgstr ""
+msgstr "Giá trị crop phải gồm 4 phần"
 
 #: tasks/tool/screenshot.py:426
 msgid "比例格式不正确"
-msgstr ""
+msgstr "Định dạng tỉ lệ không đúng"
 
 #: tasks/tool/screenshot.py:430
 msgid "比例分母必须大于 0"
-msgstr ""
+msgstr "Mẫu số của tỉ lệ phải lớn hơn 0"
 
 #: tasks/tool/screenshot.py:434
 msgid "第 {index} 项分母应为 {expected}"
-msgstr ""
+msgstr "Mẫu số của mục {index} phải là {expected}"
 
 #: tasks/tool/screenshot.py:441
 msgid "像素坐标格式不正确"
-msgstr ""
+msgstr "Định dạng tọa độ điểm ảnh không đúng"
 
 #: tasks/tool/screenshot.py:445
 msgid "宽度和高度必须大于 0"
-msgstr ""
+msgstr "Chiều rộng và chiều cao phải lớn hơn 0"
 
 #: tasks/tool/screenshot.py:447
 msgid "X 和 Y 不能小于 0"
-msgstr ""
+msgstr "X và Y không được nhỏ hơn 0"
 
 #: tasks/tool/screenshot.py:449
 msgid "crop 区域超出截图范围"
-msgstr ""
+msgstr "Vùng crop vượt ra ngoài ảnh chụp"
 
 #: tasks/tool/screenshot.py:458
 msgid "输入 Crop 值"
-msgstr ""
+msgstr "Nhập giá trị Crop"
 
 #: tasks/tool/screenshot.py:459
 msgid "支持 (x / 宽, y / 高, width / 宽, height / 高) 或 x, y, width, height"
 msgstr ""
+"Hỗ trợ (x / rộng, y / cao, width / rộng, height / cao) hoặc x, y, width, "
+"height"
 
 #: tasks/tool/screenshot.py:482
 msgid "已绘制区域: X={x}, Y={y}, Width={width}, Height={height}"
-msgstr ""
+msgstr "Vùng đã vẽ: X={x}, Y={y}, Width={width}, Height={height}"
 
 #: tasks/tool/screenshot.py:484
 msgid "（已使用蓝色矩形标记）"
-msgstr ""
+msgstr "(đã đánh dấu bằng khung màu xanh dương)"
 
 #: tasks/tool/screenshot.py:517
 msgid "保存选区截图"
-msgstr ""
+msgstr "Lưu ảnh chụp vùng chọn"
 
 #: tasks/tool/screenshot.py:528
 msgid "保存流程素材"
-msgstr ""
+msgstr "Lưu tư liệu quy trình"
 
 #: tasks/tool/screenshot.py:528
 msgid "请先框选一个区域"
-msgstr ""
+msgstr "Vui lòng khoanh một vùng trước"
 
 #: tasks/tool/screenshot.py:543
 msgid "流程图像模板"
-msgstr ""
+msgstr "Mẫu ảnh quy trình"
 
 #: tasks/tool/screenshot.py:546
 msgid "Crop 表达式"
-msgstr ""
+msgstr "Biểu thức Crop"
 
 #: tasks/tool/screenshot.py:547
 msgid "流程 OCR 区域"
-msgstr ""
+msgstr "Vùng OCR quy trình"
 
 #: tasks/tool/screenshot.py:552
 msgid "已保存到"
-msgstr ""
+msgstr "Đã lưu vào "
 
 #: tasks/tool/screenshot.py:552
 msgid "已复制到剪贴板"
-msgstr ""
+msgstr "Đã sao chép vào bộ nhớ tạm"
 
 #: tasks/tool/screenshot.py:591
 msgid "OCR识别结果"
-msgstr ""
+msgstr "Kết quả nhận diện OCR"
 
 #: tasks/tool/screenshot.py:593
 msgid "识别耗时: {seconds} 秒"
-msgstr ""
+msgstr "Thời gian nhận diện: {seconds} giây"
 
 #: tasks/tool/screenshot.py:595
 msgid "没有识别出任何内容"
-msgstr ""
+msgstr "Không nhận diện được nội dung nào"
 
 #: tasks/tool/screenshot.py:618
 msgid "模板图片加载失败"
-msgstr ""
+msgstr "Tải ảnh mẫu thất bại"
 
 #: tasks/tool/screenshot.py:626
 msgid "模板尺寸大于截图尺寸，无法匹配"
-msgstr ""
+msgstr "Ảnh mẫu lớn hơn ảnh chụp, không thể khớp"
 
 #: tasks/tool/screenshot.py:642
 msgid "模板匹配结果"
-msgstr ""
+msgstr "Kết quả khớp mẫu"
 
 #: tasks/tool/screenshot.py:643
 msgid "最高置信度: {value}"
-msgstr ""
+msgstr "Độ tin cậy cao nhất: {value}"
 
 #: tasks/tool/screenshot.py:644
 msgid "匹配区域: X={x}, Y={y}, Width={width}, Height={height}"
-msgstr ""
+msgstr "Vùng khớp: X={x}, Y={y}, Width={width}, Height={height}"
 
 #: tasks/tool/screenshot.py:646
 msgid "（已使用绿色矩形标记）"
-msgstr ""
+msgstr "(đã đánh dấu bằng khung màu xanh lá)"
 
 #: tasks/tool/screenshot.py:683
 msgid "没有检测到随意门"
-msgstr ""
+msgstr "Không phát hiện Cửa Tùy Ý"
 
 #: tasks/tool/screenshot.py:692
 msgid "检测区域: X={x}, Y={y}, Width={width}, Height={height}"
-msgstr ""
+msgstr "Vùng nhận diện: X={x}, Y={y}, Width={width}, Height={height}"
 
 #: tasks/tool/screenshot.py:695
 msgid "（已使用黄色矩形标记）"
-msgstr ""
+msgstr "(đã đánh dấu bằng khung màu vàng)"
 
 #: tasks/tool/screenshot.py:705
 msgid "没有检测到事件"
-msgstr ""
+msgstr "Không phát hiện sự kiện"
 
 #: tasks/tool/screenshot.py:715
 msgid "检测到 {count} 个事件"
 msgid_plural "检测到 {count} 个事件|plural"
-msgstr[0] ""
+msgstr[0] "Phát hiện {count} sự kiện"
 
 #: tasks/tool/screenshot.py:715
 msgid "（已使用橙色矩形标记）"
-msgstr ""
+msgstr "(đã đánh dấu bằng khung màu cam)"
 
 #: module/update/version_check.py:194
 msgid "Mirror酱 CDK 今日下载次数已达上限"
-msgstr ""
+msgstr "CDK Mirror酱 đã hết lượt tải hôm nay"
 
 #: module/update/version_check.py:194
 msgid "Mirror酱 CDK 已被封禁"
-msgstr ""
+msgstr "CDK Mirror酱 đã bị khóa"
 
 #: module/update/version_check.py:194
 msgid "Mirror酱 CDK 已过期"
-msgstr ""
+msgstr "CDK Mirror酱 đã hết hạn"
 
 #: module/update/version_check.py:194
 msgid "Mirror酱 CDK 类型和待下载的资源不匹配"
-msgstr ""
+msgstr "Loại CDK Mirror酱 không khớp với tài nguyên cần tải"
 
 #: module/update/version_check.py:194
 msgid "Mirror酱 CDK 错误"
-msgstr ""
+msgstr "CDK Mirror酱 bị lỗi"
 
 #: module/workflow/__init__.py:57
 msgid "上一步失败"
-msgstr ""
+msgstr "Bước trước thất bại"
 
 #: module/workflow/__init__.py:57
 msgid "上一步成功"
-msgstr ""
+msgstr "Bước trước thành công"
 
 #: module/workflow/__init__.py:37
 msgid "切换界面"
-msgstr ""
+msgstr "Chuyển giao diện"
 
 #: module/task_catalog.py:40
 msgid "原版运行"
-msgstr ""
+msgstr "Chạy bản gốc"
 
 #: module/workflow/__init__.py:57
 msgid "图片不存在"
-msgstr ""
+msgstr "Không có ảnh"
 
 #: module/workflow/__init__.py:57
 msgid "图片存在"
-msgstr ""
+msgstr "Có ảnh"
 
 #: module/workflow/__init__.py:37
 msgid "如果"
-msgstr ""
+msgstr "Nếu"
 
 #: utils/tasks.py:15
 msgid "差分宇宙中途接管"
-msgstr ""
+msgstr "Tiếp quản giữa chừng Vũ Trụ Phân Kỳ"
 
 #: utils/tasks.py:15
 msgid "差分宇宙循环"
-msgstr ""
+msgstr "Lặp Vũ Trụ Phân Kỳ"
 
 #: module/task_catalog.py:40
 msgid "差分宇宙循环运行 ⭐"
-msgstr ""
+msgstr "Chạy lặp Vũ Trụ Phân Kỳ ⭐"
 
 #: module/task_catalog.py:40
 msgid "差分宇宙运行一次 ⭐"
-msgstr ""
+msgstr "Chạy Vũ Trụ Phân Kỳ một lần ⭐"
 
 #: module/overview/labels.py:10
 msgid "循环运行"
-msgstr ""
+msgstr "Chạy lặp"
 
 #: module/task_catalog.py:40
 msgid "快速启动 ⭐"
-msgstr ""
+msgstr "Khởi động nhanh ⭐"
 
 #: module/overview/shortcuts.py:12
 msgid "打开模拟宇宙目录"
