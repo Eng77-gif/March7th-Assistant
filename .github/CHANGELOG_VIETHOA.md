@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Android: dịch nốt log tiếng Trung còn sót (OCR, vào game, nhận thưởng, tiêu thể lực, kết thúc lượt...)
 - Tách release note: Việt hóa / bản gốc
 - Android: tự resume khi tải update bị rớt mạng (thử lại 5 lần)
 - Android: fix lỗi không load được lịch sử cập nhật
