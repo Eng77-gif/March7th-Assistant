@@ -51,6 +51,8 @@ Chi tiết xem phần cài đặt trong giao diện hoặc [file cấu hình](..
 
 ![Giao diện Tiếng Việt trên máy tính](../assets/screenshot/README_vi_VN.png)
 
+![Giao diện Tiếng Việt trên Android](../assets/screenshot/README_Android_vi_VN.png)
+
 ## Lưu ý
 
 - Lỗi về tính năng của trợ lý hãy báo ở [Issue của repo gốc](https://github.com/moesnow/March7thAssistant/issues), hỏi đáp thảo luận ở [Discussions](https://github.com/moesnow/March7thAssistant/discussions)
