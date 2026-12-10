@@ -91,9 +91,10 @@ internal fun stepDetail(step: StepResult, running: Boolean = false): String = wh
 @Composable
 @ReadOnlyComposable
 internal fun instanceLabel(type: InstanceType, name: String, catalog: Catalog): String {
-    if (type != InstanceType.CRIMSON_CALYX) return name
-    val bud = catalog.instances[type].orEmpty().firstOrNull { it.id == name }?.detail ?: return name
-    return tr(R.string.option_instance_summary, name, bud)
+    val item = catalog.instances[type].orEmpty().firstOrNull { it.id == name } ?: return name
+    if (type != InstanceType.CRIMSON_CALYX) return item.title
+    val bud = item.detail ?: return item.title
+    return tr(R.string.option_instance_summary, item.title, bud)
 }
 
 /** 「N 项，共 M 次」。 */

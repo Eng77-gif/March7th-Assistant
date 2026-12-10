@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Android: tên phó bản, nhân vật hiện theo bản dịch (trước là tiếng Trung), «Kết thúc lượt» hiện tiếng Việt
 - Đổi cách đánh số bản: `v2026.12.10.1`, `.2`... thay cho `-<số lần build>`
 - Sửa thuật ngữ theo bản VN chính thức: Sức Mạnh Khai Phá, Thiết Bị Kết Nối, Phụ Kiện Vị Diện
 - Android: dịch nốt log tiếng Trung còn sót (OCR, vào game, nhận thưởng, tiêu thể lực, kết thúc lượt...)

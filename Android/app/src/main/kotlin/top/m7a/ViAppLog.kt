@@ -7,12 +7,20 @@ import android.content.Context
  * Chỉ đổi chữ lúc hiển thị; file log và báo lỗi vẫn giữ nguyên văn (IssueReport dò theo tiếng Trung).
  * Dòng từ Python đã được android_vi_logs.py dịch trước khi tới đây.
  */
+/** Mã kết quả TaskController ghi sau 「本轮结束：」. */
+private val runResults = mapOf(
+    "success" to "thành công",
+    "stopped" to "đã dừng",
+    "task_failed" to "có nhiệm vụ lỗi",
+    "runtime_error" to "lỗi khi chạy",
+)
+
 private val rules: List<Pair<Regex, (MatchResult) -> String>> = listOf(
     Regex("""Python 启动与资源准备耗时 (\d+) ms""") to { m -> "Khởi động Python và chuẩn bị tài nguyên mất ${m.groupValues[1]} ms" },
     Regex("""设备端服务启动耗时 (\d+) ms""") to { m -> "Khởi động dịch vụ trên thiết bị mất ${m.groupValues[1]} ms" },
     Regex("""任务开始时应用在前台""") to { _ -> "Lúc bắt đầu nhiệm vụ, app đang mở" },
     Regex("""任务开始时应用在后台""") to { _ -> "Lúc bắt đầu nhiệm vụ, app đang chạy nền" },
-    Regex("""本轮结束：(.*)""", RegexOption.DOT_MATCHES_ALL) to { m -> "Kết thúc lượt: ${m.groupValues[1]}" },
+    Regex("""本轮结束：(.*)""", RegexOption.DOT_MATCHES_ALL) to { m -> "Kết thúc lượt: ${runResults[m.groupValues[1]] ?: m.groupValues[1]}" },
     Regex("""任务清理未确认：(.*)""", RegexOption.DOT_MATCHES_ALL) to { m -> "Chưa xác nhận dọn dẹp nhiệm vụ: ${m.groupValues[1]}" },
     Regex("""Shizuku 服务停止了（Binder 已断开）""") to { _ -> "Dịch vụ Shizuku đã dừng (Binder bị ngắt)" },
     Regex("""已完成上次运行的音频恢复检查""") to { _ -> "Đã kiểm tra khôi phục âm thanh của lần chạy trước" },
