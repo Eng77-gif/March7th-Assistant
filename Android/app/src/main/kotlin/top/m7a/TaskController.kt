@@ -780,6 +780,7 @@ class TaskController private constructor(private val context: Context) {
                 "zh" -> if (locale.country in listOf("TW", "HK", "MO") || locale.script == "Hant") "zh_TW" else "zh_CN"
                 "ja" -> "ja_JP"
                 "ko" -> "ko_KR"
+                "vi" -> "vi_VN"
                 else -> "en_US"
             }
             val config = snapshot.config
