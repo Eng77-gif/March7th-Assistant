@@ -74,8 +74,9 @@ internal fun collectUpdateHistory(
     val recorded = versions[target]
     // vi build: a tag without its own changelog heading still shows its release notes
 
-    val latest = VersionNote(release.version, cleanUpdateNote(release.notes).ifEmpty { recorded?.markdown.orEmpty() })
+    val latest = VersionNote("${release.version} (Việt hóa)", cleanUpdateNote(release.notes).ifEmpty { recorded?.markdown.orEmpty() })
     val skipped = versions.subMap(installed, false, target, false).descendingMap()
         .filterKeys { includePrerelease || !it.isPrerelease }.values
-    return UpdateHistory(listOf(latest) + skipped, partial = recorded == null || versions.firstKey() > installed)
+    val base = versions.lowerEntry(target)?.takeIf { recorded == null && it.key <= installed }?.value
+    return UpdateHistory(listOf(latest) + listOfNotNull(base) + skipped, partial = versions.firstKey() > installed)
 }

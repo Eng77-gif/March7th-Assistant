@@ -333,23 +333,21 @@ jobs:
           fi
           [[ -n "$vi_changes" ]] || vi_changes="Không có."
           section() { awk -v v="## $BASE_VERSION" '$0==v{on=1;next} on&&/^## /{exit} on' "$1"; }
-          if [[ "$prev_tag" == "$BASE_VERSION."* || "$prev_tag" == "$BASE_VERSION-"* ]]; then
-            changes="Không đổi, vẫn là $BASE_VERSION."
-          else
-            changes=$(section assets/docs/Changelog_vi_VN.md)
-            [[ -n "${changes//[[:space:]]/}" ]] || changes=$(section assets/docs/Changelog.md)
-          fi
+          changes=$(section assets/docs/Changelog_vi_VN.md)
+          [[ -n "${changes//[[:space:]]/}" ]] || changes=$(section assets/docs/Changelog.md)
           if [[ "$SIGNED" == 1 ]]; then
             sign_note=""
           else
             sign_note="Bản này ký bằng key tạm, phải gỡ rồi cài lại."
           fi
           {
-            echo "### Việt hóa"
+            echo "Bản Việt hóa dựa trên bản gốc $BASE_VERSION."
             echo
             echo "$vi_changes"
             echo
-            echo "### Bản gốc $BASE_VERSION"
+            # The app hides this block and shows $BASE_VERSION as its own card from the changelog.
+            echo "<!-- m7a:hide -->"
+            echo "## $BASE_VERSION"
             echo
             echo "$changes"
             echo
@@ -360,6 +358,7 @@ jobs:
             echo "Cài lần đầu thì gỡ bản chính thức (三月七小助手) trước vì khác key ký. $sign_note"
             echo
             echo "commit ${{ needs.build.outputs.sha }}"
+            echo "<!-- /m7a:hide -->"
           } > "$RUNNER_TEMP/notes.md"
           gh release delete android-vi -R "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true  # old rolling release
           gh release create "$VERSION" -R "$GITHUB_REPOSITORY" --target "${{ needs.build.outputs.sha }}" \
