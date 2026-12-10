@@ -68,8 +68,8 @@ jobs:
           build_tools=$(sed -n 's/^m7a\.buildTools=//p' gradle.properties)
           ndk=$(sed -n 's/^m7a\.ndk=//p' gradle.properties)
           cmake=$(sed -n 's/^m7a\.cmake=//p' gradle.properties)
-          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install \
-            "platforms;$platform" "build-tools;$build_tools" "ndk;$ndk" "cmake;$cmake" > /dev/null
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install \
+            "platforms;$platform" "build-tools;$build_tools" "ndk;$ndk" "cmake;$cmake"
 
       - name: Build debug APK
         if: steps.skip.outputs.skip != 'true'
