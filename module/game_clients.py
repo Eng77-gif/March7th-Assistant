@@ -48,6 +48,9 @@ GAME_CLIENTS = (
     AdbGameClient("global", "国际服", "《崩坏：星穹铁道》国际服", "com.HoYoverse.hkrpgoversea",
                   "com.mihoyo.combosdk.ComboSDKActivity", ("com.mihoyo.combosdk.ComboSDKActivity",),
                   server="global"),
+    AdbGameClient("vn", "越南服", "《崩坏：星穹铁道》越南服", "com.HoYoverse.hkrpgvn",
+                  "com.mihoyo.combosdk.ComboSDKActivity", ("com.mihoyo.combosdk.ComboSDKActivity",),
+                  server="global"),
 )
 DEFAULT_GAME_CLIENT = "cn"
 _BY_ID = {client.id: client for client in GAME_CLIENTS}

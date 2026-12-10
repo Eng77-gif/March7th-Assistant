@@ -701,6 +701,8 @@
     <string name="client_bilibili_detail">Bản Bilibili của Honkai: Star Rail</string>
     <string name="client_global">Máy chủ quốc tế</string>
     <string name="client_global_detail">Honkai: Star Rail bản quốc tế, ngôn ngữ game cần là Tiếng Trung giản thể</string>
+    <string name="client_vn">Máy chủ Việt Nam</string>
+    <string name="client_vn_detail">Honkai: Star Rail bản Việt Nam (3T Online), ngôn ngữ game cần là Tiếng Trung giản thể</string>
     <string name="client_unsupported">Chưa hỗ trợ</string>
     <string name="client_installed">Đã cài đặt</string>
     <string name="client_not_installed">Không tìm thấy trên điện thoại</string>
