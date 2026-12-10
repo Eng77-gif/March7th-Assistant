@@ -6,6 +6,7 @@ import android.content.pm.PackageManager
 import android.os.Build
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
@@ -65,8 +66,18 @@ internal class UpdateApkStore(context: Context, private val installedVersion: St
         val target = destination(release, candidate.sha256)
         val part = partFile(release, candidate.sha256, source)
         try {
-            transferApk(candidate, part, source, openConnection) { received, total ->
-                onState(UpdatePackageState.Downloading(received, total))
+            var attempt = 0
+            while (true) {
+                try {
+                    transferApk(candidate, part, source, openConnection) { received, total ->
+                        onState(UpdatePackageState.Downloading(received, total))
+                    }
+                    break
+                } catch (error: IOException) {
+                    val network = error !is UpdateException || error.problem == UpdateProblem.NETWORK
+                    if (source != UpdateSource.GITHUB || !network || ++attempt >= 5) throw error
+                    delay(3_000L * attempt)
+                }
             }
             onState(UpdatePackageState.Verifying)
             validate(part, release, candidate.sha256)
