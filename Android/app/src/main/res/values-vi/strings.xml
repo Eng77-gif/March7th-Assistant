@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Tiếng Việt. Mục nào thiếu sẽ dùng bản Tiếng Trung giản thể trong values/strings.xml. -->
 <resources>
-    <string name="app_name">Trợ lý March 7th</string>
+    <string name="app_name">March7th Assistant</string>
 
     <!-- Nhiệm vụ và bước -->
     <string name="routine">Hằng ngày</string>
@@ -406,7 +406,7 @@
     <string name="guide_grant_pending">Dịch vụ chạy rồi mới cấp quyền</string>
     <string name="guide_grant_done">Đã cấp quyền</string>
     <string name="guide_grant_detail">Bấm nút bên dưới, trong cửa sổ bật lên chọn «Luôn cho phép».</string>
-    <string name="guide_grant_hint">Không thấy cửa sổ? Vào phần quản lý cấp quyền của dịch vụ đang dùng và cho phép Trợ lý March 7th.</string>
+    <string name="guide_grant_hint">Không thấy cửa sổ? Vào phần quản lý cấp quyền của dịch vụ đang dùng và cho phép March7th Assistant.</string>
     <string name="guide_root_check_title">Kiểm tra và cấp quyền Root</string>
     <string name="guide_root_unchecked">Bấm «Kiểm tra Root» để xác nhận máy đã cấp quyền chưa.</string>
     <string name="guide_root_denied">Cho phép trợ lý dùng Root trong ứng dụng quản lý Root (như Magisk), rồi kiểm tra lại.</string>
@@ -578,7 +578,7 @@
     <string name="error_shizuku_api_advice">Hãy bấm «Báo cáo sự cố» để gửi bản ghi lượt này cho chúng tôi, trong đó có ghi phiên bản và danh tính chạy của dịch vụ cấp quyền.\nHãy dùng dịch vụ tương thích giao diện tiến trình của Shizuku, hoặc chọn cấp quyền Root trên máy đã Root.</string>
     <string name="error_service_advice">Trước khi thử lại, hãy bấm «Báo cáo sự cố» để gửi bản ghi lượt này cho chúng tôi.\nKhi dùng Shizuku, hãy chắc chắn nó đang chạy. Sau khi khởi động lại điện thoại cần khởi động lại Shizuku, rồi quay lại «Hướng dẫn cấp quyền» xác nhận đã sẵn sàng.</string>
     <string name="error_root_title">Chưa lấy được quyền Root</string>
-    <string name="error_root_advice">1. Cho phép Trợ lý March 7th dùng quyền siêu người dùng trong ứng dụng quản lý Root (như Magisk).\n2. Vào Hướng dẫn cấp quyền bấm «Kiểm tra Root».\n3. Máy không có Root hãy dùng Shizuku.</string>
+    <string name="error_root_advice">1. Cho phép March7th Assistant dùng quyền siêu người dùng trong ứng dụng quản lý Root (như Magisk).\n2. Vào Hướng dẫn cấp quyền bấm «Kiểm tra Root».\n3. Máy không có Root hãy dùng Shizuku.</string>
     <string name="error_game_title">Không tìm thấy game</string>
     <string name="error_game_advice">Hãy cài bản Honkai: Star Rail tương ứng trước, tự mở một lần, đăng nhập và tải xong tài nguyên rồi mới bắt đầu. Nếu cài phiên bản khác, hãy vào cài đặt chọn lại phiên bản game.</string>
     <string name="error_game_cloud_advice">Hãy cài Cloud Star Rail trước, tự mở một lần và đăng nhập rồi mới bắt đầu. Nếu cài phiên bản khác, hãy vào cài đặt chọn lại phiên bản game.</string>
@@ -618,7 +618,7 @@
     <string name="error_game_exited_primary_pull_advice">Phát hiện game bị chuyển từ màn hình ảo ở nền về màn hình chính của điện thoại và khởi động lại giữa hai màn hình, nhiệm vụ đã dừng.\nTrong lúc chạy đừng mở game trực tiếp từ màn hình chính hoặc danh sách ứng dụng gần đây; muốn xem tiến độ thì ở lại trang chủ của trợ lý để xem trực tiếp. Nếu cần báo lỗi, hãy bấm «Báo cáo sự cố» trước rồi thử lại.</string>
     <string name="error_game_exited_low_memory_advice">Hệ thống đã thu hồi tiến trình game do thiếu bộ nhớ (low memory kill).\nĐiều này thường không phải do chưa mở quyền chạy nền, nên đóng bớt các ứng dụng nền tốn nhiều bộ nhớ, hoặc giảm chất lượng hình ảnh và độ chính xác kết xuất trong game rồi thử lại. Nếu cần báo lỗi, hãy bấm «Báo cáo sự cố» trước.</string>
     <string name="error_game_exited_system_force_stop_advice">Dịch vụ quản lý nền của hệ thống đã buộc dừng tiến trình game trong lúc chạy.\nHãy kiểm tra chính sách tiết kiệm pin và dọn bộ nhớ của hệ thống, đặt cả game và trợ lý thành «Không hạn chế» / «Cho phép hoạt động nền», bật tự khởi động và khóa cả hai trong danh sách ứng dụng gần đây, tránh để hệ thống coi game trong màn hình ảo ở nền là ứng dụng tốn điện mà dọn đi. Nếu cần báo lỗi, hãy bấm «Báo cáo sự cố» trước.</string>
-    <string name="error_vivo_background_power_advice">Lưu ý cho máy vivo / iQOO (OriginOS): hệ thống sẽ coi game chạy liên tục trong màn hình ảo ở nền là ứng dụng tiêu thụ nhiều điện ở nền và buộc dừng, kể cả khi trợ lý đang ở phía trước.\nHãy chắc chắn đã cài đặt cho cả «Honkai: Star Rail» và «Trợ lý March 7th»:\n1. Trong «Cài đặt → Pin → Quản lý tiêu thụ điện nền» đều đặt «Cho phép tiêu thụ nhiều điện ở nền».\n2. Trong «Quản lý ứng dụng / i Manager» đều cho phép tự khởi động, và khóa cả hai trong danh sách ứng dụng gần đây.</string>
+    <string name="error_vivo_background_power_advice">Lưu ý cho máy vivo / iQOO (OriginOS): hệ thống sẽ coi game chạy liên tục trong màn hình ảo ở nền là ứng dụng tiêu thụ nhiều điện ở nền và buộc dừng, kể cả khi trợ lý đang ở phía trước.\nHãy chắc chắn đã cài đặt cho cả «Honkai: Star Rail» và «March7th Assistant»:\n1. Trong «Cài đặt → Pin → Quản lý tiêu thụ điện nền» đều đặt «Cho phép tiêu thụ nhiều điện ở nền».\n2. Trong «Quản lý ứng dụng / i Manager» đều cho phép tự khởi động, và khóa cả hai trong danh sách ứng dụng gần đây.</string>
     <string name="error_game_start_timeout_title">Chờ game sẵn sàng quá thời gian</string>
     <string name="error_game_start_timeout_advice">Mở game xem có cần đăng nhập hoặc cập nhật không; đồng thời hãy chắc chắn đã tắt chế độ tiết kiệm pin, bảo vệ mắt và mọi cài đặt làm thay đổi độ phân giải hay hình ảnh của hệ thống, để tránh việc không nhận dạng được hình ảnh ở nền. Nếu cần báo lỗi, hãy bấm «Báo cáo sự cố» trước khi thử lại để gửi bản ghi lượt này cho chúng tôi.</string>
     <string name="error_honor_smart_resolution_advice">Với máy Honor, hãy tìm và tắt «Độ phân giải thông minh» trong cài đặt hệ thống, rồi thử lại.</string>
@@ -767,7 +767,7 @@
     <string name="update_github_detail">Truy cập từ Trung Quốc đại lục có thể chậm.</string>
     <string name="update_mirror_benefit">CDN tốc độ cao trong Trung Quốc, tải tệp lớn nhanh hơn</string>
     <string name="update_mirror_detail">Dịch vụ tăng tốc trả phí của bên thứ ba, cần CDK hợp lệ.</string>
-    <string name="update_mirror_support">Doanh thu được chia với nhà phát triển, trực tiếp ủng hộ việc phát triển lâu dài Trợ lý March 7th.</string>
+    <string name="update_mirror_support">Doanh thu được chia với nhà phát triển, trực tiếp ủng hộ việc phát triển lâu dài March7th Assistant.</string>
     <string name="update_open_github">Mở trang phát hành GitHub</string>
     <string name="update_open_mirror">Mở MirrorChyan</string>
     <string name="update_check">Kiểm tra cập nhật</string>
@@ -812,7 +812,7 @@
     <string name="update_cdk_expired">CDK đã hết hạn, có thể đổi hoặc gia hạn.</string>
     <string name="update_cdk_invalid">CDK không hợp lệ, vui lòng kiểm tra rồi điền lại.</string>
     <string name="update_cdk_quota">CDK đã đạt giới hạn số lần tải hôm nay.</string>
-    <string name="update_cdk_mismatch">CDK này không dùng được cho Trợ lý March 7th.</string>
+    <string name="update_cdk_mismatch">CDK này không dùng được cho March7th Assistant.</string>
     <string name="update_cdk_blocked">CDK đã bị vô hiệu hóa, vui lòng liên hệ MirrorChyan.</string>
     <string name="update_cdk_query_failed">Tạm thời không kiểm tra được hạn dùng CDK, vui lòng thử lại sau.</string>
     <string name="update_mirror_feedback">Trao đổi và phản hồi</string>
