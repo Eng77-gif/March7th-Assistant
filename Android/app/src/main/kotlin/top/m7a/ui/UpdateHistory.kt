@@ -72,7 +72,7 @@ internal fun collectUpdateHistory(
     val versions = parseChangelog(document)
     require(versions.isNotEmpty() && versions.lastKey() <= target) { "累计更新日志与目标版本不一致" }
     val recorded = versions[target]
-    require(recorded != null || target.isPrerelease) { "累计更新日志未包含目标版本" }
+    // vi build: a tag without its own changelog heading still shows its release notes
 
     val latest = VersionNote(release.version, cleanUpdateNote(release.notes).ifEmpty { recorded?.markdown.orEmpty() })
     val skipped = versions.subMap(installed, false, target, false).descendingMap()

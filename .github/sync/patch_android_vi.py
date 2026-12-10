@@ -24,6 +24,9 @@ EDITS = {
     UI + "UpdateHistory.kt": [
         ('CHANGELOG_PATH = "assets/docs/Changelog.md"', 'CHANGELOG_PATH = "assets/docs/Changelog_vi_VN.md"'),
         ('"https://github.com/moesnow/March7thAssistant/blob/', f'"https://github.com/{REPO}/blob/'),
+        # Our tags (v<upstream>-<build>) have no changelog heading; show the history as partial.
+        ('    require(recorded != null || target.isPrerelease) { "累计更新日志未包含目标版本" }\n',
+         '    // vi build: a tag without its own changelog heading still shows its release notes\n'),
     ],
     UI + "GitHubUpdateApi.kt": [
         ('REPOSITORY = "/repos/moesnow/March7thAssistant"', f'REPOSITORY = "/repos/{REPO}"'),

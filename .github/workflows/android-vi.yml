@@ -12,9 +12,7 @@ on:
     branches: [main]
     paths:
       - 'Android/**'
-      - 'module/update/**'
       - 'assets/locales/**'
-      - '.github/workflows/android-vi.yml'
   # Sync pushes with GITHUB_TOKEN, which does not trigger push workflows.
   workflow_run:
     workflows: [Sync upstream]
@@ -50,12 +48,14 @@ jobs:
         with:
           ref: main
 
-      - name: Skip if this commit is already released
+      # Every release is a full 164 MB download for users, so the 6-hourly sync only releases
+      # when upstream ships a new version; other changes go out with the next push or manual run.
+      - name: Skip if this upstream version is already released
         id: skip
         run: |
           sha=$(git rev-parse HEAD)
-          if [[ "$GITHUB_EVENT_NAME" == workflow_run ]] &&
-             gh release view -R "$GITHUB_REPOSITORY" --json body -q .body 2>/dev/null | grep -q "$sha"; then
+          latest=$(gh release view -R "$GITHUB_REPOSITORY" --json tagName -q .tagName 2>/dev/null || true)
+          if [[ "$GITHUB_EVENT_NAME" == workflow_run && "$latest" == "$(< assets/config/version.txt)-"* ]]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
@@ -326,8 +326,8 @@ jobs:
           {
             echo "Bản Tiếng Việt dựng từ phiên bản gốc $BASE_VERSION."
             echo
-            echo "- **Windows:** tải \`March7thAssistant_full.7z\` (hoặc \`.zip\`), giải nén vào thư mục không có dấu cách/tiếng Việt rồi chạy \`March7th Launcher.exe\`. Giao diện mặc định Tiếng Việt; bản cập nhật trong app tải từ repo này."
-            echo "- **Android:** tải \`$APK\` rồi cài. App tự hiện tiếng Việt khi điện thoại đặt ngôn ngữ Tiếng Việt."
+            echo "- Windows: tải \`March7thAssistant_full.7z\` (hoặc \`.zip\`), giải nén vào thư mục không có dấu cách/tiếng Việt rồi chạy \`March7th Launcher.exe\`. Giao diện mặc định Tiếng Việt; bản cập nhật trong app tải từ repo này."
+            echo "- Android: tải \`$APK\` rồi cài. App tự hiện tiếng Việt khi điện thoại đặt ngôn ngữ Tiếng Việt."
             echo
             echo "$changes"
             echo
