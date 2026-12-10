@@ -60,7 +60,7 @@ Bên trái cửa sổ chính là thanh bên, các trang hay dùng đều ở đ�
 
 | Thanh bên | Dùng để làm gì |
 |------|------|
-| Tổng quan | Trang chủ. Xem Năng Lượng Khai Phá và hôm nay đã làm gì, bấm "Bắt đầu Chạy toàn bộ" |
+| Tổng quan | Trang chủ. Xem Sức Mạnh Khai Phá và hôm nay đã làm gì, bấm "Bắt đầu Chạy toàn bộ" |
 | Nhiệm vụ | Quyết định từng nhiệm vụ có làm không, làm thế nào, ví dụ Tiêu thể lực cày phó bản nào |
 | Chạy | Xem đang làm bước nào, lịch sử chạy trước đây, thêm lịch hẹn giờ |
 | Lịch sử Warp | Xem, nhập và xuất lịch sử Warp |
@@ -95,15 +95,15 @@ Khi không muốn làm hết một lượt, có hai cách:
 
 ## Chọn phó bản để cày
 
-Phần này cho bạn biết Năng Lượng Khai Phá sẽ được tiêu vào đâu. Mở "Nhiệm vụ → Tiêu thể lực → Cày gì", ở đây chia làm ba bước từ trên xuống:
+Phần này cho bạn biết Sức Mạnh Khai Phá sẽ được tiêu vào đâu. Mở "Nhiệm vụ → Tiêu thể lực → Cày gì", ở đây chia làm ba bước từ trên xuống:
 
 1. **Kế hoạch thể lực**: cày theo phó bản và số lần bạn liệt kê.
 2. **Mục tiêu bồi dưỡng**: tự chọn phó bản theo mục tiêu bồi dưỡng đặt trong game.
-3. **Phó bản mặc định**: chọn một loại phó bản và tên phó bản, Năng Lượng Khai Phá còn lại đều cày nó.
+3. **Phó bản mặc định**: chọn một loại phó bản và tên phó bản, Sức Mạnh Khai Phá còn lại đều cày nó.
 
 Bước trước không dùng được hoặc đã cày xong thì mới tới bước sau. Bên phải mỗi bước đều ghi rõ với cài đặt hiện tại có cày tới nó hay không.
 
-Mới bắt đầu dùng thì chỉ cần chọn phó bản muốn cày ở "Phó bản mặc định" là được, hai bước đầu có thể tạm bỏ qua. Muốn dùng Năng Lượng Khai Phá dự trữ hoặc Nhiên Liệu khi không đủ Năng Lượng Khai Phá, hãy bật ở "Nhiệm vụ → Tiêu thể lực → Khi không đủ Năng Lượng Khai Phá".
+Mới bắt đầu dùng thì chỉ cần chọn phó bản muốn cày ở "Phó bản mặc định" là được, hai bước đầu có thể tạm bỏ qua. Muốn dùng Sức Mạnh Khai Phá dự trữ hoặc Nhiên Liệu khi không đủ Sức Mạnh Khai Phá, hãy bật ở "Nhiệm vụ → Tiêu thể lực → Khi không đủ Sức Mạnh Khai Phá".
 
 Muốn xem toàn bộ tùy chọn của Tiêu thể lực, xem mục "Tiêu thể lực" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#tiêu-thể-lực).
 
@@ -136,7 +136,7 @@ Nội dung hằng tuần mặc định không bật hết. Muốn Chạy toàn b
 - **Chiến Tranh Tiền Tệ**: sau khi bật "Nhiệm vụ → Chiến Tranh Tiền Tệ → Đưa vào Chạy toàn bộ", Chạy toàn bộ sẽ tự đi đánh khi phần thưởng điểm tuần này chưa nhận đủ. Mặc định dùng Ván cờ ép xung và cấp bậc thấp nhất, Ván cờ ép xung phải mở khóa trong game trước. Muốn cày điểm thăng cấp hoặc leo cấp bậc, chọn trong "Cấu hình nhanh" cùng trang. Chỉ hỗ trợ client PC Tiếng Trung giản thể.
 - **Vũ Trụ Phân Kỳ**: sau khi bật "Nhiệm vụ → Vũ Trụ Phân Kỳ → Đưa vào Chạy toàn bộ", mỗi tuần tự nhận phần thưởng điểm.
 - **Treasures Lightward**: trong "Nhiệm vụ → Treasures Lightward" bật riêng Hồi Ức Hỗn Độn, Truyện Hư Cấu và Ảo Ảnh Tận Thế, rồi sắp xếp đội hình cần dùng. Nên xếp đội hình trước rồi mới giao cho Chạy toàn bộ.
-- **Dư Âm Chiến Trận**: sau khi bật "Nhiệm vụ → Dư Âm Chiến Trận", ba lượt Dư Âm Chiến Trận mỗi tuần sẽ được ưu tiên dùng Năng Lượng Khai Phá để hoàn thành. Có thể chọn đánh boss nào, bắt đầu đánh từ thứ mấy.
+- **Dư Âm Chiến Trận**: sau khi bật "Nhiệm vụ → Dư Âm Chiến Trận", ba lượt Dư Âm Chiến Trận mỗi tuần sẽ được ưu tiên dùng Sức Mạnh Khai Phá để hoàn thành. Có thể chọn đánh boss nào, bắt đầu đánh từ thứ mấy.
 - **Càn quét bản đồ**: bật ở "Nhiệm vụ → Càn quét bản đồ". Trước khi dùng hãy mở hết các điểm neo cần thiết, hoàn thành các nhiệm vụ gây cản trở dịch chuyển và tìm đường, và đặt FPS game là 60.
 
 > "Vũ Trụ Mô Phỏng" trong cùng trang đã ngừng bảo trì, gặp vấn đề hãy chuyển sang dùng Vũ Trụ Phân Kỳ.

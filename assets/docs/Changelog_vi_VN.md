@@ -25,7 +25,7 @@ Tất nhiên, các phiền toái nhỏ mọi người phản hồi gần đây c
 - Cải thiện khôi phục khởi động ở bản Android và chế độ ADB của bản máy tính, tự xử lý một số thông báo lỗi mạng khi đăng nhập, sửa lỗi bố cục sảnh game đám mây bất thường và một số trường hợp kẹt khi khởi động ứng dụng nhân bản
 - Cải thiện nhận diện và thông báo khi game Android thoát, bị đóng băng chạy nền và hình ảnh co giãn bất thường, giảm báo nhầm và chờ lâu
 - Cải thiện xử lý khi Shizuku trên Android dừng giữa chừng và mất kết nối, bổ sung thông báo tương thích Android 17, giảm việc ngắt kết nối nhầm do phản hồi chậm
-- Cải thiện tìm phó bản cảm ứng, cuộn danh sách và quy trình quay lại sau khi bổ sung Năng Lượng Khai Phá, giảm gián đoạn do nhận diện chậm hoặc lấy ảnh thất bại thoáng qua
+- Cải thiện tìm phó bản cảm ứng, cuộn danh sách và quy trình quay lại sau khi bổ sung Sức Mạnh Khai Phá, giảm gián đoạn do nhận diện chậm hoặc lấy ảnh thất bại thoáng qua
 - Sửa lỗi kẹt ở trang hiển thị Nón Ánh Sáng sau trận ở chế độ cảm ứng, và hướng dẫn "Anti-Demiurge" bị nhận nhầm là thua
 - Cải thiện Huấn luyện hằng ngày và nhận thưởng định kỳ, giảm kẹt hoặc nhận nhầm là thất bại khi nhận thưởng
 - Sửa lỗi bỏ sót hộp quà hỗ trợ do giao diện co giãn, và bảng nhận "Phần thưởng hỗ trợ" không xác nhận được bình thường [#1565](https://github.com/moesnow/March7thAssistant/pull/1565) @karegyudon
@@ -278,7 +278,7 @@ Phù~ tham quan xong! Thế nào, Nhà Khai Phá có thích nhà mới của b�
 - Cải thiện khôi phục tiêu điểm khi màn hình ảo nền Android liên tục đen hoặc ngừng cập nhật, thời gian chờ tối đa khi bản Android khởi động game kéo dài tới 10 phút
 - Sửa lỗi bản Android khởi động thất bại, nhận diện Interastral Peace Guide bất thường, bỏ sót nhận tin nhắn và không thoát được sau khi thua, dọn mã màu thừa trong nhật ký nhiệm vụ
 - Sửa lỗi chế độ ADB của bản PC đánh thức thiết bị thất bại và nhận diện giao diện bất thường, cải thiện nhận diện tiêu đề các loại phó bản ở chế độ cảm ứng
-- Sửa lỗi khi bổ sung Năng Lượng Khai Phá bị gián đoạn do nhận diện số lượng thất bại, cùng việc chọn sai cách bổ sung khi thẻ tài nguyên cảm ứng căn giữa hoặc phóng to
+- Sửa lỗi khi bổ sung Sức Mạnh Khai Phá bị gián đoạn do nhận diện số lượng thất bại, cùng việc chọn sai cách bổ sung khi thẻ tài nguyên cảm ứng căn giữa hoặc phóng to
 - Sửa lỗi khi kết quả hợp thành xuất hiện chậm, Huấn luyện hằng ngày bỏ sót nhận thẻ nhiệm vụ và phần thưởng điểm hoạt động
 - Sửa lỗi nhận phần thưởng chu kỳ của Chiến Tranh Tiền Tệ và Vũ Trụ Phân Kỳ bất thường, và bổ sung tự dọn khi phiếu trợ nhiên liệu đầy
 - Sửa lỗi không nhận diện được tên thẻ miễn chiến của Chiến Tranh Tiền Tệ khi dùng ngoặc toàn khổ
@@ -290,7 +290,7 @@ Phù~ tham quan xong! Thế nào, Nhà Khai Phá có thích nhà mới của b�
 ## v2026.11.26-beta
 
 - Sửa lỗi bản Android khởi động thất bại, nhận diện Interastral Peace Guide bất thường, bỏ sót nhận tin nhắn và không thoát được sau khi thua
-- Sửa lỗi khi bổ sung Năng Lượng Khai Phá bị gián đoạn do nhận diện số lượng thất bại
+- Sửa lỗi khi bổ sung Sức Mạnh Khai Phá bị gián đoạn do nhận diện số lượng thất bại
 - Sửa lỗi nhận phần thưởng chu kỳ bất thường, và bổ sung tự dọn khi phiếu trợ nhiên liệu đầy
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 
@@ -345,7 +345,7 @@ Ngoài ra, còn khá nhiều phiền toái nhỏ bị bản cô nương dọn d�
 - Sửa lỗi bản PC đổi phân loại Survival Index xong không tìm thấy phó bản chỉ định. Khi tìm sẽ chờ danh sách mới xuất hiện, và quay lại tìm các phó bản đã lướt qua [#1431](https://github.com/moesnow/March7thAssistant/pull/1431) @spellbook96
 - Sửa lỗi chế độ cảm ứng khi đổi phân loại phó bản bỏ sót mục tiêu, cùng việc vào Bóng Ngưng Trệ rồi không nhận ra trang chi tiết
 - Khi Tiêu thể lực và Dư Âm Chiến Trận đổi đội cài sẵn thất bại, xác nhận đội hiện tại có thể ra trận thì sẽ tiếp tục khiêu chiến
-- Sửa lỗi bản PC hết Nhiên Liệu, thẻ bổ sung căn giữa lại xong không dùng được Năng Lượng Khai Phá dự trữ [#1395](https://github.com/moesnow/March7thAssistant/pull/1395) @XX3121
+- Sửa lỗi bản PC hết Nhiên Liệu, thẻ bổ sung căn giữa lại xong không dùng được Sức Mạnh Khai Phá dự trữ [#1395](https://github.com/moesnow/March7thAssistant/pull/1395) @XX3121
 - Sửa lỗi bản PC khi danh sách hỗ trợ có banner động, cuộn xong không chọn được nhân vật hỗ trợ [#1422](https://github.com/moesnow/March7thAssistant/pull/1422) @23swccp
 - Sửa lỗi khi trang game đám mây tải chậm, đã đăng nhập vẫn bị bắt quét mã hoặc khởi động lại trình duyệt nhiều lần [#1415](https://github.com/moesnow/March7thAssistant/pull/1415) @spellbook96
 - Sửa lỗi game đám mây đã hiển thị "Đang khởi động game", lại báo nhầm quá thời gian khởi động trước khi trình phát xuất hiện [#1411](https://github.com/moesnow/March7thAssistant/pull/1411) @fantasyliar
@@ -397,7 +397,7 @@ Phù... máy ảnh của bản cô nương sắp đóng bụi rồi! Lần này 
 - Chiến Tranh Tiền Tệ S2 thích ứng việc chọn hậu tố kẻ địch của 「苍龙濯世」
 - Sửa lỗi Chiến Tranh Tiền Tệ S2 khi phân phối hào quang nhân vật chính bị kẹt do bỏ sót nhận diện nhân vật hàng trước, bảo vệ hào quang đã phân phối
 - Chiến Tranh Tiền Tệ S2 khi tự chọn chiến lược đầu tư sẽ tránh 「全员晋升」
-- Sửa nhận diện cửa sổ bổ sung Năng Lượng Khai Phá ở chế độ PC và cảm ứng. Bổ sung thất bại vẫn có thể cày phó bản theo Năng Lượng Khai Phá và số Máy Nhập Vai đã xác nhận
+- Sửa nhận diện cửa sổ bổ sung Sức Mạnh Khai Phá ở chế độ PC và cảm ứng. Bổ sung thất bại vẫn có thể cày phó bản theo Sức Mạnh Khai Phá và số Thiết Bị Kết Nối đã xác nhận
 - Sự kiện Vũ Trụ Phân Kỳ không tìm thấy nút "Xác nhận" thì kéo tối đa hai lần
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 
@@ -419,7 +419,7 @@ Nên là... lần này đừng thử thách sự kiên nhẫn của bản cô n�
 - Phân thân màn hình có thể mở thẳng cách xử lý tương ứng từ thông báo lỗi kết nối
 - Sửa lỗi tự chỉnh độ phân giải không có hiệu lực khi khởi động Chiến Tranh Tiền Tệ
 - Cài đặt nguồn cập nhật thêm GitHub Token tùy chọn. Khi GitHub API trả về 403 sẽ chuyển sang dùng trang phát hành GitHub để kiểm tra cập nhật
-- Sửa lỗi số lần khiêu chiến phó bản, cày tiếp và chọn hỗ trợ bất thường ở chế độ PC và cảm ứng, khôi phục sắp xếp Chiết Xuất Trang Sức theo số Máy Nhập Vai và Năng Lượng Khai Phá, sửa lỗi Dư Âm Chiến Trận kẹt khi khai chiến và kết toán
+- Sửa lỗi số lần khiêu chiến phó bản, cày tiếp và chọn hỗ trợ bất thường ở chế độ PC và cảm ứng, khôi phục sắp xếp Chiết Xuất Trang Sức theo số Thiết Bị Kết Nối và Sức Mạnh Khai Phá, sửa lỗi Dư Âm Chiến Trận kẹt khi khai chiến và kết toán
 - Sửa lỗi bỏ sót nhận hoặc phán đoán nhầm hộp quà Huấn luyện hằng ngày, tin nhắn, thư và phần thưởng Ủy thác
 - Đổi Tàn Tro thích ứng tab cửa hàng bản mới, sửa lỗi chế độ cảm ứng thỉnh thoảng kẹt khi vào cửa hàng
 - Ở chế độ hẹn giờ, Chạy toàn bộ thất bại sẽ tiếp tục chờ lượt sau [#1365](https://github.com/moesnow/March7thAssistant/pull/1365) @ClozyA
@@ -519,7 +519,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Sau khi cập nhật tự đồng bộ Skill đã cài vào trợ lý AI
 - Docker hỗ trợ dùng biến môi trường `MARCH7TH_NO_RUN_IMMEDIATELY` để cài khởi động xong thì chờ lịch hẹn giờ trước [#1303](https://github.com/moesnow/March7thAssistant/pull/1303) @StaravenX
 - Game đám mây khi chạy riêng càn quét bản đồ hoặc Vũ Trụ Mô Phỏng truyền thống sẽ tự dùng chế độ có cửa sổ [#1314](https://github.com/moesnow/March7thAssistant/pull/1314) @AnonMoi
-- Chạy lặp thống nhất đổi thành chế độ hẹn giờ, cấu hình "Theo Năng Lượng Khai Phá" cũ tự di chuyển
+- Chạy lặp thống nhất đổi thành chế độ hẹn giờ, cấu hình "Theo Sức Mạnh Khai Phá" cũ tự di chuyển
 - Tối ưu kéo danh sách và lật trang ải, giảm tình trạng chuyển lên tiền cảnh khi chạy nền
 - Sửa lỗi cửa sổ phần thưởng thông quan nhanh 星启 làm gián đoạn quy trình [#1309](https://github.com/moesnow/March7thAssistant/pull/1309) @XX3121
 - Sửa lỗi Tự Tạo Nhựa thiếu nguyên liệu thì thử hợp thành liên tục, không báo đúng [#1309](https://github.com/moesnow/March7thAssistant/pull/1309) @XX3121
@@ -802,7 +802,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 
 ## v2026.1.21
-- Hỗ trợ Chiến Tranh Tiền Tệ nhận phần thưởng điểm xong tự dùng Máy Nhập Vai Sâu
+- Hỗ trợ Chiến Tranh Tiền Tệ nhận phần thưởng điểm xong tự dùng Thiết Bị Kết Nối Sâu
 - Thêm hỗ trợ thông báo đẩy MeoW [#850](https://github.com/moesnow/March7thAssistant/pull/850) @pboymt
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 - Lưu ý: vì bản cập nhật v2026.1.18 có bug, cần [tải thủ công](https://github.com/moesnow/March7thAssistant/releases/tag/v2026.1.21) để chép đè cập nhật lên bản mới!!!
@@ -1022,8 +1022,8 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 
 - Hỗ trợ ải và nhân vật mới của phiên bản 3.0 [#442](https://github.com/moesnow/March7thAssistant/pull/442)
 - Hỗ trợ cách thông báo "Matrix" [#440](https://github.com/moesnow/March7thAssistant/pull/440)
-- Đổi giới hạn Năng Lượng Khai Phá thành 300 [#447](https://github.com/moesnow/March7thAssistant/pull/447)
-- Sửa lỗi không nhận diện được số lượng Máy Nhập Vai [#441](https://github.com/moesnow/March7thAssistant/issues/441)
+- Đổi giới hạn Sức Mạnh Khai Phá thành 300 [#447](https://github.com/moesnow/March7thAssistant/pull/447)
+- Sửa lỗi không nhận diện được số lượng Thiết Bị Kết Nối [#441](https://github.com/moesnow/March7thAssistant/issues/441)
 - Sửa lỗi không cập nhật được Lịch sử Warp
 - Tối ưu tính chuẩn mực của một phần mã [#443](https://github.com/moesnow/March7thAssistant/pull/443)
 
@@ -1067,7 +1067,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Hỗ trợ tự thử lại sau khi khiêu chiến thất bại do gục [#385](https://github.com/moesnow/March7thAssistant/pull/385)
 - Hỗ trợ tự dùng hàng loạt mã đổi quà (Hộp công cụ)
 - "Lịch sử Warp" hỗ trợ "Cập nhật dữ liệu đầy đủ" (dùng để sửa dữ liệu Warp sai)
-- Chế độ lặp hỗ trợ "Theo Năng Lượng Khai Phá" (chế độ cũ) và "Lịch hẹn giờ" (giờ chỉ định)
+- Chế độ lặp hỗ trợ "Theo Sức Mạnh Khai Phá" (chế độ cũ) và "Lịch hẹn giờ" (giờ chỉ định)
 - Hỗ trợ cách thông báo "Server酱3" [#377](https://github.com/moesnow/March7thAssistant/pull/377)
 
 ### Sửa lỗi
@@ -1171,7 +1171,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Hỗ trợ tùy chỉnh định dạng thông báo đẩy
 - Hồi Ức Hỗn Độn phát hiện nhân vật gục thì tự thử lại
 - Tối ưu một số logic chạy
-- Chạy toàn bộ kết thúc thì đẩy Năng Lượng Khai Phá còn lại và thời gian hồi đầy dự kiến (khi chưa bật lặp) [#197](https://github.com/moesnow/March7thAssistant/pull/197)
+- Chạy toàn bộ kết thúc thì đẩy Sức Mạnh Khai Phá còn lại và thời gian hồi đầy dự kiến (khi chưa bật lặp) [#197](https://github.com/moesnow/March7thAssistant/pull/197)
 
 ### Sửa lỗi
 - Bấm biểu tượng trên menu điện thoại bất thường
@@ -1179,7 +1179,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 ## v2.0.6
 
 ### Tính năng mới
-- Hỗ trợ tùy chỉnh số Máy Nhập Vai hợp thành mỗi ngày [#165](https://github.com/moesnow/March7thAssistant/pull/165)
+- Hỗ trợ tùy chỉnh số Thiết Bị Kết Nối hợp thành mỗi ngày [#165](https://github.com/moesnow/March7thAssistant/pull/165)
 - Thêm nút xem nhanh nhật ký [#150](https://github.com/moesnow/March7thAssistant/pull/150)
 - Trước khi Tiêu thể lực trong "Chạy toàn bộ" thêm một lần "Kiểm tra phần thưởng Ủy thác" [#171](https://github.com/moesnow/March7thAssistant/pull/171)
 
@@ -1371,7 +1371,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 ## v1.6.7
 
 ### Tính năng mới
-- Hỗ trợ Năng Lượng Khai Phá ưu tiên hợp thành Máy Nhập Vai (mặc định tắt)
+- Hỗ trợ Sức Mạnh Khai Phá ưu tiên hợp thành Thiết Bị Kết Nối (mặc định tắt)
 - Vũ Trụ Mô Phỏng hỗ trợ đổi tần suất chạy (mặc định mỗi tuần một lần)
 
 ### Sửa lỗi
@@ -1429,12 +1429,12 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 ## v1.6.2
 
 ### Tính năng mới
-- Hỗ trợ dùng "Năng Lượng Khai Phá dự trữ" và "Nhiên Liệu"
+- Hỗ trợ dùng "Sức Mạnh Khai Phá dự trữ" và "Nhiên Liệu"
 - Hỗ trợ nhận phần thưởng sự kiện 「巡光之礼」
 - go-cqhttp hỗ trợ gửi ảnh chụp [#21](https://github.com/moesnow/March7thAssistant/pull/21)
 
 ### Sửa lỗi
-- Có xác suất cực nhỏ nhận diện Năng Lượng Khai Phá thành chữ "米"
+- Có xác suất cực nhỏ nhận diện Sức Mạnh Khai Phá thành chữ "米"
 ### Khác
 - Gỡ các mục cấu hình power_total, dispatch_count, ocr_path
 - Trước khi dùng vật phẩm tiêu hao sẽ lọc theo loại trước để tránh túi đồ quá nhiều vật phẩm
@@ -1547,7 +1547,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 
 ### Sửa lỗi
 - Banner sự kiện Planar Fissure khiến không tự vào được văn phòng Herta
-- Ẩn mục cài đặt "Năng Lượng Khai Phá cần cho phó bản" trong giao diện đồ họa để tránh sửa nhầm
+- Ẩn mục cài đặt "Sức Mạnh Khai Phá cần cho phó bản" trong giao diện đồ họa để tránh sửa nhầm
 - Thử giải quyết việc kẹt ở nhiệm vụ hằng ngày "Hoàn thành 1 lần 「Forgotten Hall」"
 - Thử giải quyết việc tự động chiến đấu không tự bật
 
@@ -1648,7 +1648,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 
 
 ### Sửa lỗi
-- Năng Lượng Khai Phá thỉnh thoảng nhận diện thành "1240" thay vì "/240"
+- Sức Mạnh Khai Phá thỉnh thoảng nhận diện thành "1240" thay vì "/240"
 - Kiểm tra Huấn luyện hằng ngày đã hoàn thành hết chưa thất bại
 
 ## v1.2.4

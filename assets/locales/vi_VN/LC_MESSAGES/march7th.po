@@ -1423,7 +1423,7 @@ msgstr ""
 
 #: app/setting_interface.py:273
 msgid "使用后备开拓力"
-msgstr "Dùng Năng Lượng Khai Phá dự trữ"
+msgstr "Dùng Sức Mạnh Khai Phá dự trữ"
 
 #: app/setting_interface.py:279
 msgid "使用燃料"
@@ -1753,13 +1753,13 @@ msgstr "Ván cờ ép xung"
 
 #: app/setting_interface.py:597
 msgid "自动执行位面饰品快速提取"
-msgstr "Tự động Chiết Xuất Trang Sức Vị Diện nhanh"
+msgstr "Tự động Chiết Xuất Phụ Kiện Vị Diện nhanh"
 
 #: app/setting_interface.py:598
 msgid "在领取积分奖励后自动执行位面饰品快速提取消耗深度沉浸器"
 msgstr ""
-"Sau khi nhận thưởng điểm, tự động Chiết Xuất Trang Sức Vị Diện nhanh để tiêu"
-" Máy Nhập Vai Sâu"
+"Sau khi nhận thưởng điểm, tự động Chiết Xuất Phụ Kiện Vị Diện nhanh để tiêu"
+" Thiết Bị Kết Nối Sâu"
 
 #: app/setting_interface.py:604
 msgid "职级难度"
@@ -1872,7 +1872,7 @@ msgstr "Tự động Chiết Xuất Trang Sức"
 #: app/setting_interface.py:661
 msgid "在领取积分奖励后自动执行饰品提取消耗沉浸器"
 msgstr ""
-"Sau khi nhận thưởng điểm, tự động Chiết Xuất Trang Sức để tiêu Máy Nhập Vai"
+"Sau khi nhận thưởng điểm, tự động Chiết Xuất Trang Sức để tiêu Thiết Bị Kết Nối"
 
 #: app/setting_interface.py:666
 msgid "启用低性能兼容模式"
@@ -7672,7 +7672,7 @@ msgstr "Đã hoàn thành {count} lần khiêu chiến"
 #: tasks/touch/power.py:534
 msgid "已完成 {count} 次挑战，剩余开拓力 {power}/300"
 msgstr ""
-"Đã hoàn thành {count} lần khiêu chiến, Năng Lượng Khai Phá còn {power}/300"
+"Đã hoàn thành {count} lần khiêu chiến, Sức Mạnh Khai Phá còn {power}/300"
 
 #: tasks/touch/rewards.py:251
 msgid "；"
@@ -7695,7 +7695,7 @@ msgstr ""
 #: app/setting_interface.py:290
 msgid "同时启用后备开拓力时，后备库存用完才使用燃料"
 msgstr ""
-"Khi bật đồng thời Năng Lượng Khai Phá dự trữ, chỉ dùng Nhiên Liệu khi kho dự"
+"Khi bật đồng thời Sức Mạnh Khai Phá dự trữ, chỉ dùng Nhiên Liệu khi kho dự"
 " trữ đã hết"
 
 #: app/setting_interface.py:306
@@ -8965,7 +8965,7 @@ msgstr "Chạy"
 
 #: app/overview/shortcut_dialog.py:23 app/overview_interface.py:113
 msgid "开拓力"
-msgstr "Năng Lượng Khai Phá"
+msgstr "Sức Mạnh Khai Phá"
 
 #: app/overview/shortcut_dialog.py:24
 msgid "任务清单"
@@ -9077,7 +9077,7 @@ msgstr "Đổi ảnh nền khu chào hỏi"
 
 #: app/overview_interface.py:153
 msgid "暂时读不到开拓力"
-msgstr "Tạm thời không đọc được Năng Lượng Khai Phá"
+msgstr "Tạm thời không đọc được Sức Mạnh Khai Phá"
 
 #: app/overview_interface.py:153
 msgid "运行一次清体力后显示"
@@ -9387,7 +9387,7 @@ msgstr "Đã cài đặt"
 
 #: module/content_pages.py:68
 msgid "开拓力不够时"
-msgstr "Khi không đủ Năng Lượng Khai Phá"
+msgstr "Khi không đủ Sức Mạnh Khai Phá"
 
 #: app/content/settings_state.py
 msgid "当前值由运行环境指定"
@@ -9960,7 +9960,7 @@ msgstr "Xem các thay đổi của từng phiên bản."
 
 #: module/search/setting_text.py:216
 msgid "查看开拓力、完整运行清单与最近结果。"
-msgstr "Xem Năng Lượng Khai Phá, danh sách Chạy toàn bộ và kết quả gần đây."
+msgstr "Xem Sức Mạnh Khai Phá, danh sách Chạy toàn bộ và kết quả gần đây."
 
 #: module/search/setting_text.py:216
 msgid "查看本地后台模式与云游戏的使用条件。"
@@ -12600,7 +12600,7 @@ msgstr "Tìm game"
 
 #: module/setup/tasks.py:45
 msgid "把开拓力用在你选择的副本上"
-msgstr "Dùng Năng Lượng Khai Phá cho phó bản bạn chọn"
+msgstr "Dùng Sức Mạnh Khai Phá cho phó bản bạn chọn"
 
 #: module/setup/tasks.py:127
 msgid "按当前选择，每天大约 {daily}（按常见配置估算）。"
@@ -12698,7 +12698,7 @@ msgstr "Lưu mỗi khi bấm \"Tiếp\" ở từng bước"
 
 #: module/setup/tasks.py:47
 msgid "每周 3 次，优先消耗开拓力"
-msgstr "3 lần mỗi tuần, ưu tiên tiêu Năng Lượng Khai Phá"
+msgstr "3 lần mỗi tuần, ưu tiên tiêu Sức Mạnh Khai Phá"
 
 #: module/setup/tasks.py:47
 msgid "每周自动完成积分奖励"
@@ -13085,7 +13085,7 @@ msgstr "Đã xóa"
 #: app/pages/power_order.py:87
 msgid "按从上到下的顺序用开拓力：前一步用不上或刷完了，才轮到下一步"
 msgstr ""
-"Dùng Năng Lượng Khai Phá theo thứ tự từ trên xuống: bước trước không dùng "
+"Dùng Sức Mạnh Khai Phá theo thứ tự từ trên xuống: bước trước không dùng "
 "được hoặc đã cày xong thì mới tới bước sau"
 
 #: module/task_catalog.py:114
@@ -13151,19 +13151,19 @@ msgstr "Cuối cùng cày phó bản mặc định"
 #: module/task_catalog.py:159
 msgid "现在约有 {power} 开拓力，{name}可挑战 {count} 轮"
 msgstr ""
-"Hiện có khoảng {power} Năng Lượng Khai Phá, {name} khiêu chiến được {count} "
+"Hiện có khoảng {power} Sức Mạnh Khai Phá, {name} khiêu chiến được {count} "
 "lượt"
 
 #: module/task_catalog.py:161
 msgid "现在约有 {power} 开拓力，{name}可挑战 {count} 次（每次 {waves} 轮）"
 msgstr ""
-"Hiện có khoảng {power} Năng Lượng Khai Phá, {name} khiêu chiến được {count} "
+"Hiện có khoảng {power} Sức Mạnh Khai Phá, {name} khiêu chiến được {count} "
 "lần (mỗi lần {waves} lượt)"
 
 #: module/task_catalog.py:47
 msgid "按体力计划、培养目标、默认副本的顺序消耗开拓力。"
 msgstr ""
-"Tiêu Năng Lượng Khai Phá theo thứ tự kế hoạch thể lực, mục tiêu bồi dưỡng, "
+"Tiêu Sức Mạnh Khai Phá theo thứ tự kế hoạch thể lực, mục tiêu bồi dưỡng, "
 "phó bản mặc định."
 
 #: module/search/setting_text.py:3

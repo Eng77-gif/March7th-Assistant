@@ -3,7 +3,7 @@
 | ----------------------------------- | -------- | -------- |
 | Đăng nhập game | +100 | ✅ |
 | Phái đi Ủy thác hoặc nhận thưởng Ủy thác 1 lần | +100 | ✅ |
-| Tiêu hao tổng cộng 120 Năng Lượng Khai Phá | +200 | ✅ |
+| Tiêu hao tổng cộng 120 Sức Mạnh Khai Phá | +200 | ✅ |
 | Tiêu diệt tổng cộng 20 kẻ địch | +100 | ✅ |
 | Dùng nhân vật hỗ trợ và thắng trận 1 lần | +200 | ✅ |
 | Dùng "Máy Tổng Hợp Vạn Năng" 1 lần | +100 | ✅ |

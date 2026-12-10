@@ -56,15 +56,19 @@ jobs:
         run: |
           sha=$(git rev-parse HEAD)
           latest=$(gh release view -R "$GITHUB_REPOSITORY" --json tagName -q .tagName 2>/dev/null || true)
-          if [[ "$GITHUB_EVENT_NAME" == workflow_run && "$latest" == "$(< assets/config/version.txt)-"* ]]; then
+          base=$(< assets/config/version.txt)
+          if [[ "$GITHUB_EVENT_NAME" == workflow_run && ( "$latest" == "$base."* || "$latest" == "$base-"* ) ]]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
-          base=$(< assets/config/version.txt)
           echo "BASE_VERSION=$base" >> "$GITHUB_ENV"
-          # Post-release number (PEP 440 "-N"): newer than the base version, and than earlier builds.
-          echo "VERSION=$base-${{ github.run_number }}" >> "$GITHUB_ENV"
-          echo "version=$base-${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+          # v<base>.<n>: n counts our releases of this base. 4-part release sorts above the old
+          # v<base>-<run> tags and below the next upstream base in both updaters.
+          n=$(gh release list -R "$GITHUB_REPOSITORY" --limit 100 --json tagName -q '.[].tagName' 2>/dev/null \
+            | sed -n "s/^${base//./\\.}\.\([0-9]\+\)$/\1/p" | sort -n | tail -1)
+          version="$base.$(( ${n:-0} + 1 ))"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
           echo "base_version=$base" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-java@v5
@@ -329,7 +333,7 @@ jobs:
           fi
           [[ -n "$vi_changes" ]] || vi_changes="Không có."
           section() { awk -v v="## $BASE_VERSION" '$0==v{on=1;next} on&&/^## /{exit} on' "$1"; }
-          if [[ "${prev_tag%-*}" == "$BASE_VERSION" ]]; then
+          if [[ "$prev_tag" == "$BASE_VERSION."* || "$prev_tag" == "$BASE_VERSION-"* ]]; then
             changes="Không đổi, vẫn là $BASE_VERSION."
           else
             changes=$(section assets/docs/Changelog_vi_VN.md)
