@@ -2,6 +2,7 @@
 
 - in-app updater: check and download from this repo's releases (Vietnamese notes from
   Changelog_vi_VN.md), GitHub only, since MirrorChyan serves the official build;
+- a "vn" game client for the Vietnam build (3T Online, package com.HoYoverse.hkrpgvn);
 - Vietnamese for hard-coded Android log lines shown in the app (android_vi_logs.py).
 
 Each edit is an exact replacement; it is skipped when already applied and fails loudly
@@ -35,6 +36,37 @@ EDITS = {
          "var source by remember(preferences) { mutableStateOf(UpdateSource.GITHUB) }"),
         ("UpdateSource.entries.map { it to tr(it.title) }, source, select,",
          "listOf(UpdateSource.GITHUB).map { it to tr(it.title) }, source, select,"),
+    ],
+    # Vietnam build: same game and server group as global, its own package.
+    "module/game_clients.py": [
+        ('                  server="global"),\n)',
+         '                  server="global"),\n'
+         '    AdbGameClient("vn", "越南服", "《崩坏：星穹铁道》越南服", "com.HoYoverse.hkrpgvn",\n'
+         '                  "com.mihoyo.combosdk.ComboSDKActivity", ("com.mihoyo.combosdk.ComboSDKActivity",),\n'
+         '                  server="global"),\n)'),
+    ],
+    "Android/app/src/main/kotlin/top/m7a/GameClient.kt": [
+        ('GLOBAL("global", "com.HoYoverse.hkrpgoversea");',
+         'GLOBAL("global", "com.HoYoverse.hkrpgoversea"),\n    VN("vn", "com.HoYoverse.hkrpgvn");'),
+        ('get() = if (this == GLOBAL) "global" else "cn"',
+         'get() = if (this == GLOBAL || this == VN) "global" else "cn"'),
+    ],
+    UI + "Texts.kt": [
+        ("        GameClient.GLOBAL -> R.string.client_global\n",
+         "        GameClient.GLOBAL -> R.string.client_global\n        GameClient.VN -> R.string.client_vn\n"),
+        ("        GameClient.GLOBAL -> R.string.client_global_detail\n",
+         "        GameClient.GLOBAL -> R.string.client_global_detail\n        GameClient.VN -> R.string.client_vn_detail\n"),
+    ],
+    "Android/app/src/main/AndroidManifest.xml": [
+        ('        <package android:name="com.HoYoverse.hkrpgoversea" />\n',
+         '        <package android:name="com.HoYoverse.hkrpgoversea" />\n'
+         '        <package android:name="com.HoYoverse.hkrpgvn" />\n'),
+    ],
+    "Android/app/src/main/res/values/strings.xml": [
+        ('    <string name="client_global_detail">《崩坏：星穹铁道》国际服，游戏语言需为简体中文</string>\n',
+         '    <string name="client_global_detail">《崩坏：星穹铁道》国际服，游戏语言需为简体中文</string>\n'
+         '    <string name="client_vn">越南服</string>\n'
+         '    <string name="client_vn_detail">《崩坏：星穹铁道》越南服（3T Online），游戏语言需为简体中文</string>\n'),
     ],
     "Android/app/src/main/python/android_task.py": [
         ('        self.bridge.log(time_ms, level, "TASK", message, title is not None)\n',

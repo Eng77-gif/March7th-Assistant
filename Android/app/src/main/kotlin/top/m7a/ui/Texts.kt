@@ -195,6 +195,7 @@ internal val GameClient.label: Int
         GameClient.CLOUD -> R.string.client_cloud
         GameClient.BILIBILI -> R.string.client_bilibili
         GameClient.GLOBAL -> R.string.client_global
+        GameClient.VN -> R.string.client_vn
     }
 
 internal val GameClient.detail: Int
@@ -203,6 +204,7 @@ internal val GameClient.detail: Int
         GameClient.CLOUD -> R.string.client_cloud_detail
         GameClient.BILIBILI -> R.string.client_bilibili_detail
         GameClient.GLOBAL -> R.string.client_global_detail
+        GameClient.VN -> R.string.client_vn_detail
     }
 
 /** 出错后界面能直接带用户去的地方。SWITCH_CLIENT 改用手机上装着的另一个客户端；能直接开始时立即开始，否则前往任务页。 */
