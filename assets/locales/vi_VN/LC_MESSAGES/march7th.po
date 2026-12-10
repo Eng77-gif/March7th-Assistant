@@ -10215,499 +10215,530 @@ msgid "搜索功能、设置、帮助"
 msgstr "Tìm tính năng, cài đặt, trợ giúp"
 
 msgid "搜索设置"
-msgstr ""
+msgstr "Tìm cài đặt"
 
 msgid "搜索设置、任务、帮助和工具"
-msgstr ""
+msgstr "Tìm cài đặt, nhiệm vụ, trợ giúp và công cụ"
 
 msgid "搜索（Ctrl+K）"
-msgstr ""
+msgstr "Tìm kiếm (Ctrl+K)"
 
 msgid "收起"
-msgstr ""
+msgstr "Thu gọn"
 
 msgid "无法停用这个渠道"
-msgstr ""
+msgstr "Không thể tắt kênh này"
 
 msgid "无法启用这个渠道"
-msgstr ""
+msgstr "Không thể bật kênh này"
 
 msgid "无窗口"
-msgstr ""
+msgstr "Không cửa sổ"
 
 msgid "更多 {count} 个"
-msgstr ""
+msgstr "Thêm {count} mục"
 
 msgid "更新策略"
-msgstr ""
+msgstr "Chiến lược cập nhật"
 
 msgid "最小化"
-msgstr ""
+msgstr "Thu nhỏ"
 
 msgid "查看教程"
-msgstr ""
+msgstr "Xem hướng dẫn"
 
 msgid "检查更新的时机、下载来源和代理。"
-msgstr ""
+msgstr "Thời điểm kiểm tra cập nhật, nguồn tải và proxy."
 
 msgid "正在发送测试消息……"
-msgstr ""
+msgstr "Đang gửi tin nhắn thử…"
 
 msgid "正在测试"
-msgstr ""
+msgstr "Đang thử"
 
 msgid "每个任务做什么，在「任务」页设置。"
-msgstr ""
+msgstr "Mỗi nhiệm vụ làm gì thì cài đặt ở trang \"Nhiệm vụ\"."
 
 msgid "没有恢复默认"
-msgstr ""
+msgstr "Không khôi phục được mặc định"
 
 msgid "没有找到「{query}」"
-msgstr ""
+msgstr "Không tìm thấy \"{query}\""
 
 msgid "没有找到相关设置。"
-msgstr ""
+msgstr "Không tìm thấy cài đặt liên quan."
 
 msgid "测试消息已发出，请确认是否收到"
-msgstr ""
+msgstr "Đã gửi tin nhắn thử, vui lòng kiểm tra đã nhận được chưa"
 
 msgid "添加 {name}"
-msgstr ""
+msgstr "Thêm {name}"
 
 msgid "添加渠道"
-msgstr ""
+msgstr "Thêm kênh"
 
 msgid "清除记录后，下次运行会重新执行这一项"
-msgstr ""
+msgstr "Sau khi xóa bản ghi, lần chạy sau sẽ làm lại mục này"
 
 msgid "热键"
-msgstr ""
+msgstr "Phím tắt"
 
 msgid "版本信息、项目主页和社区。"
-msgstr ""
+msgstr "Thông tin phiên bản, trang chủ dự án và cộng đồng."
 
 msgid "现在无法运行"
-msgstr ""
+msgstr "Hiện không chạy được"
 
 msgid "画面"
-msgstr ""
+msgstr "Hình ảnh"
 
 msgid "界面语言、主题、总览的问候区，以及关闭和记忆窗口的方式。"
 msgstr ""
+"Ngôn ngữ giao diện, chủ đề, khu chào hỏi ở trang tổng quan, cùng cách đóng "
+"và ghi nhớ cửa sổ."
 
 msgid "等 {count} 项"
-msgstr ""
+msgstr "và {count} mục khác"
 
 msgid "筛选任务"
-msgstr ""
+msgstr "Lọc nhiệm vụ"
 
 msgid "编辑 {name}"
-msgstr ""
+msgstr "Sửa {name}"
 
 msgid "自动绑定单聊用户"
-msgstr ""
+msgstr "Tự động liên kết người dùng chat riêng"
 
 msgid "自动绑定群聊"
-msgstr ""
+msgstr "Tự động liên kết chat nhóm"
 
 msgid "自启动"
-msgstr ""
+msgstr "Tự khởi động"
 
 msgid "设置、账号、运行记录和日志都放在数据文件夹里，可以在这里备份、恢复或导出排查包。"
 msgstr ""
+"Cài đặt, tài khoản, lịch sử chạy và nhật ký đều nằm trong thư mục dữ liệu, "
+"có thể sao lưu, khôi phục hoặc xuất gói chẩn đoán ở đây."
 
 msgid "请到对应应用里确认是否收到"
-msgstr ""
+msgstr "Vui lòng kiểm tra trong ứng dụng tương ứng đã nhận được chưa"
 
 msgid "请在这张卡片上手动修改"
-msgstr ""
+msgstr "Vui lòng tự sửa trên thẻ này"
 
 msgid "输入功能、设置或问题里的词。用平时的说法也行，比如「挂机」「体力」「刷本」。"
 msgstr ""
+"Nhập từ có trong tên tính năng, cài đặt hoặc câu hỏi. Dùng cách nói thường "
+"ngày cũng được, ví dụ \"treo máy\", \"thể lực\", \"cày phó bản\"."
 
 msgid "还没有添加渠道。从下面选一个你常用的，填好后点「测试」确认能收到。"
 msgstr ""
+"Chưa thêm kênh nào. Hãy chọn một kênh bạn hay dùng bên dưới, điền xong rồi "
+"bấm \"Thử\" để xác nhận nhận được."
 
 msgid "这个渠道不需要填写任何内容。"
-msgstr ""
+msgstr "Kênh này không cần điền gì."
 
 msgid "选择游戏在哪里运行，以及小助手怎样操作它。切换后从下一次任务开始生效。"
 msgstr ""
+"Chọn nơi chạy game và cách trợ lý điều khiển game. Sau khi đổi sẽ có hiệu "
+"lực từ lần chạy nhiệm vụ tiếp theo."
 
 msgid "通常不需要修改，排查问题时再来调整。"
-msgstr ""
+msgstr "Thường không cần sửa, chỉ chỉnh khi cần tìm lỗi."
 
 msgid "通过 ADB 连接手机或模拟器，支持清体力、每日实训、领奖和历战余响。"
 msgstr ""
+"Kết nối điện thoại hoặc trình giả lập qua ADB, hỗ trợ tiêu thể lực, Huấn "
+"luyện hằng ngày, nhận thưởng và Dư Âm Chiến Trận."
 
 msgid "部分任务"
-msgstr ""
+msgstr "Một phần nhiệm vụ"
 
 msgid "重置"
-msgstr ""
+msgstr "Đặt lại"
 
 msgid "随时停止、暂停任务或切换自动对话的全局快捷键，小助手在后台时也能用。"
 msgstr ""
+"Phím tắt toàn cục để dừng, tạm dừng nhiệm vụ hoặc bật/tắt Tự động hội thoại "
+"bất cứ lúc nào, dùng được cả khi trợ lý chạy nền."
 
 msgid "请在「设置 → 运行方式 → 游戏路径」中选择正确的游戏文件"
 msgstr ""
+"Vui lòng chọn đúng tệp game trong \"Cài đặt → Cách chạy → Đường dẫn game\""
 
 msgid "请按提示处理后重试。仍然失败时，把运行页的日志发给开发者。"
 msgstr ""
+"Vui lòng xử lý theo gợi ý rồi thử lại. Nếu vẫn thất bại, hãy gửi nhật ký ở "
+"trang Chạy cho nhà phát triển."
 
 msgid "工具"
-msgstr ""
+msgstr "Công cụ"
 
 msgid "页面"
-msgstr ""
+msgstr "Trang"
 
 #: module/docs/catalog.py:22
 msgid "每日实训对照表"
-msgstr ""
+msgstr "Bảng tra Huấn luyện hằng ngày"
 
 #: module/docs/catalog.py:26
 msgid "安卓版教程"
-msgstr ""
+msgstr "Hướng dẫn bản Android"
 
 #: module/docs/catalog.py:29
 msgid "Docker 部署"
-msgstr ""
+msgstr "Triển khai bằng Docker"
 
 #: module/docs/catalog.py:30
 msgid "Termux 安卓部署"
-msgstr ""
+msgstr "Triển khai Android bằng Termux"
 
 #: module/docs/catalog.py:31
 msgid "Shizuku 激活教程"
-msgstr ""
+msgstr "Hướng dẫn kích hoạt Shizuku"
 
 #: app/help_interface.py:41
 msgid "搜索帮助文档"
-msgstr ""
+msgstr "Tìm trong tài liệu trợ giúp"
 
 #: app/help_interface.py:43
 msgid "本页目录"
-msgstr ""
+msgstr "Mục lục trang này"
 
 #: app/help_interface.py:264
 msgid "新"
-msgstr ""
+msgstr "Mới"
 
 #: app/help/page.py:56
 msgid "返回"
-msgstr ""
+msgstr "Quay lại"
 
 #: app/help/page.py:54
 msgid "随 {version} 更新"
-msgstr ""
+msgstr "Cập nhật cùng {version}"
 
 #: app/help/page.py:103
 msgid "这篇文档的排版出了问题，下面按原文显示。"
-msgstr ""
+msgstr "Tài liệu này bị lỗi định dạng, bên dưới hiển thị nguyên văn."
 
 #: app/help/page.py:161
 msgid "已复制本节的官网链接"
-msgstr ""
+msgstr "Đã sao chép liên kết trang chủ của mục này"
 
 #: app/help/blocks.py:87
 msgid "图片"
-msgstr ""
+msgstr "Ảnh"
 
 #: app/help/blocks.py:87
 msgid "图片：{name}"
-msgstr ""
+msgstr "Ảnh: {name}"
 
 #: app/help/blocks.py:102
 msgid "复制本节的官网链接"
-msgstr ""
+msgstr "Sao chép liên kết trang chủ của mục này"
 
 #: app/help/blocks.py:369
 msgid "已复制"
-msgstr ""
+msgstr "Đã sao chép"
 
 #: app/help/blocks.py:493
 msgid "详细信息"
-msgstr ""
+msgstr "Chi tiết"
 
 #: app/help/richtext.py:322
 msgid "前往"
-msgstr ""
+msgstr "Đi tới"
 
 #: app/help/richtext.py:454
 msgid "前往：{path}"
-msgstr ""
+msgstr "Đi tới: {path}"
 
 #: app/help/richtext.py:63
 msgid "部分"
-msgstr ""
+msgstr "Một phần"
 
 #: app/help/richtext.py:518
 msgid "复制链接地址"
-msgstr ""
+msgstr "Sao chép địa chỉ liên kết"
 
 #: app/help/search.py:111
 msgid "没有找到相关内容"
-msgstr ""
+msgstr "Không tìm thấy nội dung liên quan"
 
 #: app/help/search.py:113
 msgid "换个说法试试："
-msgstr ""
+msgstr "Thử cách gọi khác:"
 
 #: app/help/search.py:113
 msgid "换个说法，或者少输入几个字试试。"
-msgstr ""
+msgstr "Thử cách gọi khác, hoặc nhập ít chữ hơn."
 
 #: app/help/search.py:190
 msgid "找到 {count} 个相关小节"
-msgstr ""
+msgstr "Tìm thấy {count} mục liên quan"
 
 #: app/help/sections.py:173
 msgid "当前版本"
-msgstr ""
+msgstr "Phiên bản hiện tại"
 
 #: app/help/sections.py:175
 msgid "测试版"
-msgstr ""
+msgstr "Bản thử nghiệm"
 
 #: app/help/sections.py:183
 msgid "这个版本的说明暂时无法显示。"
-msgstr ""
+msgstr "Tạm thời không hiển thị được ghi chú của phiên bản này."
 
 #: app/help/side.py:254
 msgid "没找到答案？"
-msgstr ""
+msgstr "Chưa tìm thấy câu trả lời?"
 
 #: app/help/side.py:263
 msgid "换个说法搜索，或带上日志去 QQ 群提问"
-msgstr ""
+msgstr "Thử tìm bằng cách gọi khác, hoặc mang theo nhật ký vào nhóm QQ để hỏi"
 
 #: app/help/side.py:255
 msgid "打开常见问题"
-msgstr ""
+msgstr "Mở câu hỏi thường gặp"
 
 #: module/channel_catalog.py:37
 msgid "启用 Windows 通知"
-msgstr ""
+msgstr "Bật thông báo Windows"
 
 #: module/channel_catalog.py:39
 msgid "启用 企业微信机器人 通知"
-msgstr ""
+msgstr "Bật thông báo Bot WeCom"
 
 #: module/channel_catalog.py:43
 msgid "启用 QQ 官方机器人 通知"
-msgstr ""
+msgstr "Bật thông báo Bot chính thức QQ"
 
 #: module/channel_catalog.py:49
 msgid "启用 SMTP 通知"
-msgstr ""
+msgstr "Bật thông báo SMTP"
 
 #: module/channel_catalog.py:61
 msgid "启用 飞书 通知"
-msgstr ""
+msgstr "Bật thông báo Feishu"
 
 #: module/channel_catalog.py:70
 msgid "启用 Telegram 通知"
-msgstr ""
+msgstr "Bật thông báo Telegram"
 
 #: module/channel_catalog.py:77
 msgid "启用 钉钉 通知"
-msgstr ""
+msgstr "Bật thông báo DingTalk"
 
 #: module/channel_catalog.py:81
 msgid "启用 Server酱³ 通知"
-msgstr ""
+msgstr "Bật thông báo Server酱³"
 
 #: module/channel_catalog.py:84
 msgid "启用 OneBot 通知"
-msgstr ""
+msgstr "Bật thông báo OneBot"
 
 #: module/channel_catalog.py:90
 msgid "启用 Server酱·Turbo版 通知"
-msgstr ""
+msgstr "Bật thông báo Server酱·Turbo"
 
 #: module/channel_catalog.py:95
 msgid "启用 Bark 通知"
-msgstr ""
+msgstr "Bật thông báo Bark"
 
 #: module/channel_catalog.py:108
 msgid "启用 企业微信应用 通知"
-msgstr ""
+msgstr "Bật thông báo Ứng dụng WeCom"
 
 #: module/channel_catalog.py:115
 msgid "启用 Pushplus 通知"
-msgstr ""
+msgstr "Bật thông báo Pushplus"
 
 #: module/channel_catalog.py:121
 msgid "启用 Discord 通知"
-msgstr ""
+msgstr "Bật thông báo Discord"
 
 #: module/channel_catalog.py:127
 msgid "启用 MeoW 通知"
-msgstr ""
+msgstr "Bật thông báo MeoW"
 
 #: module/channel_catalog.py:130
 msgid "启用 Gotify 通知"
-msgstr ""
+msgstr "Bật thông báo Gotify"
 
 #: module/channel_catalog.py:135
 msgid "启用 KOOK 通知"
-msgstr ""
+msgstr "Bật thông báo KOOK"
 
 #: module/channel_catalog.py:140
 msgid "启用 Qmsg 通知"
-msgstr ""
+msgstr "Bật thông báo Qmsg"
 
 #: module/channel_catalog.py:145
 msgid "启用 Matrix 通知"
-msgstr ""
+msgstr "Bật thông báo Matrix"
 
 #: module/channel_catalog.py:154
 msgid "启用 Pushdeer 通知"
-msgstr ""
+msgstr "Bật thông báo Pushdeer"
 
 #: module/channel_catalog.py:158
 msgid "启用 Go-cqhttp 通知"
-msgstr ""
+msgstr "Bật thông báo Go-cqhttp"
 
 #: module/channel_catalog.py:165
 msgid "启用 Webhook 通知"
-msgstr ""
+msgstr "Bật thông báo Webhook"
 
 #: module/channel_catalog.py:171
 msgid "启用 自定义通知 通知"
-msgstr ""
+msgstr "Bật thông báo tùy chỉnh"
 
 #: module/gacha/pools.py
 msgid "角色池"
-msgstr ""
+msgstr "Banner nhân vật"
 
 #: module/gacha/pools.py
 msgid "光锥池"
-msgstr ""
+msgstr "Banner Nón Ánh Sáng"
 
 #: module/gacha/pools.py
 msgid "常驻池"
-msgstr ""
+msgstr "Banner thường trực"
 
 #: module/gacha/pools.py
 msgid "新手池"
-msgstr ""
+msgstr "Banner tân thủ"
 
 #: app/content/gacha_model.py
 msgid "类型"
-msgstr ""
+msgstr "Loại"
 
 #: app/content/gacha_model.py
 msgid "第几抽（保底内）"
-msgstr ""
+msgstr "Lượt thứ mấy (trong bảo hiểm)"
 
 #: module/gacha/store.py:44
 msgid "{date} 更新"
-msgstr ""
+msgstr "Cập nhật {date}"
 
 #: module/gacha/store.py:41
 msgid "今天 {time} 更新"
-msgstr ""
+msgstr "Cập nhật hôm nay lúc {time}"
 
 #: module/gacha/store.py:41
 msgid "昨天 {time} 更新"
-msgstr ""
+msgstr "Cập nhật hôm qua lúc {time}"
 
 #: module/gacha/update.py:22
 msgid "从游戏更新抽卡记录仅支持 Windows。"
-msgstr ""
+msgstr "Cập nhật lịch sử Warp từ game chỉ hỗ trợ Windows."
 
 #: utils/gacha_transaction.py:33
 msgid "导入中断后文件又发生了变化，请核对原件与备份：{path}"
 msgstr ""
+"Tệp đã thay đổi sau khi nhập bị gián đoạn, vui lòng đối chiếu tệp gốc với "
+"bản sao lưu: {path}"
 
 #: module/gacha/transfer.py:31
 msgid "导入文件中有重复的星铁 UID，请核对文件。"
-msgstr ""
+msgstr "Tệp nhập có UID Star Rail bị trùng, vui lòng kiểm tra tệp."
 
 #: app/content/gacha_dialogs.py:45
 msgid "导入方式：保留已有记录，补充新记录，自动跳过重复内容。"
 msgstr ""
+"Cách nhập: giữ bản ghi hiện có, bổ sung bản ghi mới, tự bỏ qua nội dung "
+"trùng."
 
 #: module/gacha/store.py:102
 msgid "当前以只读方式运行，无法修改抽卡记录。"
-msgstr ""
+msgstr "Đang chạy ở chế độ chỉ đọc, không thể sửa lịch sử Warp."
 
 #: utils/gacha_transaction.py:39
 msgid "抽卡导入备份名称无效：{path}"
-msgstr ""
+msgstr "Tên bản sao lưu nhập lịch sử Warp không hợp lệ: {path}"
 
 #: module/gacha/store.py:115
 msgid "抽卡导入尚未完成，请在正常启动小助手后重试。"
 msgstr ""
+"Việc nhập lịch sử Warp chưa hoàn tất, vui lòng khởi động trợ lý bình thường "
+"rồi thử lại."
 
 #: utils/gacha_transaction.py:28
 msgid "抽卡导入恢复记录无效：{path}"
-msgstr ""
+msgstr "Bản ghi khôi phục nhập lịch sử Warp không hợp lệ: {path}"
 
 #: utils/gacha_transaction.py:43
 msgid "抽卡记录备份校验失败：{path}"
-msgstr ""
+msgstr "Kiểm tra bản sao lưu lịch sử Warp thất bại: {path}"
 
 #: module/gacha/transfer.py:25
 msgid "文件中没有可导入的星铁账号。"
-msgstr ""
+msgstr "Tệp không có tài khoản Star Rail nào để nhập."
 
 #: module/gacha/store.py:66
 msgid "文件名中的 UID 与记录中的 UID 不一致。"
-msgstr ""
+msgstr "UID trong tên tệp không khớp với UID trong bản ghi."
 
 #: app/content/gacha_dialogs.py:99
 msgid "文件已导出，无法打开所在文件夹。"
-msgstr ""
+msgstr "Đã xuất tệp nhưng không mở được thư mục chứa nó."
 
 #: module/gacha/store.py:131
 msgid "旧抽卡记录尚未合并，请先在抽卡页查看文件：{path}"
 msgstr ""
+"Lịch sử Warp cũ chưa được gộp, vui lòng xem tệp ở trang lịch sử Warp trước: "
+"{path}"
 
 #: module/gacha/update.py:50
 msgid "未知的更新方式。"
-msgstr ""
+msgstr "Cách cập nhật không xác định."
 
 #: module/gacha/fetch.py:220
 msgid "本页记录的账号、语言或卡池不一致，已停止更新。"
 msgstr ""
+"Tài khoản, ngôn ngữ hoặc banner của các bản ghi trong trang này không khớp "
+"nhau, đã dừng cập nhật."
 
 #: app/content/gacha_dialogs.py:44
 msgid "此操作会用导入文件中的记录替换目前保存的全部记录。原有记录不会保留在当前列表中。"
 msgstr ""
+"Thao tác này sẽ dùng bản ghi trong tệp nhập để thay thế toàn bộ bản ghi đang"
+" lưu. Bản ghi cũ sẽ không còn trong danh sách hiện tại."
 
 #: module/gacha/transfer.py:155
 msgid "没有可导出的抽卡记录。"
-msgstr ""
+msgstr "Không có lịch sử Warp nào để xuất."
 
 #: module/gacha/update.py:58
 msgid "游戏未返回含 UID 的抽卡记录。"
-msgstr ""
+msgstr "Game không trả về lịch sử Warp có UID."
 
 #: module/gacha/fetch.py:214
 msgid "记录分页没有前进，请重新打开游戏抽卡记录后重试。"
 msgstr ""
+"Không chuyển được sang trang bản ghi tiếp theo, vui lòng mở lại lịch sử Warp"
+" trong game rồi thử lại."
 
 #: module/gacha/transfer.py:28
 msgid "请选择 UIGF v4 格式的文件。"
-msgstr ""
+msgstr "Vui lòng chọn tệp định dạng UIGF v4."
 
 #: module/gacha/transfer.py:143
 msgid "请选择抽卡记录数据目录以外的位置导出。"
-msgstr ""
+msgstr "Vui lòng chọn vị trí xuất ngoài thư mục dữ liệu lịch sử Warp."
 
 #: module/gacha/transfer.py:145
 msgid "请选择要导出的格式和 UID。"
-msgstr ""
+msgstr "Vui lòng chọn định dạng và UID cần xuất."
 
 #: module/gacha/store.py:97
 msgid "请选择要操作的 UID。"
-msgstr ""
+msgstr "Vui lòng chọn UID cần thao tác."
 
 #: app/content/gacha_dialogs.py:109
 msgid "账号 UID：{uid}"
-msgstr ""
+msgstr "UID tài khoản: {uid}"
 
 #: app/content/gacha_dialogs.py:36
 msgid ""
@@ -10718,658 +10749,710 @@ msgid ""
 "重复记录：{duplicates} 条\n"
 "导入后：{total} 条"
 msgstr ""
+"UID tài khoản: {uid}\n"
+"Bản ghi hiện có: {existing}\n"
+"Bản ghi trong tệp: {incoming}\n"
+"Bản ghi mới: {added}\n"
+"Bản ghi trùng: {duplicates}\n"
+"Sau khi nhập: {total}"
 
 #: app/content/gacha_update.py:71
 msgid "还没有成功更新过抽卡记录。"
-msgstr ""
+msgstr "Chưa từng cập nhật lịch sử Warp thành công."
 
 #: module/gacha/store.py:83
 msgid "抽卡记录文件无法解析，请检查文件或从备份恢复。"
 msgstr ""
+"Không đọc được tệp lịch sử Warp, vui lòng kiểm tra tệp hoặc khôi phục từ bản"
+" sao lưu."
 
 #: module/gacha/update.py:70
 msgid "游戏返回的抽卡记录不完整，请重新打开跃迁记录后重试。"
 msgstr ""
+"Lịch sử Warp game trả về không đầy đủ, vui lòng mở lại lịch sử Warp rồi thử "
+"lại."
 
 #: utils/data_backup.py:151
 msgid "所选目录的抽卡导入尚未完成，请先在原安装中打开抽卡页。"
 msgstr ""
+"Việc nhập lịch sử Warp ở thư mục đã chọn chưa hoàn tất, vui lòng mở trang "
+"lịch sử Warp ở bản cài đặt gốc trước."
 
 #: app/gacha/cards.py:135
 msgid "当前保底"
-msgstr ""
+msgstr "Bảo hiểm hiện tại"
 
 #: app/gacha/cards.py:136
 msgid "{category} · {limit} 抽保底"
-msgstr ""
+msgstr "{category} · bảo hiểm {limit} lượt"
 
 #: app/gacha/cards.py:137
 msgid "四星 {count} / {limit}"
-msgstr ""
+msgstr "4★ {count} / {limit}"
 
 #: app/gacha/cards.py:140
 msgid "抽 · 已结束"
-msgstr ""
+msgstr "lượt · đã kết thúc"
 
 #: app/gacha/cards.py:142
 msgid "新手跃迁最多 {limit} 抽，已经抽完"
-msgstr ""
+msgstr "Warp tân thủ tối đa {limit} lượt, đã dùng hết"
 
 #: app/gacha/cards.py:146
 msgid "抽 · 已获得五星"
-msgstr ""
+msgstr "lượt · đã nhận 5★"
 
 #: app/gacha/cards.py:148
 msgid "还能再抽 {pulls} 抽"
-msgstr ""
+msgstr "Còn quay được {pulls} lượt"
 
 #: app/gacha/cards.py:150
 msgid "抽未出五星"
-msgstr ""
+msgstr "lượt chưa ra 5★"
 
 #: app/gacha/cards.py:152
 msgid "距离保底 {pulls} 抽（约 {jade} 星琼）"
-msgstr ""
+msgstr "Còn {pulls} lượt tới bảo hiểm (khoảng {jade} Ngọc Sao)"
 
 #: app/gacha/cards.py:183
 msgid "五星出货分布"
-msgstr ""
+msgstr "Phân bố ra 5★"
 
 #: app/gacha/cards.py:184
 msgid "按出金时的抽数分段"
-msgstr ""
+msgstr "Chia theo số lượt khi ra 5★"
 
 #: app/gacha/cards.py:189
 msgid "另有 {count} 个五星超过 {limit} 抽，可能是记录不完整"
 msgstr ""
+"Còn {count} lần ra 5★ vượt quá {limit} lượt, có thể do bản ghi không đầy đủ"
 
 #: app/gacha/cards.py:218
 msgid "五星记录"
-msgstr ""
+msgstr "Lịch sử 5★"
 
 #: app/gacha/cards.py:218
 msgid "最近在前"
-msgstr ""
+msgstr "Mới nhất trước"
 
 #: app/gacha/cards.py:219
 msgid "打开明细表 ›"
-msgstr ""
+msgstr "Mở bảng chi tiết ›"
 
 #: app/gacha/cards.py:230
 msgid "这个卡池还没有记录"
-msgstr ""
+msgstr "Banner này chưa có bản ghi"
 
 #: app/gacha/cards.py:232
 msgid "还没有五星，表格中可按星级、名称筛选"
-msgstr ""
+msgstr "Chưa có 5★, trong bảng có thể lọc theo số sao, tên"
 
 #: app/gacha/cards.py:234
 msgid "共 {count} 个五星，这里显示最近 {shown} 个"
-msgstr ""
+msgstr "Có {count} lần ra 5★, ở đây hiện {shown} lần gần nhất"
 
 #: app/gacha/cards.py:236
 msgid "共 {count} 个五星 · 表格中可按星级、名称筛选"
-msgstr ""
+msgstr "Có {count} lần ra 5★ · trong bảng có thể lọc theo số sao, tên"
 
 #: app/gacha/cards.py:282
 msgid "还没有记录"
-msgstr ""
+msgstr "Chưa có bản ghi"
 
 #: app/gacha/cards.py:283
 msgid "{start} 至 {end}"
-msgstr ""
+msgstr "{start} đến {end}"
 
 #: app/gacha/cards.py:285
 msgid "总抽数"
-msgstr ""
+msgstr "Tổng số lượt"
 
 #: app/gacha/cards.py:287
 msgid "最近一次：{date}"
-msgstr ""
+msgstr "Gần nhất: {date}"
 
 #: app/gacha/cards.py:289
 msgid "还没有五星"
-msgstr ""
+msgstr "Chưa có 5★"
 
 #: app/gacha/cards.py:290
 msgid "五星"
-msgstr ""
+msgstr "5 sao"
 
 #: app/gacha/cards.py:291
 msgid "出率 {rate}"
-msgstr ""
+msgstr "Tỉ lệ {rate}"
 
 #: app/gacha/cards.py:293
 msgid "平均出金"
-msgstr ""
+msgstr "Trung bình ra 5★"
 
 #: app/gacha/cards.py:294
 msgid "最快 {fast} 抽 · 最慢 {slow} 抽"
-msgstr ""
+msgstr "Nhanh nhất {fast} lượt · chậm nhất {slow} lượt"
 
 #: app/gacha/cards.py:296
 msgid "出过五星后显示"
-msgstr ""
+msgstr "Hiện sau khi ra 5★ lần đầu"
 
 #: app/gacha/cards.py:298
 msgid "平均每 {pulls} 抽一个四星"
-msgstr ""
+msgstr "Trung bình {pulls} lượt ra một 4★"
 
 #: app/gacha/cards.py:300
 msgid "还没有四星"
-msgstr ""
+msgstr "Chưa có 4★"
 
 #: app/gacha/cards.py:301
 msgid "四星"
-msgstr ""
+msgstr "4 sao"
 
 #: app/gacha/charts.py:123
 msgid "{pulls} 概率提升"
-msgstr ""
+msgstr "Tỉ lệ tăng từ lượt {pulls}"
 
 #: app/gacha/charts.py:147
 msgid "{first}～{last} 抽：{count} 个五星"
-msgstr ""
+msgstr "Lượt {first}–{last}: {count} lần ra 5★"
 
 #: app/gacha/charts.py:296
 msgid "日期"
-msgstr ""
+msgstr "Ngày"
 
 #: app/gacha/charts.py:297
 msgid "抽数"
-msgstr ""
+msgstr "Số lượt"
 
 #: app/gacha/charts.py:320
 msgid "用了多少抽（竖线为 {pulls} 抽）"
-msgstr ""
+msgstr "Đã dùng bao nhiêu lượt (vạch dọc là {pulls} lượt)"
 
 #: app/gacha/charts.py:320
 msgid "用了多少抽"
-msgstr ""
+msgstr "Đã dùng bao nhiêu lượt"
 
 #: app/gacha/charts.py:380
 msgid "{name}：用了 {pulls} 抽，{time}"
-msgstr ""
+msgstr "{name}: dùng {pulls} lượt, {time}"
 
 #: app/gacha/charts.py:91
 msgid "第 {soft} 抽起五星概率提升，第 {limit} 抽必定获得五星"
-msgstr ""
+msgstr "Từ lượt {soft} tỉ lệ ra 5★ tăng, lượt {limit} chắc chắn ra 5★"
 
 #: app/gacha/charts.py:93
 msgid "{limit} 抽内必定获得一个五星"
-msgstr ""
+msgstr "Chắc chắn ra một 5★ trong {limit} lượt"
 
 #: app/gacha/chips.py:135
 msgid "{count} · 已结束"
-msgstr ""
+msgstr "{count} · đã kết thúc"
 
 #: app/gacha/detail.py:111
 msgid "返回统计"
-msgstr ""
+msgstr "Quay lại thống kê"
 
 #: app/gacha/detail.py:112
 msgid "三星"
-msgstr ""
+msgstr "3 sao"
 
 #: app/gacha/detail.py:114
 msgid "搜索名称"
-msgstr ""
+msgstr "Tìm theo tên"
 
 #: app/gacha/detail.py:118
 msgid "全部时间"
-msgstr ""
+msgstr "Toàn bộ thời gian"
 
 #: app/gacha/detail.py:118
 msgid "最近 30 天"
-msgstr ""
+msgstr "30 ngày gần đây"
 
 #: app/gacha/detail.py:118
 msgid "最近 90 天"
-msgstr ""
+msgstr "90 ngày gần đây"
 
 #: app/gacha/detail.py:118
 msgid "最近一年"
-msgstr ""
+msgstr "Một năm gần đây"
 
 #: app/gacha/detail.py:121
 msgid "全部卡池"
-msgstr ""
+msgstr "Tất cả banner"
 
 #: app/gacha/detail.py:122
 msgid "没有符合条件的记录"
-msgstr ""
+msgstr "Không có bản ghi phù hợp"
 
 #: app/gacha/detail.py:153
 msgid "共 {count} 条"
-msgstr ""
+msgstr "Tổng {count} bản ghi"
 
 #: app/gacha/detail.py:155
 msgid "筛选出 {count} 条，共 {total} 条"
-msgstr ""
+msgstr "Lọc ra {count} / {total} bản ghi"
 
 #: app/gacha/empty.py:111
 msgid "还没有抽卡记录"
-msgstr ""
+msgstr "Chưa có lịch sử Warp"
 
 #: app/gacha/empty.py:113
 msgid "小助手读取的是游戏里的跃迁记录页，不会改动游戏数据。三步就好："
 msgstr ""
+"Trợ lý đọc trang lịch sử Warp trong game, không sửa dữ liệu game. Chỉ cần ba"
+" bước:"
 
 #: app/gacha/empty.py:115
 msgid "这台电脑上不能从游戏更新抽卡记录，可以导入其他工具导出的文件。"
 msgstr ""
+"Máy tính này không cập nhật được lịch sử Warp từ game, có thể nhập tệp do "
+"công cụ khác xuất ra."
 
 #: app/gacha/empty.py:116
 msgid "在游戏里打开「跃迁」→「查看详情」→「跃迁记录」，等记录页加载出来"
 msgstr ""
+"Trong game, mở \"Warp\" → \"Xem chi tiết\" → \"Lịch sử Warp\", chờ trang "
+"lịch sử tải xong"
 
 #: app/gacha/empty.py:117
 msgid "回到这里点「更新记录」，第一次会读取全部历史，可能需要一两分钟"
 msgstr ""
+"Quay lại đây bấm \"Cập nhật lịch sử\", lần đầu sẽ đọc toàn bộ lịch sử, có "
+"thể mất một hai phút"
 
 #: app/gacha/empty.py:118
 msgid "换过电脑？也可以导入其他工具导出的 UIGF / SRGF 文件"
 msgstr ""
+"Đổi máy tính? Cũng có thể nhập tệp UIGF / SRGF do công cụ khác xuất ra"
 
 #: app/gacha/empty.py:122
 msgid "更新记录"
-msgstr ""
+msgstr "Cập nhật lịch sử"
 
 #: app/gacha/empty.py:124
 msgid "导入 UIGF / SRGF 文件"
-msgstr ""
+msgstr "Nhập tệp UIGF / SRGF"
 
 #: app/warp_interface.py:114
 msgid "导入 / 导出"
-msgstr ""
+msgstr "Nhập / Xuất"
 
 #: app/warp_interface.py:115
 msgid "更多操作"
-msgstr ""
+msgstr "Thao tác khác"
 
 #: app/warp_interface.py:177
 msgid "UID {uid}"
-msgstr ""
+msgstr "UID {uid}"
 
 #: app/warp_interface.py:179
 msgid "还没有数据"
-msgstr ""
+msgstr "Chưa có dữ liệu"
 
 #: app/warp_interface.py:199
 msgid "有 {count} 个抽卡记录文件没能读取，记录暂时不会显示："
 msgstr ""
+"Có {count} tệp lịch sử Warp không đọc được, tạm thời sẽ không hiển thị bản "
+"ghi của chúng:"
 
 #: app/warp_interface.py:202
 msgid "还有 {count} 个"
-msgstr ""
+msgstr "Còn {count} mục"
 
 #: app/warp_interface.py:204
 msgid "打开所在文件夹"
-msgstr ""
+msgstr "Mở thư mục chứa tệp"
 
 #: app/warp_interface.py:225
 msgid "只获取新记录"
-msgstr ""
+msgstr "Chỉ lấy bản ghi mới"
 
 #: app/warp_interface.py:226
 msgid "重新获取全部记录"
-msgstr ""
+msgstr "Lấy lại toàn bộ bản ghi"
 
 #: app/warp_interface.py:229
 msgid "导入 UIGF / SRGF 文件…"
-msgstr ""
+msgstr "Nhập tệp UIGF / SRGF…"
 
 #: app/warp_interface.py:232
 msgid "导出 UIGF"
-msgstr ""
+msgstr "Xuất UIGF"
 
 #: app/warp_interface.py:234
 msgid "导出全部 {count} 个 UID（UIGF）"
-msgstr ""
+msgstr "Xuất toàn bộ {count} UID (UIGF)"
 
 #: app/warp_interface.py:235
 msgid "导出 SRGF"
-msgstr ""
+msgstr "Xuất SRGF"
 
 #: app/warp_interface.py:235
 msgid "导出 Excel"
-msgstr ""
+msgstr "Xuất Excel"
 
 #: app/warp_interface.py:242
 msgid "复制抽卡链接"
-msgstr ""
+msgstr "Sao chép liên kết lịch sử Warp"
 
 #: app/warp_interface.py:245
 msgid "更新一次记录后可以复制"
-msgstr ""
+msgstr "Cập nhật lịch sử một lần rồi mới sao chép được"
 
 #: app/warp_interface.py:248
 msgid "打开数据文件夹"
-msgstr ""
+msgstr "Mở thư mục dữ liệu"
 
 #: app/warp_interface.py:250
 msgid "清空这个 UID 的记录…"
-msgstr ""
+msgstr "Xóa bản ghi của UID này…"
 
 #: app/warp_interface.py:255
 msgid "UID {uid} · {count} 抽"
-msgstr ""
+msgstr "UID {uid} · {count} lượt"
 
 #: app/warp_interface.py:276
 msgid "不能从游戏更新"
-msgstr ""
+msgstr "Không cập nhật được từ game"
 
 #: app/warp_interface.py:284
 msgid "正在更新…"
-msgstr ""
+msgstr "Đang cập nhật…"
 
 #: app/warp_interface.py:289
 msgid "正在获取跃迁记录…"
-msgstr ""
+msgstr "Đang lấy lịch sử Warp…"
 
 #: app/warp_interface.py:295
 msgid "{title}：{text}"
-msgstr ""
+msgstr "{title}: {text}"
 
 #: app/warp_interface.py:302
 msgid "UID {uid} 新增 {count} 条记录"
-msgstr ""
+msgstr "UID {uid} có thêm {count} bản ghi mới"
 
 #: app/warp_interface.py:303
 msgid "UID {uid} 没有新记录"
-msgstr ""
+msgstr "UID {uid} không có bản ghi mới"
 
 #: app/warp_interface.py:304
 msgid "抽卡记录已更新"
-msgstr ""
+msgstr "Đã cập nhật lịch sử Warp"
 
 #: app/warp_interface.py:315
 msgid "导入成功"
-msgstr ""
+msgstr "Nhập thành công"
 
 #: app/warp_interface.py:315
 msgid "UID {uids}"
-msgstr ""
+msgstr "UID {uids}"
 
 #: app/warp_interface.py:340
 msgid "已清空"
-msgstr ""
+msgstr "Đã xóa"
 
 #: app/warp_interface.py:340
 msgid "UID {uid} 的记录已清空，原文件的备份留在数据文件夹里"
 msgstr ""
+"Đã xóa bản ghi của UID {uid}, bản sao lưu tệp gốc vẫn nằm trong thư mục dữ "
+"liệu"
 
 #: app/warp_interface.py:342
 msgid "清空失败"
-msgstr ""
+msgstr "Xóa thất bại"
 
 #: app/warp_interface.py:348
 msgid "复制失败"
-msgstr ""
+msgstr "Sao chép thất bại"
 
 #: app/warp_interface.py:350
 msgid "已复制抽卡链接"
-msgstr ""
+msgstr "Đã sao chép liên kết lịch sử Warp"
 
 #: app/warp_interface.py:350
 msgid "链接里有临时登录凭据，只发给你信任的工具"
 msgstr ""
+"Liên kết chứa thông tin đăng nhập tạm thời, chỉ gửi cho công cụ bạn tin "
+"tưởng"
 
 #: app/run/history.py:83
 msgid "{count} 个账号"
-msgstr ""
+msgstr "{count} tài khoản"
 
 #: app/accounts/detail.py:449
 msgid "{day} 日"
-msgstr ""
+msgstr "Ngày {day}"
 
 #: module/overview/snapshot.py:40
 msgid "{name} · 第 {index} / {total} 个账号"
-msgstr ""
+msgstr "{name} · tài khoản thứ {index} / {total}"
 
 #: module/accounts/differences.py:46
 msgid "{name} · 队伍 {number}"
-msgstr ""
+msgstr "{name} · đội {number}"
 
 #: module/accounts/differences.py:54
 msgid "{name} × {count}"
-msgstr ""
+msgstr "{name} × {count}"
 
 #: utils/runs.py:418
 msgid "{name} 第 {index} / {total} 次"
-msgstr ""
+msgstr "{name} lần {index} / {total}"
 
 #: module/overview/run_data.py:190
 msgid "{name}（{reason}）"
-msgstr ""
+msgstr "{name} ({reason})"
 
 #: app/content/run_models.py:362
 msgid "{name}（副本）"
-msgstr ""
+msgstr "{name} (bản sao)"
 
 #: module/accounts/messages.py:86
 msgid "{result}（{reason}）"
-msgstr ""
+msgstr "{result} ({reason})"
 
 #: app/accounts/dialogs.py:159
 msgid "· 「{name}」沿用现在的完成状态，其他账号从空的状态开始。"
 msgstr ""
+"· \"{name}\" giữ nguyên trạng thái hoàn thành hiện tại, các tài khoản khác "
+"bắt đầu từ trạng thái trống."
 
 #: app/accounts/dialogs.py:160
 msgid "· 现在的任务设置成为共享方案，每个账号可以改用独立方案。"
 msgstr ""
+"· Cài đặt nhiệm vụ hiện tại trở thành phương án chung, mỗi tài khoản có thể "
+"chuyển sang phương án riêng."
 
 #: app/accounts/dialogs.py:161
 msgid "· 轮流运行时按顺序切换：关闭游戏、写回登录、重新启动并核对 UID。"
 msgstr ""
+"· Khi chạy luân phiên sẽ đổi lần lượt: đóng game, ghi lại thông tin đăng "
+"nhập, khởi động lại và kiểm tra UID."
 
 #: app/content/settings/after_run.py:42
 msgid "“退出”会关闭游戏。需要定时运行时，请打开「运行」页的「定时计划」。"
 msgstr ""
+"\"Thoát\" sẽ đóng game. Nếu cần chạy hẹn giờ, hãy mở \"Lịch hẹn giờ\" ở "
+"trang \"Chạy\"."
 
 #: app/accounts/editing.py:37
 msgid "「{name}」使用共享方案"
-msgstr ""
+msgstr "\"{name}\" dùng phương án chung"
 
 #: app/accounts/dialogs.py:136
 msgid "「{name}」的登录过期时，小助手会在登录界面自动输入下面的账号密码。"
 msgstr ""
+"Khi phiên đăng nhập của \"{name}\" hết hạn, trợ lý sẽ tự nhập tài khoản và "
+"mật khẩu dưới đây ở màn hình đăng nhập."
 
 #: app/content/run_models.py:274
 msgid "上一项完成后"
-msgstr ""
+msgstr "Sau khi mục trước hoàn thành"
 
 #: app/run_interface.py:112
 msgid "上次：{detail}"
-msgstr ""
+msgstr "Lần trước: {detail}"
 
 #: app/content/run_models.py:315
 msgid "下次定时：{time} {name}"
-msgstr ""
+msgstr "Hẹn giờ tiếp theo: {time} {name}"
 
 #: app/accounts/detail.py:174
 msgid "不参与轮流"
-msgstr ""
+msgstr "Không tham gia luân phiên"
 
 #: app/run/cards.py:363
 msgid "不执行完成后操作"
-msgstr ""
+msgstr "Không thực hiện thao tác sau khi xong"
 
 #: app/run/cards.py:27
 msgid "中断"
-msgstr ""
+msgstr "Gián đoạn"
 
 #: module/accounts/reasons.py:5
 msgid "临时画质尚未恢复"
-msgstr ""
+msgstr "Chất lượng hình ảnh tạm thời chưa được khôi phục"
 
 #: app/run/history.py:27
 msgid "今天"
-msgstr ""
+msgstr "Hôm nay"
 
 #: module/accounts/status.py:15
 msgid "今日失败"
-msgstr ""
+msgstr "Hôm nay thất bại"
 
 #: module/accounts/status.py:135
 msgid "今日失败（{reason}）"
-msgstr ""
+msgstr "Hôm nay thất bại ({reason})"
 
 #: module/accounts/status.py:15
 msgid "今日完成"
-msgstr ""
+msgstr "Hôm nay đã xong"
 
 #: module/accounts/status.py:15
 msgid "今日未运行"
-msgstr ""
+msgstr "Hôm nay chưa chạy"
 
 #: module/accounts/status.py:15
 msgid "今日部分完成"
-msgstr ""
+msgstr "Hôm nay xong một phần"
 
 #: app/accounts_interface.py:111
 msgid "从另一个游戏客户端导入…"
-msgstr ""
+msgstr "Nhập từ client game khác…"
 
 #: app/accounts/switcher.py:134
 msgid "从当前游戏登录导入"
-msgstr ""
+msgstr "Nhập từ thông tin đăng nhập game hiện tại"
 
 #: app/content/account_model.py:302
 msgid "任务或账号操作正在运行，请稍后再试"
-msgstr ""
+msgstr "Nhiệm vụ hoặc thao tác tài khoản đang chạy, vui lòng thử lại sau"
 
 #: app/accounts/detail.py:359
 msgid "任务方案"
-msgstr ""
+msgstr "Phương án nhiệm vụ"
 
 #: app/accounts/detail.py:154
 msgid "任务方案：共享"
-msgstr ""
+msgstr "Phương án nhiệm vụ: chung"
 
 #: app/accounts/detail.py:154
 msgid "任务方案：独立"
-msgstr ""
+msgstr "Phương án nhiệm vụ: riêng"
 
 #: app/content/account_model.py:328
 msgid "任务正在运行，结束后才能更改多账号开关"
 msgstr ""
+"Nhiệm vụ đang chạy, phải chờ kết thúc mới đổi được công tắc nhiều tài khoản"
 
 #: app/run_interface.py:57
 msgid "任务运行时，日志会显示在这里"
-msgstr ""
+msgstr "Khi nhiệm vụ chạy, nhật ký sẽ hiển thị ở đây"
 
 #: app/accounts/detail.py:160
 msgid "任务页和总览改为查看、编辑这个账号；游戏没在运行时，同时切换登录"
 msgstr ""
+"Trang Nhiệm vụ và Tổng quan chuyển sang xem, sửa tài khoản này; khi game "
+"không chạy thì đồng thời đổi thông tin đăng nhập"
 
 #: app/accounts/dialogs.py:168
 msgid "会删除它的登录快照、保存的密码、独立方案和完成状态。抽卡记录和运行记录不受影响，游戏账号本身也不受影响。"
 msgstr ""
+"Sẽ xóa ảnh chụp đăng nhập, mật khẩu đã lưu, phương án riêng và trạng thái "
+"hoàn thành của tài khoản này. Lịch sử Warp, lịch sử chạy và bản thân tài "
+"khoản game không bị ảnh hưởng."
 
 #: app/accounts/detail.py:246
 msgid "使用 Windows 加密保存在本机，仅当前 Windows 用户可以解密"
 msgstr ""
+"Được mã hóa bằng Windows và lưu trên máy này, chỉ người dùng Windows hiện "
+"tại giải mã được"
 
 #: app/accounts/dialogs.py:142
 msgid "使用 Windows 加密保存在本机，仅当前 Windows 用户可以解密。自动输入密码有一定风险，需要验证码时仍要你自己处理。"
 msgstr ""
+"Được mã hóa bằng Windows và lưu trên máy này, chỉ người dùng Windows hiện "
+"tại giải mã được. Tự nhập mật khẩu có rủi ro nhất định, nếu cần mã xác minh "
+"thì bạn vẫn phải tự xử lý."
 
 #: app/accounts/detail.py:259
 msgid "使用「运行方式」里设置的游戏路径"
-msgstr ""
+msgstr "Dùng đường dẫn game đã đặt trong \"Cách chạy\""
 
 #: app/accounts/detail.py:360
 msgid "使用哪套任务设置"
-msgstr ""
+msgstr "Dùng bộ cài đặt nhiệm vụ nào"
 
 #: app/accounts/dialogs.py:90
 msgid "例如：小号"
-msgstr ""
+msgstr "Ví dụ: tài khoản phụ"
 
 #: app/run/log_view.py:22
 msgid "信息"
-msgstr ""
+msgstr "Thông tin"
 
 #: app/accounts/dialogs.py:120
 msgid "修改备注名"
-msgstr ""
+msgstr "Đổi tên ghi chú"
 
 #: app/run/cards.py:323
 msgid "停止整轮；箭头里可以只跳过当前账号"
-msgstr ""
+msgstr "Dừng cả lượt; trong mũi tên có thể chỉ bỏ qua tài khoản hiện tại"
 
 #: app/accounts_interface.py:218
 msgid "先添加至少一个账号，再打开多账号轮流"
 msgstr ""
+"Hãy thêm ít nhất một tài khoản trước, rồi mới bật luân phiên nhiều tài khoản"
 
 #: app/run/cards.py:363
 msgid "全部完成后：{action}"
-msgstr ""
+msgstr "Sau khi xong tất cả: {action}"
 
 #: app/run/history.py:252
 msgid "全部结果"
-msgstr ""
+msgstr "Tất cả kết quả"
 
 #: app/run/history.py:248
 msgid "全部账号"
-msgstr ""
+msgstr "Tất cả tài khoản"
 
 #: app/content/run_models.py:272
 msgid "全部账号轮流"
-msgstr ""
+msgstr "Luân phiên tất cả tài khoản"
 
 #: app/accounts/detail.py:363
 msgid "共享方案"
-msgstr ""
+msgstr "Phương án chung"
 
 #: app/accounts/detail.py:311
 msgid "共享方案：{value}"
-msgstr ""
+msgstr "Phương án chung: {value}"
 
 #: app/pages/decorations.py:91
 msgid "共享方案：{value}。悬停卡片可以恢复共享"
 msgstr ""
+"Phương án chung: {value}. Di chuột lên thẻ để khôi phục theo phương án chung"
 
 #: app/content/run_controller.py:2216
 msgid "关闭助手"
-msgstr ""
+msgstr "Đóng trợ lý"
 
 #: app/accounts/detail.py:268
 msgid "其他服务器的刷新时间换算成本机时间后可能不同"
 msgstr ""
+"Thời gian làm mới của server khác khi đổi sang giờ máy này có thể khác"
 
 #: app/content/run_controller.py:2220
 msgid "切换到「{name}」继续"
-msgstr ""
+msgstr "Chuyển sang \"{name}\" để tiếp tục"
 
 #: app/content/run_controller.py:2219
 msgid "切换到「{name}」继续，最后{action}"
-msgstr ""
+msgstr "Chuyển sang \"{name}\" để tiếp tục, cuối cùng {action}"
 
 #: app/accounts/detail.py:158
 msgid "切换到此账号"
-msgstr ""
+msgstr "Chuyển sang tài khoản này"
 
 #: app/accounts/detail.py:163
 msgid "切换登录"
-msgstr ""
+msgstr "Đổi đăng nhập"
 
 #: module/accounts/reasons.py:5
 msgid "切换登录失败"
-msgstr ""
+msgstr "Đổi đăng nhập thất bại"
 
 #: app/content/account_model.py:400
 msgid "切换登录需要 Windows 本地客户端"
-msgstr ""
+msgstr "Đổi đăng nhập cần client Windows cục bộ"
 
 #: app/accounts/switcher.py:93
 msgid "切换要查看和编辑的账号"
-msgstr ""
+msgstr "Chọn tài khoản muốn xem và sửa"
 
 #: app/accounts/editing.py:39
 msgid "切换账号"
-msgstr ""
+msgstr "Đổi tài khoản"
 
 #: app/accounts/detail.py:239
 msgid "切换账号时写回游戏的登录信息 · 上次保存于{time}"
