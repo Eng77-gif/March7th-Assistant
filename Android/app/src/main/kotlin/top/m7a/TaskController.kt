@@ -168,7 +168,7 @@ class TaskController private constructor(private val context: Context) {
         )
     )
     private val logData = MutableStateFlow(
-        runCatching { logFile.readRunLog(LOG_LINES).map { it.forDisplay(tracebackFallback) } }.getOrDefault(emptyList())
+        runCatching { logFile.readRunLog(LOG_LINES).map { it.forDisplay(tracebackFallback).viDisplay(context) } }.getOrDefault(emptyList())
     )
     private val previewData = MutableStateFlow<GamePreviewSource?>(null)
     // Python 收尾时把遮挡过 UID 的出错画面写在这里，下一轮开始时和日志一起清空。
@@ -619,7 +619,7 @@ class TaskController private constructor(private val context: Context) {
                 Log.w("M7ATask", "Cannot write task log", it)
             }
             if (entry.level != LogLevel.DEBUG) {
-                logData.update { (it + entry.forDisplay(tracebackFallback)).takeLast(LOG_LINES) }
+                logData.update { (it + entry.forDisplay(tracebackFallback).viDisplay(context)).takeLast(LOG_LINES) }
             }
         }
     }

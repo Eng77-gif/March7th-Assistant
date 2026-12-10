@@ -106,6 +106,13 @@ EDITS = {
         ('    if source == "MirrorChyan" and cdk:\n',
          '    if False:  # Vietnamese build: MirrorChyan only has the official build\n'),
     ],
+    # Vietnamese for the app's own Chinese log lines, at display time (ViAppLog.kt).
+    "Android/app/src/main/kotlin/top/m7a/TaskController.kt": [
+        ("logFile.readRunLog(LOG_LINES).map { it.forDisplay(tracebackFallback) }",
+         "logFile.readRunLog(LOG_LINES).map { it.forDisplay(tracebackFallback).viDisplay(context) }"),
+        ("logData.update { (it + entry.forDisplay(tracebackFallback)).takeLast(LOG_LINES) }",
+         "logData.update { (it + entry.forDisplay(tracebackFallback).viDisplay(context)).takeLast(LOG_LINES) }"),
+    ],
     "Android/app/src/main/AndroidManifest.xml": [
         ('        <package android:name="com.HoYoverse.hkrpgoversea" />\n',
          '        <package android:name="com.HoYoverse.hkrpgoversea" />\n'

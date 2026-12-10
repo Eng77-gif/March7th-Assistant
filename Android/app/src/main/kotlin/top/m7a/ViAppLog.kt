@@ -1,0 +1,43 @@
+package top.m7a
+
+import android.content.Context
+
+/**
+ * Tiếng Việt cho các dòng nhật ký app tự ghi bằng tiếng Trung (TaskController.appLog).
+ * Chỉ đổi chữ lúc hiển thị; file log và báo lỗi vẫn giữ nguyên văn (IssueReport dò theo tiếng Trung).
+ * Dòng từ Python đã được android_vi_logs.py dịch trước khi tới đây.
+ */
+private val rules: List<Pair<Regex, (MatchResult) -> String>> = listOf(
+    Regex("""Python 启动与资源准备耗时 (\d+) ms""") to { m -> "Khởi động Python và chuẩn bị tài nguyên mất ${m.groupValues[1]} ms" },
+    Regex("""设备端服务启动耗时 (\d+) ms""") to { m -> "Khởi động dịch vụ trên thiết bị mất ${m.groupValues[1]} ms" },
+    Regex("""任务开始时应用在前台""") to { _ -> "Lúc bắt đầu nhiệm vụ, app đang mở" },
+    Regex("""任务开始时应用在后台""") to { _ -> "Lúc bắt đầu nhiệm vụ, app đang chạy nền" },
+    Regex("""本轮结束：(.*)""", RegexOption.DOT_MATCHES_ALL) to { m -> "Kết thúc lượt: ${m.groupValues[1]}" },
+    Regex("""任务清理未确认：(.*)""", RegexOption.DOT_MATCHES_ALL) to { m -> "Chưa xác nhận dọn dẹp nhiệm vụ: ${m.groupValues[1]}" },
+    Regex("""Shizuku 服务停止了（Binder 已断开）""") to { _ -> "Dịch vụ Shizuku đã dừng (Binder bị ngắt)" },
+    Regex("""已完成上次运行的音频恢复检查""") to { _ -> "Đã kiểm tra khôi phục âm thanh của lần chạy trước" },
+    Regex("""上次运行的音频恢复仍待确认：(.*)""", RegexOption.DOT_MATCHES_ALL) to { m ->
+        "Chưa xác nhận khôi phục âm thanh của lần chạy trước: ${m.groupValues[1]}"
+    },
+    Regex("""任务进度无法解析，体力计划保持不变""") to { _ -> "Không đọc được tiến độ nhiệm vụ, giữ nguyên kế hoạch thể lực" },
+    Regex("""(应用返回前台|应用进入后台)(?:，后台停留 (\d+) 秒)?，任务状态：([^，]*)(?:，当前步骤：(.*))?""") to { m ->
+        val (event, seconds, phase, step) = m.destructured
+        buildString {
+            append(if (event == "应用返回前台") "App quay lại màn hình chính" else "App chuyển xuống nền")
+            if (seconds.isNotEmpty()) append(", đã ở nền $seconds giây")
+            append(", trạng thái nhiệm vụ: $phase")
+            if (step.isNotEmpty()) append(", bước hiện tại: $step")
+        }
+    },
+)
+
+internal fun viAppLog(message: String): String {
+    for ((regex, render) in rules) {
+        regex.matchEntire(message)?.let { return render(it) }
+    }
+    return message
+}
+
+internal fun LogEntry.viDisplay(context: Context): LogEntry =
+    if (context.resources.configuration.locales[0].language != "vi") this
+    else viAppLog(message).let { if (it === message) this else copy(message = it) }
