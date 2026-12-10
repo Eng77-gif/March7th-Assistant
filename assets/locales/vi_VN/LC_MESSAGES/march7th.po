@@ -11457,1202 +11457,1294 @@ msgstr "Đổi tài khoản"
 #: app/accounts/detail.py:239
 msgid "切换账号时写回游戏的登录信息 · 上次保存于{time}"
 msgstr ""
+"Thông tin đăng nhập được ghi lại vào game khi đổi tài khoản · lưu lần cuối "
+"lúc {time}"
 
 #: app/run/schedule.py:420
 msgid "删除…"
-msgstr ""
+msgstr "Xóa…"
 
 #: app/accounts/dialogs.py:167
 msgid "删除「{name}」？"
-msgstr ""
+msgstr "Xóa \"{name}\"?"
 
 #: app/run/schedule.py:403
 msgid "删除定时计划"
-msgstr ""
+msgstr "Xóa lịch hẹn giờ"
 
 #: app/accounts_interface.py:290
 msgid "删除账号"
-msgstr ""
+msgstr "Xóa tài khoản"
 
 #: app/accounts/detail.py:178
 msgid "删除账号…"
-msgstr ""
+msgstr "Xóa tài khoản…"
 
 #: app/accounts_interface.py:100
 msgid "刷新时间"
-msgstr ""
+msgstr "Thời gian làm mới"
 
 #: module/accounts/differences.py:86
 msgid "助燃券连续挑战"
-msgstr ""
+msgstr "Khiêu chiến liên tiếp bằng phiếu trợ nhiên liệu"
 
 #: app/accounts/detail.py:174
 msgid "参与轮流"
-msgstr ""
+msgstr "Tham gia luân phiên"
 
 #: app/accounts/detail.py:167
 msgid "只运行此账号"
-msgstr ""
+msgstr "Chỉ chạy tài khoản này"
 
 #: module/accounts/reasons.py:5
 msgid "启动或运行账号时出错"
-msgstr ""
+msgstr "Lỗi khi khởi động hoặc chạy tài khoản"
 
 #: module/overview/labels.py:4
 msgid "启动时自动运行"
-msgstr ""
+msgstr "Tự chạy khi khởi động"
 
 #: app/accounts/empty.py:84
 msgid "启动游戏，登录要添加的账号，完全进入游戏（看到角色）"
 msgstr ""
+"Khởi động game, đăng nhập tài khoản cần thêm, vào hẳn trong game (thấy nhân "
+"vật)"
 
 #: app/run/log_view.py:217
 msgid "回到最新"
-msgstr ""
+msgstr "Về mới nhất"
 
 #: app/accounts/empty.py:85
 msgid "回到这里点「添加账号」，保存它的登录"
-msgstr ""
+msgstr "Quay lại đây bấm \"Thêm tài khoản\" để lưu thông tin đăng nhập"
 
 #: app/accounts/account_list.py:24
 msgid "国服"
-msgstr ""
+msgstr "Server Trung Quốc"
 
 #: app/accounts/account_list.py:24
 msgid "国际服"
-msgstr ""
+msgstr "Server quốc tế"
 
 #: app/accounts/empty.py:86
 msgid "在游戏里换一个账号，再添加一次；全部添加好后打开多账号轮流"
 msgstr ""
+"Đổi sang tài khoản khác trong game rồi thêm lần nữa; thêm xong hết thì bật "
+"luân phiên nhiều tài khoản"
 
 #: app/accounts/detail.py:251
 msgid "填写账号密码"
-msgstr ""
+msgstr "Điền tài khoản và mật khẩu"
 
 #: app/accounts/dialogs.py:92
 msgid "备注名"
-msgstr ""
+msgstr "Tên ghi chú"
 
 #: app/run/schedule.py:418
 msgid "复制一份"
-msgstr ""
+msgstr "Nhân bản"
 
 #: app/content/run_models.py:280
 msgid "外部程序 {name}"
-msgstr ""
+msgstr "Chương trình ngoài {name}"
 
 #: module/search/__init__.py:100
 msgid "多账号轮流"
-msgstr ""
+msgstr "Luân phiên nhiều tài khoản"
 
 #: app/accounts/panel.py:56
 msgid "多账号轮流运行"
-msgstr ""
+msgstr "Chạy luân phiên nhiều tài khoản"
 
 #: module/accounts/messages.py:79
 msgid "多账号轮流运行结束"
-msgstr ""
+msgstr "Đã kết thúc chạy luân phiên nhiều tài khoản"
 
 #: app/run/history.py:253
 msgid "失败和异常"
-msgstr ""
+msgstr "Thất bại và bất thường"
 
 #: module/accounts/reasons.py:5
 msgid "子运行记录缺失"
-msgstr ""
+msgstr "Thiếu bản ghi lần chạy con"
 
 #: module/accounts/reasons.py:5
 msgid "子进程意外退出"
-msgstr ""
+msgstr "Tiến trình con thoát bất ngờ"
 
 #: app/content/run_models.py:282
 msgid "完成后{action}"
-msgstr ""
+msgstr "Sau khi xong thì {action}"
 
 #: app/run_interface.py:106
 msgid "完成后操作：{action}，{seconds} 秒后执行"
-msgstr ""
+msgstr "Thao tác sau khi xong: {action}, thực hiện sau {seconds} giây"
 
 #: app/content/run_models.py:388
 msgid "定时计划已删除"
-msgstr ""
+msgstr "Đã xóa lịch hẹn giờ"
 
 #: app/accounts/dialogs.py:141
 msgid "密码"
-msgstr ""
+msgstr "Mật khẩu"
 
 #: module/accounts/differences.py:86
 msgid "差分宇宙队伍类型"
-msgstr ""
+msgstr "Loại đội Vũ Trụ Phân Kỳ"
 
 #: app/accounts/detail.py:247
 msgid "已保存"
-msgstr ""
+msgstr "Đã lưu"
 
 #: app/accounts/switcher.py:93
 msgid "已保存的账号"
-msgstr ""
+msgstr "Tài khoản đã lưu"
 
 #: app/content/account_model.py:411
 msgid "已切换查看的账号，下次运行时切换登录"
-msgstr ""
+msgstr "Đã chuyển tài khoản đang xem, lần chạy sau sẽ đổi đăng nhập"
 
 #: app/content/account_model.py:418
 msgid "已切换登录"
-msgstr ""
+msgstr "Đã đổi đăng nhập"
 
 #: app/accounts_interface.py:277
 msgid "已加密保存"
-msgstr ""
+msgstr "Đã mã hóa và lưu"
 
 #: app/content/run_models.py:319
 msgid "已启用 {count} 个按时计划"
-msgstr ""
+msgstr "Đã bật {count} lịch chạy theo giờ"
 
 #: module/accounts/reasons.py:5
 msgid "已有任务在运行"
-msgstr ""
+msgstr "Đã có nhiệm vụ đang chạy"
 
 #: app/run/schedule.py:331
 msgid "已有任务在运行时"
-msgstr ""
+msgstr "Khi đã có nhiệm vụ đang chạy"
 
 #: app/accounts/dialogs.py:109
 msgid "已经保存过，会更新它的登录快照"
-msgstr ""
+msgstr "Đã lưu trước đó, sẽ cập nhật ảnh chụp đăng nhập của nó"
 
 #: app/run/cards.py:384
 msgid "已运行 {time}"
-msgstr ""
+msgstr "Đã chạy {time}"
 
 #: app/content/account_model.py:268
 msgid "开拓者"
-msgstr ""
+msgstr "Nhà Khai Phá"
 
 #: module/accounts/differences.py:86
 msgid "开拓者名称"
-msgstr ""
+msgstr "Tên Nhà Khai Phá"
 
 #: app/content/account_model.py:432
 msgid "当前没有可轮流运行的账号"
-msgstr ""
+msgstr "Hiện không có tài khoản nào để chạy luân phiên"
 
 #: app/accounts/detail.py:163
 msgid "当前登录"
-msgstr ""
+msgstr "Đang đăng nhập"
 
 #: app/run_interface.py:182
 msgid "当前运行"
-msgstr ""
+msgstr "Lần chạy hiện tại"
 
 #: module/accounts/reasons.py:5
 msgid "当前运行方式不支持按账号运行"
-msgstr ""
+msgstr "Cách chạy hiện tại không hỗ trợ chạy theo tài khoản"
 
 #: app/run/stepper.py:18
 msgid "待执行"
-msgstr ""
+msgstr "Chờ chạy"
 
 #: app/run/cards.py:364
 msgid "恢复"
-msgstr ""
+msgstr "Khôi phục"
 
 #: app/accounts/detail.py:312
 msgid "恢复共享"
-msgstr ""
+msgstr "Khôi phục theo phương án chung"
 
 #: app/accounts/dialogs.py:138
 msgid "手机号、邮箱或用户名"
-msgstr ""
+msgstr "Số điện thoại, email hoặc tên người dùng"
 
 #: app/accounts/dialogs.py:157
 msgid "打开多账号轮流？"
-msgstr ""
+msgstr "Bật luân phiên nhiều tài khoản?"
 
 #: app/run/history.py:232
 msgid "打开日志文件"
-msgstr ""
+msgstr "Mở tệp nhật ký"
 
 #: app/accounts/detail.py:176
 msgid "打开账号文件夹"
-msgstr ""
+msgstr "Mở thư mục tài khoản"
 
 #: app/content/account_model.py:387
 msgid "找不到指定账号"
-msgstr ""
+msgstr "Không tìm thấy tài khoản đã chỉ định"
 
 #: app/accounts/detail.py:165
 msgid "把这个账号的登录信息写回游戏，需要先退出游戏"
 msgstr ""
+"Ghi thông tin đăng nhập của tài khoản này vào game, cần thoát game trước"
 
 #: module/accounts/differences.py:86
 msgid "拟造花萼（金）偏好地区"
-msgstr ""
+msgstr "Khu vực ưu tiên cho Đài Hoa (Vàng)"
 
 #: app/schedule_dialog.py:320
 msgid "指定的账号不可用"
-msgstr ""
+msgstr "Tài khoản đã chỉ định không dùng được"
 
 #: app/content/run_controller.py:606
 msgid "指定的账号不可用，本次任务已跳过"
-msgstr ""
+msgstr "Tài khoản đã chỉ định không dùng được, đã bỏ qua nhiệm vụ lần này"
 
 #: app/content/run_models.py:270
 msgid "指定的账号不可用，计划将跳过"
-msgstr ""
+msgstr "Tài khoản đã chỉ định không dùng được, lịch này sẽ bị bỏ qua"
 
 #: app/content/run_models.py:284
 msgid "推送通知"
-msgstr ""
+msgstr "Gửi thông báo"
 
 #: app/accounts_interface.py:193
 msgid "操作没有完成，详情见日志"
-msgstr ""
+msgstr "Thao tác chưa hoàn tất, xem chi tiết trong nhật ký"
 
 #: app/run/cards.py:26
 msgid "收尾中"
-msgstr ""
+msgstr "Đang hoàn tất"
 
 #: app/content/account_model.py:286
 msgid "无法读写账号文件或登录信息：{error}"
-msgstr ""
+msgstr "Không đọc ghi được tệp tài khoản hoặc thông tin đăng nhập: {error}"
 
 #: app/accounts/detail.py:238
 msgid "时间未知"
-msgstr ""
+msgstr "Không rõ thời gian"
 
 #: app/run/history.py:29
 msgid "昨天"
-msgstr ""
+msgstr "Hôm qua"
 
 #: app/run/schedule.py:226
 msgid "更多"
-msgstr ""
+msgstr "Thêm"
 
 #: app/accounts/detail.py:471
 msgid "最近 7 天"
-msgstr ""
+msgstr "7 ngày gần đây"
 
 #: app/content/account_model.py:272
 msgid "未保存账号"
-msgstr ""
+msgstr "Tài khoản chưa lưu"
 
 #: module/overview/run_data.py:190
 msgid "未完成"
-msgstr ""
+msgstr "Chưa hoàn thành"
 
 #: app/run/cards.py:364
 msgid "本次不执行"
-msgstr ""
+msgstr "Lần này không chạy"
 
 #: app/pages/decorations.py:100
 msgid "本账号独有"
-msgstr ""
+msgstr "Riêng tài khoản này"
 
 #: app/run/history.py:226
 msgid "查看截图"
-msgstr ""
+msgstr "Xem ảnh chụp"
 
 #: app/run/history.py:227
 msgid "查看整轮"
-msgstr ""
+msgstr "Xem cả lượt"
 
 #: app/run_interface.py:113
 msgid "查看记录"
-msgstr ""
+msgstr "Xem bản ghi"
 
 #: app/content/account_model.py:231
 msgid "桌面分身中账号页只读，请在主桌面管理账号"
 msgstr ""
+"Trong phân thân màn hình, trang tài khoản chỉ đọc, vui lòng quản lý tài "
+"khoản ở màn hình chính"
 
 #: app/accounts/detail.py:158
 msgid "正在使用"
-msgstr ""
+msgstr "Đang dùng"
 
 #: app/run/cards.py:25
 msgid "正在停止"
-msgstr ""
+msgstr "Đang dừng"
 
 #: app/content/account_model.py:313
 msgid "正在处理账号操作"
-msgstr ""
+msgstr "Đang xử lý thao tác tài khoản"
 
 #: app/content/account_model.py:293
 msgid "正在处理账号操作，请稍后再试"
-msgstr ""
+msgstr "Đang xử lý thao tác tài khoản, vui lòng thử lại sau"
 
 #: app/run/cards.py:25
 msgid "正在暂停"
-msgstr ""
+msgstr "Đang tạm dừng"
 
 #: app/main_window.py:850
 msgid "正在查看「{name}」"
-msgstr ""
+msgstr "Đang xem \"{name}\""
 
 #: app/accounts/editing.py:37
 msgid "正在编辑「{name}」的独立方案"
-msgstr ""
+msgstr "Đang sửa phương án riêng của \"{name}\""
 
 #: module/accounts/status.py:15
 msgid "正在运行"
-msgstr ""
+msgstr "Đang chạy"
 
 #: app/content/account_model.py:373
 msgid "此账号正在运行或等待轮流，暂时无法删除"
 msgstr ""
+"Tài khoản này đang chạy hoặc đang chờ luân phiên, tạm thời không xóa được"
 
 #: app/content/account_model.py:426
 msgid "此账号现在无法运行"
-msgstr ""
+msgstr "Tài khoản này hiện không chạy được"
 
 #: app/accounts/panel.py:57
 msgid "每个账号使用自己的任务方案和完成状态，定时运行按下面的顺序依次切换"
 msgstr ""
+"Mỗi tài khoản dùng phương án nhiệm vụ và trạng thái hoàn thành riêng, chạy "
+"hẹn giờ sẽ đổi lần lượt theo thứ tự bên dưới"
 
 #: app/accounts_interface.py:108
 msgid "每个账号有自己的登录和任务方案，可以按顺序轮流运行"
 msgstr ""
+"Mỗi tài khoản có thông tin đăng nhập và phương án nhiệm vụ riêng, có thể "
+"chạy luân phiên theo thứ tự"
 
 #: app/run/cards.py:337
 msgid "没有任务在运行"
-msgstr ""
+msgstr "Không có nhiệm vụ nào đang chạy"
 
 #: app/accounts/detail.py:429
 msgid "没有完整运行"
-msgstr ""
+msgstr "Chưa có lần Chạy toàn bộ nào"
 
 #: app/pages/decorations.py:118
 msgid "没有恢复共享"
-msgstr ""
+msgstr "Chưa khôi phục theo phương án chung"
 
 #: app/accounts/dialogs.py:103
 msgid "没有检测到登录"
-msgstr ""
+msgstr "Không phát hiện đăng nhập"
 
 #: module/accounts/reasons.py:5
 msgid "没有检测到账号登录"
-msgstr ""
+msgstr "Không phát hiện tài khoản đăng nhập"
 
 #: app/accounts_interface.py:141
 msgid "没有登录快照"
-msgstr ""
+msgstr "Không có ảnh chụp đăng nhập"
 
 #: app/run/schedule.py:330
 msgid "添加后，到点会自动运行任务、流程或外部程序"
 msgstr ""
+"Sau khi thêm, đến giờ sẽ tự chạy nhiệm vụ, quy trình hoặc chương trình ngoài"
 
 #: app/run/schedule.py:328
 msgid "添加定时计划"
-msgstr ""
+msgstr "Thêm lịch hẹn giờ"
 
 #: app/accounts/dialogs.py:68
 msgid "添加账号"
-msgstr ""
+msgstr "Thêm tài khoản"
 
 #: app/accounts/dialogs.py:174
 msgid "清除"
-msgstr ""
+msgstr "Xóa"
 
 #: app/accounts/detail.py:221
 msgid "清除保存的密码"
-msgstr ""
+msgstr "Xóa mật khẩu đã lưu"
 
 #: app/accounts_interface.py:242
 msgid "清除游戏登录信息"
-msgstr ""
+msgstr "Xóa thông tin đăng nhập game"
 
 #: app/accounts_interface.py:112
 msgid "清除游戏登录信息…"
-msgstr ""
+msgstr "Xóa thông tin đăng nhập game…"
 
 #: app/accounts/dialogs.py:174
 msgid "清除游戏登录信息？"
-msgstr ""
+msgstr "Xóa thông tin đăng nhập game?"
 
 #: module/accounts/reasons.py:5
 msgid "游戏仍在运行"
-msgstr ""
+msgstr "Game vẫn đang chạy"
 
 #: app/accounts/detail.py:262
 msgid "游戏客户端"
-msgstr ""
+msgstr "Client game"
 
 #: app/accounts/dialogs.py:109
 msgid "游戏当前登录的账号"
-msgstr ""
+msgstr "Tài khoản đang đăng nhập trong game"
 
 #: app/content/account_model.py:412
 msgid "游戏或任务仍在运行，请结束后再切换登录"
 msgstr ""
+"Game hoặc nhiệm vụ vẫn đang chạy, vui lòng kết thúc rồi mới đổi đăng nhập"
 
 #: app/accounts/detail.py:268
 msgid "游戏每日刷新时间"
-msgstr ""
+msgstr "Thời gian làm mới hằng ngày của game"
 
 #: app/accounts/detail.py:242
 msgid "游戏登录快照"
-msgstr ""
+msgstr "Ảnh chụp đăng nhập game"
 
 #: app/accounts/detail.py:472
 msgid "点击某天查看当次运行"
-msgstr ""
+msgstr "Bấm vào một ngày để xem lần chạy đó"
 
 #: app/accounts/detail.py:364
 msgid "独立方案"
-msgstr ""
+msgstr "Phương án riêng"
 
 #: app/accounts/detail.py:361
 msgid "独立方案从共享方案复制而来，只记录与共享方案不同的地方；共享方案更新时，未改动的项目会一起更新"
 msgstr ""
+"Phương án riêng được sao chép từ phương án chung, chỉ ghi lại chỗ khác với "
+"phương án chung; khi phương án chung cập nhật, các mục chưa sửa sẽ cập nhật "
+"theo"
 
 #: app/run/history.py:318
 msgid "用时 {time}"
-msgstr ""
+msgstr "Mất {time}"
 
 #: app/accounts/detail.py:232
 msgid "登录"
-msgstr ""
+msgstr "Đăng nhập"
 
 #: module/accounts/reasons.py:5
 msgid "登录信息写入失败"
-msgstr ""
+msgstr "Ghi thông tin đăng nhập thất bại"
 
 #: app/accounts_interface.py:228
 msgid "登录已保存"
-msgstr ""
+msgstr "Đã lưu thông tin đăng nhập"
 
 #: app/accounts/detail.py:236
 msgid "登录已过期。在游戏里重新登录这个账号，完全进入游戏后点「重新保存」。"
 msgstr ""
+"Phiên đăng nhập đã hết hạn. Hãy đăng nhập lại tài khoản này trong game, vào "
+"hẳn trong game rồi bấm \"Lưu lại\"."
 
 #: module/accounts/reasons.py:5
 msgid "登录快照损坏或不属于这个账号"
-msgstr ""
+msgstr "Ảnh chụp đăng nhập bị hỏng hoặc không thuộc tài khoản này"
 
 #: module/accounts/reasons.py:5
 msgid "登录的 UID 与指定账号不符"
-msgstr ""
+msgstr "UID đang đăng nhập không khớp với tài khoản đã chỉ định"
 
 #: app/content/account_model.py:264
 msgid "登录过期"
-msgstr ""
+msgstr "Đăng nhập hết hạn"
 
 #: app/accounts/detail.py:245
 msgid "登录过期时自动填写账号密码"
-msgstr ""
+msgstr "Tự điền tài khoản mật khẩu khi đăng nhập hết hạn"
 
 #: app/run/schedule.py:403
 msgid "确定删除「{name}」吗？"
-msgstr ""
+msgstr "Bạn có chắc muốn xóa \"{name}\"?"
 
 #: module/accounts/differences.py:31
 msgid "第 {level} 层"
-msgstr ""
+msgstr "Tầng {level}"
 
 #: app/run/cards.py:28
 msgid "等待中"
-msgstr ""
+msgstr "Đang chờ"
 
 #: app/accounts/switcher.py:136
 msgid "管理账号与轮流顺序"
-msgstr ""
+msgstr "Quản lý tài khoản và thứ tự luân phiên"
 
 #: app/run/cards.py:375
 msgid "继续"
-msgstr ""
+msgstr "Tiếp tục"
 
 #: app/content/run_controller.py:2212
 msgid "继续执行：{task}"
-msgstr ""
+msgstr "Tiếp tục chạy: {task}"
 
 #: app/schedule_dialog.py:111
 msgid "编辑定时计划"
-msgstr ""
+msgstr "Sửa lịch hẹn giờ"
 
 #: app/accounts/detail.py:387
 msgid "编辑此账号的任务"
-msgstr ""
+msgstr "Sửa nhiệm vụ của tài khoản này"
 
 #: app/accounts_interface.py:97
 msgid "自动填写"
-msgstr ""
+msgstr "Tự điền"
 
 #: app/run/log_view.py:22
 msgid "警告"
-msgstr ""
+msgstr "Cảnh báo"
 
 #: app/run/log_view.py:249
 msgid "警告和错误"
-msgstr ""
+msgstr "Cảnh báo và lỗi"
 
 #: app/content/run_models.py:392
 msgid "计划未能启动，请查看运行日志"
-msgstr ""
+msgstr "Lịch hẹn giờ không khởi động được, vui lòng xem nhật ký chạy"
 
 #: app/main_window.py:1396
 msgid "请为这个账号设置同一服务器的游戏路径"
-msgstr ""
+msgstr "Vui lòng đặt đường dẫn game cùng server cho tài khoản này"
 
 #: app/accounts/dialogs.py:104
 msgid "请先启动游戏并登录要添加的账号，进入游戏后点「重新检测」。"
 msgstr ""
+"Vui lòng khởi động game và đăng nhập tài khoản cần thêm trước, vào game rồi "
+"bấm \"Kiểm tra lại\"."
 
 #: app/accounts/dialogs.py:93
 msgid "请先完全进入游戏（看到角色）再添加。否则读到的是上一个账号的 UID，保存的登录和账号会对不上。"
 msgstr ""
+"Vui lòng vào hẳn trong game (thấy nhân vật) rồi mới thêm. Nếu không sẽ đọc "
+"phải UID của tài khoản trước, thông tin đăng nhập đã lưu và tài khoản sẽ "
+"không khớp."
 
 #: app/pages/decorations.py:118
 msgid "请在账号页的任务方案里恢复"
-msgstr ""
+msgstr "Vui lòng khôi phục trong phương án nhiệm vụ ở trang tài khoản"
 
 #: app/accounts_interface.py:55
 msgid "调整顺序"
-msgstr ""
+msgstr "Sắp xếp lại"
 
 #: app/run/log_view.py:22
 msgid "调试"
-msgstr ""
+msgstr "Gỡ lỗi"
 
 #: module/accounts/reasons.py:5
 msgid "账号任务失败"
-msgstr ""
+msgstr "Nhiệm vụ tài khoản thất bại"
 
 #: app/accounts/account_list.py:132
 msgid "账号列表"
-msgstr ""
+msgstr "Danh sách tài khoản"
 
 #: module/accounts/reasons.py:5
 msgid "账号和客户端服务器不符"
-msgstr ""
+msgstr "Server của tài khoản và client không khớp"
 
 #: app/content/account_model.py:356
 msgid "账号和密码都需要填写"
-msgstr ""
+msgstr "Cần điền cả tài khoản và mật khẩu"
 
 #: app/accounts_interface.py:96
 msgid "账号密码"
-msgstr ""
+msgstr "Tài khoản và mật khẩu"
 
 #: module/search/__init__.py:101
 msgid "账号密码自动填写"
-msgstr ""
+msgstr "Tự điền tài khoản và mật khẩu"
 
 #: app/accounts_interface.py:290
 msgid "账号已删除"
-msgstr ""
+msgstr "Đã xóa tài khoản"
 
 #: app/content/account_model.py:309
 msgid "账号操作未完成"
-msgstr ""
+msgstr "Thao tác tài khoản chưa hoàn tất"
 
 #: app/content/account_model.py:291
 msgid "账号资料当前只读"
-msgstr ""
+msgstr "Dữ liệu tài khoản hiện chỉ đọc"
 
 #: module/accounts/reasons.py:5
 msgid "账号运行超时"
-msgstr ""
+msgstr "Tài khoản chạy quá thời gian"
 
 #: app/schedule_dialog.py:308
 msgid "账号："
-msgstr ""
+msgstr "Tài khoản:"
 
 #: app/run/cards.py:28
 msgid "超时"
-msgstr ""
+msgstr "Quá thời gian"
 
 #: app/content/run_models.py:286
 msgid "超时 {minutes} 分钟"
-msgstr ""
+msgstr "Quá thời gian {minutes} phút"
 
 #: app/accounts/detail.py:271
 msgid "跟随设置（{hour}:00）"
-msgstr ""
+msgstr "Theo cài đặt ({hour}:00)"
 
 #: app/run/cards.py:320
 msgid "跳过当前账号"
-msgstr ""
+msgstr "Bỏ qua tài khoản hiện tại"
 
 #: app/accounts_interface.py:110
 msgid "轮流运行全部"
-msgstr ""
+msgstr "Chạy luân phiên tất cả"
 
 #: module/accounts/reasons.py:5
 msgid "轮流运行收尾失败"
-msgstr ""
+msgstr "Hoàn tất chạy luân phiên thất bại"
 
 #: module/accounts/reasons.py:5
 msgid "轮流运行进程已退出"
-msgstr ""
+msgstr "Tiến trình chạy luân phiên đã thoát"
 
 #: app/accounts/switcher.py:96
 msgid "轮流运行：关"
-msgstr ""
+msgstr "Chạy luân phiên: tắt"
 
 #: app/accounts/switcher.py:96
 msgid "轮流运行：开"
-msgstr ""
+msgstr "Chạy luân phiên: bật"
 
 #: module/accounts/reasons.py:35
 msgid "运行未完成"
-msgstr ""
+msgstr "Lần chạy chưa hoàn tất"
 
 #: app/navigation.py:78
 msgid "运行记录"
-msgstr ""
+msgstr "Lịch sử chạy"
 
 #: app/run/history.py:229
 msgid "运行过的任务会按天列在这里，可以查看步骤、原因和日志。"
 msgstr ""
+"Các nhiệm vụ đã chạy được liệt kê theo ngày ở đây, có thể xem các bước, "
+"nguyên nhân và nhật ký."
 
 #: module/overview/run_data.py:193
 msgid "运行进程已退出"
-msgstr ""
+msgstr "Tiến trình chạy đã thoát"
 
 #: app/run/schedule.py:120
 msgid "还有 {count} 项"
-msgstr ""
+msgstr "Còn {count} mục"
 
 #: app/accounts/detail.py:234
 msgid "还没有保存登录。在游戏里登录这个账号，完全进入游戏后点「保存」。"
 msgstr ""
+"Chưa lưu thông tin đăng nhập. Hãy đăng nhập tài khoản này trong game, vào "
+"hẳn trong game rồi bấm \"Lưu\"."
 
 #: app/accounts/empty.py:82
 msgid "还没有保存账号"
-msgstr ""
+msgstr "Chưa lưu tài khoản nào"
 
 #: app/content/run_models.py:320
 msgid "还没有启用的计划"
-msgstr ""
+msgstr "Chưa có lịch nào được bật"
 
 #: app/accounts/detail.py:382
 msgid "还没有和共享方案不同的设置。在任务页修改的内容只对这个账号生效。"
 msgstr ""
+"Chưa có cài đặt nào khác phương án chung. Nội dung sửa ở trang Nhiệm vụ chỉ "
+"áp dụng cho tài khoản này."
 
 #: app/run/schedule.py:329
 msgid "还没有定时计划"
-msgstr ""
+msgstr "Chưa có lịch hẹn giờ"
 
 #: app/run/history.py:228
 msgid "还没有运行记录"
-msgstr ""
+msgstr "Chưa có lịch sử chạy"
 
 #: app/pages/tasks.py:90
 msgid "这个账号改过，和共享方案不同"
-msgstr ""
+msgstr "Tài khoản này đã được sửa, khác với phương án chung"
 
 #: app/accounts/detail.py:261
 msgid "这个账号是{server}，和「运行方式」里的游戏客户端不同，需要单独选择。"
 msgstr ""
+"Tài khoản này thuộc {server}, khác với client game trong \"Cách chạy\", cần "
+"chọn riêng."
 
 #: app/accounts/detail.py:380
 msgid "这个账号有 {count} 项独立设置，切回独立方案后会恢复。"
 msgstr ""
+"Tài khoản này có {count} cài đặt riêng, chuyển lại phương án riêng sẽ khôi "
+"phục chúng."
 
 #: app/navigation.py:78
 msgid "这条运行记录已清理"
-msgstr ""
+msgstr "Bản ghi lần chạy này đã bị dọn"
 
 #: app/accounts/panel.py:74
 msgid "这里保存的是本地客户端的登录快照，换号时不用重新登录。打开上面的开关后，可以按顺序轮流运行。"
 msgstr ""
+"Ở đây lưu ảnh chụp đăng nhập của client cục bộ, khi đổi tài khoản không cần "
+"đăng nhập lại. Bật công tắc ở trên thì có thể chạy luân phiên theo thứ tự."
 
 #: module/overview/labels.py:10
 msgid "退出游戏"
-msgstr ""
+msgstr "Thoát game"
 
 #: app/accounts/detail.py:267
 msgid "选择…"
-msgstr ""
+msgstr "Chọn…"
 
 #: app/accounts_interface.py:232
 msgid "选择游戏客户端"
-msgstr ""
+msgstr "Chọn client game"
 
 #: app/accounts/detail.py:428
 msgid "部分完成"
-msgstr ""
+msgstr "Hoàn thành một phần"
 
 #: app/accounts/detail.py:243
 msgid "重新保存"
-msgstr ""
+msgstr "Lưu lại"
 
 #: app/accounts/detail.py:220
 msgid "重新填写…"
-msgstr ""
+msgstr "Điền lại…"
 
 #: app/accounts/dialogs.py:76
 msgid "重新检测"
-msgstr ""
+msgstr "Kiểm tra lại"
 
 #: app/run/log_view.py:247
 msgid "重要信息"
-msgstr ""
+msgstr "Thông tin quan trọng"
 
 #: app/run/schedule.py:332
 msgid "链式任务失败后"
-msgstr ""
+msgstr "Khi nhiệm vụ nối tiếp thất bại"
 
 #: module/accounts/differences.py:79
 msgid "队伍 {number}"
-msgstr ""
+msgstr "Đội {number}"
 
 #: module/accounts/reasons.py:5
 msgid "需要先完成首次使用确认"
-msgstr ""
+msgstr "Cần hoàn tất xác nhận lần đầu sử dụng trước"
 
 #: module/accounts/status.py:15
 msgid "需要设置游戏路径"
-msgstr ""
+msgstr "Cần đặt đường dẫn game"
 
 #: app/accounts/detail.py:247
 msgid "需要重新保存"
-msgstr ""
+msgstr "Cần lưu lại"
 
 #: app/run/cards.py:357
 msgid "（{index} / {total}）"
-msgstr ""
+msgstr "({index} / {total})"
 
 #: app/accounts/detail.py:241
 msgid "，运行结束后自动更新"
-msgstr ""
+msgstr ", tự cập nhật sau khi chạy xong"
 
 #: module/accounts/store.py:22
 msgid "账号列表曾经损坏，已按登录快照重建，损坏的副本留在账号文件夹里"
 msgstr ""
+"Danh sách tài khoản từng bị hỏng, đã dựng lại theo ảnh chụp đăng nhập, bản "
+"bị hỏng vẫn nằm trong thư mục tài khoản"
 
 #: module/accounts/store.py:23
 msgid "{account} 的 {name} 曾经损坏，已从空数据开始，损坏的副本留在账号文件夹里"
 msgstr ""
+"{name} của {account} từng bị hỏng, đã bắt đầu lại từ dữ liệu trống, bản bị "
+"hỏng vẫn nằm trong thư mục tài khoản"
 
 #: module/accounts/store.py:24
 msgid "旧账号名称无法读取，可重新命名"
-msgstr ""
+msgstr "Không đọc được tên tài khoản cũ, có thể đặt tên lại"
 
 #: module/accounts/store.py:25
 msgid "部分登录快照无法校验，请在客户端重新保存"
 msgstr ""
+"Một số ảnh chụp đăng nhập không kiểm tra được, vui lòng lưu lại từ client"
 
 #: module/accounts/store.py:26
 msgid "旧快照损坏，已保留此前可用的备份"
-msgstr ""
+msgstr "Ảnh chụp cũ bị hỏng, đã giữ lại bản sao lưu dùng được trước đó"
 
 #: module/accounts/store.py:27
 msgid "暂时无法整理账号目录，本次按只读方式显示资料"
 msgstr ""
+"Tạm thời không sắp xếp được thư mục tài khoản, lần này hiển thị dữ liệu ở "
+"chế độ chỉ đọc"
 
 #: module/accounts/store.py:28
 msgid "部分旧账号文件尚未转换，原件已保留，下次打开时重试"
 msgstr ""
+"Một số tệp tài khoản cũ chưa được chuyển đổi, tệp gốc đã được giữ lại, lần "
+"mở sau sẽ thử lại"
 
 #: module/accounts/store.py:29
 msgid "旧账号缺少登录快照，相关文件已保留"
 msgstr ""
+"Tài khoản cũ thiếu ảnh chụp đăng nhập, các tệp liên quan đã được giữ lại"
 
 #: module/accounts/store.py:30
 msgid "{name} 损坏，已按空数据读取"
-msgstr ""
+msgstr "{name} bị hỏng, đã đọc như dữ liệu trống"
 
 #: module/accounts/store.py:31
 msgid "{name} 暂时无法留存损坏副本，请稍后重试"
 msgstr ""
+"Tạm thời không giữ được bản sao bị hỏng của {name}, vui lòng thử lại sau"
 
 #: app/setup/steps.py:205
 msgid "Epic 渠道版需要从 Epic 启动，请提前在 Epic 里登录"
-msgstr ""
+msgstr "Bản Epic cần khởi động từ Epic, vui lòng đăng nhập Epic trước"
 
 #: app/content/setup_model.py:52
 msgid "Epic 游戏商城"
-msgstr ""
+msgstr "Epic Games Store"
 
 #: app/setup/steps.py:26
 msgid "Windows、macOS、Linux 都能用"
-msgstr ""
+msgstr "Dùng được trên Windows, macOS và Linux"
 
 #: app/content/setup_model.py:404
 msgid "{days} {time}"
-msgstr ""
+msgstr "{days} lúc {time}"
 
 #: module/setup/run_plan.py:228
 msgid "{error}；恢复原开机启动设置失败：{reason}"
 msgstr ""
+"{error}; khôi phục cài đặt khởi động cùng máy ban đầu thất bại: {reason}"
 
 #: module/setup/tasks.py:108
 msgid "{minutes} 分钟–{hours} 小时"
-msgstr ""
+msgstr "{minutes} phút–{hours} giờ"
 
 #: app/content/setup_model.py:428
 msgid "{names}等 {count} 项"
-msgstr ""
+msgstr "{count} mục gồm {names}"
 
 #: app/content/setup_model.py:424
 msgid "{task}（{category} · {name}）"
-msgstr ""
+msgstr "{task} ({category} · {name})"
 
 #: app/content/setup_model.py:432
 msgid "{when} 自动运行"
-msgstr ""
+msgstr "{when} tự động chạy"
 
 #: app/content/setup_model.py:436
 msgid "{when}，完成后{action}"
-msgstr ""
+msgstr "{when}, sau khi xong thì {action}"
 
 #: app/setup/dialog.py:84
 msgid "上一步"
-msgstr ""
+msgstr "Bước trước"
 
 #: app/setup/steps.py:417
 msgid "云·星穹铁道在浏览器里运行，登录一次就能一直用。"
 msgstr ""
+"Cloud Star Rail chạy trong trình duyệt, đăng nhập một lần là dùng mãi."
 
 #: app/content/setup_model.py:413
 msgid "什么时候运行"
-msgstr ""
+msgstr "Thời gian chạy"
 
 #: app/setup/steps.py:564
 msgid "什么时候运行？"
-msgstr ""
+msgstr "Khi nào thì chạy?"
 
 #: app/setup/dialog.py:79
 msgid "以后再设置"
-msgstr ""
+msgstr "Để sau cài đặt"
 
 #: app/setup/steps.py:118
 msgid "以后可以在「设置 › 运行方式」更换。"
-msgstr ""
+msgstr "Sau này có thể đổi trong \"Cài đặt › Cách chạy\"."
 
 #: app/setup/steps.py:703
 msgid "任务完成或失败时告诉你。可以跳过，以后在「设置 › 消息推送」添加。"
 msgstr ""
+"Báo cho bạn khi nhiệm vụ hoàn thành hoặc thất bại. Có thể bỏ qua, sau này "
+"thêm trong \"Cài đặt › Gửi thông báo\"."
 
 #: app/setup/steps.py:702
 msgid "做完了怎么通知你？"
-msgstr ""
+msgstr "Làm xong thì báo bạn bằng cách nào?"
 
 #: app/setup/steps.py:447
 msgid "先跳过"
-msgstr ""
+msgstr "Tạm bỏ qua"
 
 #: app/content/setup_model.py:301
 msgid "全部打开"
-msgstr ""
+msgstr "Bật tất cả"
 
 #: app/setup/steps.py:210
 msgid "关闭 HDR、N 卡滤镜、帧率显示和微星小飞机等悬浮窗"
 msgstr ""
+"Tắt HDR, bộ lọc card NVIDIA, hiển thị FPS và các cửa sổ nổi như MSI "
+"Afterburner"
 
 #: app/setup/steps.py:412
 msgid "准备云游戏"
-msgstr ""
+msgstr "Chuẩn bị game đám mây"
 
 #: app/setup/steps.py:23
 msgid "分辨率会自动调成 1920×1080，不用自己改"
-msgstr ""
+msgstr "Độ phân giải sẽ tự chỉnh về 1920×1080, không cần tự đổi"
 
 #: module/search/terms.py:7
 msgid "初始化"
-msgstr ""
+msgstr "Khởi tạo"
 
 #: app/setup/steps.py:572
 msgid "到点自动开始，需要小助手保持打开。"
-msgstr ""
+msgstr "Đến giờ tự bắt đầu, cần để trợ lý luôn mở."
 
 #: app/setup/steps.py:654
 msgid "{hint}另外还有 {count} 个启用的定时计划，可以在「运行」页调整。"
 msgstr ""
+"{hint} Ngoài ra còn {count} lịch hẹn giờ đang bật, có thể chỉnh ở trang "
+"\"Chạy\"."
 
 #: app/content/setup_model.py:301
 msgid "只做日常"
-msgstr ""
+msgstr "Chỉ làm hằng ngày"
 
 #: app/setup/steps.py:29
 msgid "只支持清体力、每日实训、领取奖励和历战余响"
 msgstr ""
+"Chỉ hỗ trợ tiêu thể lực, Huấn luyện hằng ngày, nhận thưởng và Dư Âm Chiến "
+"Trận"
 
 #: app/content/setup_model.py:382
 msgid "只有 Windows 通知"
-msgstr ""
+msgstr "Chỉ có thông báo Windows"
 
 #: app/main_window.py:790
 msgid "可以在「设置 › 高级」重新打开向导"
-msgstr ""
+msgstr "Có thể mở lại trình hướng dẫn trong \"Cài đặt › Nâng cao\""
 
 #: app/setup/steps.py:564
 msgid "可以自己点，也可以让小助手按时开始。"
-msgstr ""
+msgstr "Có thể tự bấm, cũng có thể để trợ lý bắt đầu đúng giờ."
 
 #: app/setup/steps.py:299
 msgid "可执行文件 (*.exe)"
-msgstr ""
+msgstr "Tệp thực thi (*.exe)"
 
 #: app/setup/dialog.py:236
 msgid "可跳过"
-msgstr ""
+msgstr "Có thể bỏ qua"
 
 #: module/search/terms.py:7
 msgid "向导"
-msgstr ""
+msgstr "Trình hướng dẫn"
 
 #: app/setup/steps.py:614
 msgid "国际服各服务器不同，请换算成电脑时间，用来判断今天做没做完"
 msgstr ""
+"Các server quốc tế khác nhau, vui lòng đổi sang giờ máy tính, dùng để xác "
+"định hôm nay đã làm xong chưa"
 
 #: app/setup/steps.py:335
 msgid "在后台运行，看不到画面；锄大地和模拟宇宙不支持"
 msgstr ""
+"Chạy nền, không thấy hình; càn quét bản đồ và Vũ Trụ Mô Phỏng không hỗ trợ"
 
 #: app/setup/steps.py:25
 msgid "在浏览器里运行，不占显卡，也可以无窗口运行"
 msgstr ""
+"Chạy trong trình duyệt, không tốn card đồ họa, cũng có thể chạy không cửa sổ"
 
 #: module/setup/tasks.py:46
 msgid "委托、邮件、无名勋礼、兑换码等"
-msgstr ""
+msgstr "Ủy thác, thư, Huân Chương Vô Danh, mã đổi quà..."
 
 #: app/setup/dialog.py:235
 msgid "安装位置或连接方式"
-msgstr ""
+msgstr "Vị trí cài đặt hoặc cách kết nối"
 
 #: app/setup/dialog.py:90
 msgid "完成"
-msgstr ""
+msgstr "Xong"
 
 #: module/setup/tasks.py:45
 msgid "完成实训，领取 500 活跃度奖励"
-msgstr ""
+msgstr "Hoàn thành huấn luyện, nhận thưởng 500 điểm năng động"
 
 #: app/setup/steps.py:715
 msgid "完成设置"
-msgstr ""
+msgstr "Hoàn tất cài đặt"
 
 #: app/content/setup_model.py:51
 msgid "官方启动器"
-msgstr ""
+msgstr "Launcher chính thức"
 
 #: app/setup/dialog.py:236
 msgid "定时与完成后操作"
-msgstr ""
+msgstr "Hẹn giờ và thao tác sau khi xong"
 
 #: app/setup/steps.py:651
 msgid "定时运行需要小助手保持打开，可以最小化到托盘；电脑不能睡眠。"
 msgstr ""
+"Chạy hẹn giờ cần để trợ lý luôn mở, có thể thu nhỏ xuống khay; máy tính "
+"không được ngủ."
 
 #: app/setup/steps.py:338
 msgid "小助手会打开浏览器，请在里面登录米哈游账号，之后会记住登录"
 msgstr ""
+"Trợ lý sẽ mở trình duyệt, hãy đăng nhập tài khoản HoYoverse trong đó, sau đó"
+" sẽ nhớ đăng nhập"
 
 #: app/setup/steps.py:421
 msgid "小助手需要知道 StarRail.exe 的位置，才能替你启动游戏。"
-msgstr ""
+msgstr "Trợ lý cần biết vị trí StarRail.exe mới khởi động game thay bạn được."
 
 #: module/setup/tasks.py:51
 msgid "差分宇宙积分"
-msgstr ""
+msgstr "Điểm Vũ Trụ Phân Kỳ"
 
 #: module/setup/tasks.py:79
 msgid "已启用体力计划，清体力时会按计划选择副本。"
 msgstr ""
+"Đã bật kế hoạch thể lực, khi tiêu thể lực sẽ chọn phó bản theo kế hoạch."
 
 #: module/setup/tasks.py:81
 msgid "已启用培养目标，清体力时会按培养目标选择副本。"
 msgstr ""
+"Đã bật mục tiêu bồi dưỡng, khi tiêu thể lực sẽ chọn phó bản theo mục tiêu "
+"bồi dưỡng."
 
 #: app/content/setup_model.py:381
 msgid "已添加 {names}"
-msgstr ""
+msgstr "Đã thêm {names}"
 
 #: app/content/setup_model.py:400
 msgid "已选 {count} 项"
-msgstr ""
+msgstr "Đã chọn {count} mục"
 
 #: app/setup/steps.py:599
 msgid "开始时间"
-msgstr ""
+msgstr "Thời gian bắt đầu"
 
 #: app/content/setup_model.py:52
 msgid "开始菜单"
-msgstr ""
+msgstr "Menu Start"
 
 #: module/setup/run_plan.py:210
 msgid "开机启动设置失败，请检查 Windows 计划任务权限后重试。"
 msgstr ""
+"Cài đặt khởi động cùng máy thất bại, vui lòng kiểm tra quyền Task Scheduler "
+"của Windows rồi thử lại."
 
 #: module/search/terms.py:7
 msgid "引导"
-msgstr ""
+msgstr "Hướng dẫn ban đầu"
 
 #: app/content/setup_model.py:178
 msgid "当前系统不支持这种运行方式。"
-msgstr ""
+msgstr "Hệ điều hành hiện tại không hỗ trợ cách chạy này."
 
 #: app/content/setup_model.py:51
 msgid "当前设置"
-msgstr ""
+msgstr "Cài đặt hiện tại"
 
 #: app/setup/steps.py:471
 msgid "快速选择"
-msgstr ""
+msgstr "Chọn nhanh"
 
 #: app/content/setup_model.py:407
 msgid "我自己点开始"
-msgstr ""
+msgstr "Tôi tự bấm bắt đầu"
 
 #: app/content/setup_model.py:53
 msgid "手动选择"
-msgstr ""
+msgstr "Tự chọn"
 
 #: app/setup/steps.py:384
 msgid "手机：在开发者选项打开 USB 调试，用数据线连接后允许调试"
 msgstr ""
+"Điện thoại: bật Gỡ lỗi USB trong Tùy chọn nhà phát triển, cắm cáp rồi cho "
+"phép gỡ lỗi"
 
 #: app/content/settings/advanced.py:25
 msgid "打开向导"
-msgstr ""
+msgstr "Mở trình hướng dẫn"
 
 #: app/setup/steps.py:570
 msgid "打开小助手，点总览的「开始完整运行」。"
-msgstr ""
+msgstr "Mở trợ lý, bấm \"Bắt đầu Chạy toàn bộ\" ở trang tổng quan."
 
 #: app/setup/steps.py:493
 msgid "打开的项目会加入「完整运行」，已经做完的会自动跳过。之后可以在「任务」页细调。"
 msgstr ""
+"Các mục được bật sẽ được đưa vào \"Chạy toàn bộ\", mục đã làm xong sẽ tự bỏ "
+"qua. Sau này có thể chỉnh chi tiết ở trang \"Nhiệm vụ\"."
 
 #: app/content/setup_model.py:413
 msgid "找到游戏"
-msgstr ""
+msgstr "Tìm game"
 
 #: module/setup/tasks.py:45
 msgid "把开拓力用在你选择的副本上"
-msgstr ""
+msgstr "Dùng Năng Lượng Khai Phá cho phó bản bạn chọn"
 
 #: module/setup/tasks.py:127
 msgid "按当前选择，每天大约 {daily}（按常见配置估算）。"
 msgstr ""
+"Theo lựa chọn hiện tại, mỗi ngày khoảng {daily} (ước tính theo cấu hình "
+"thông dụng)."
 
 #: module/setup/tasks.py:125
 msgid "按当前选择，每天大约 {daily}，周常每周另外 {weekly}（按常见配置估算）。"
 msgstr ""
+"Theo lựa chọn hiện tại, mỗi ngày khoảng {daily}, nhiệm vụ tuần thêm {weekly}"
+" mỗi tuần (ước tính theo cấu hình thông dụng)."
 
 #: app/setup/steps.py:756
 msgid "接下来点「开始完整运行」就可以，以后改主意随时再调。"
 msgstr ""
+"Tiếp theo chỉ cần bấm \"Bắt đầu Chạy toàn bộ\", sau này đổi ý thì chỉnh lại "
+"lúc nào cũng được."
 
 #: app/setup/steps.py:22
 msgid "支持全部任务，可以在前台运行，也可以设成后台运行，边挂机边用电脑"
 msgstr ""
+"Hỗ trợ mọi nhiệm vụ, có thể chạy ở cửa sổ chính, cũng có thể đặt chạy nền để"
+" vừa treo máy vừa dùng máy tính"
 
 #: module/search/terms.py:7
 msgid "新手"
-msgstr ""
+msgstr "Người mới"
 
 #: app/main_window.py:788
 msgid "无法保存设置"
-msgstr ""
+msgstr "Không lưu được cài đặt"
 
 #: app/content/setup_model.py:125
 msgid "无法保存设置：{error}"
-msgstr ""
+msgstr "Không lưu được cài đặt: {error}"
 
 #: app/main_window.py:769
 msgid "无法打开首次配置向导"
-msgstr ""
+msgstr "Không mở được trình hướng dẫn cài đặt lần đầu"
 
 #: app/setup/steps.py:335
 msgid "无窗口运行"
-msgstr ""
+msgstr "Chạy không cửa sổ"
 
 #: app/setup/steps.py:339
 msgid "无窗口运行时如果没有登录，会自动换成有窗口让你登录"
 msgstr ""
+"Khi chạy không cửa sổ mà chưa đăng nhập, sẽ tự chuyển sang có cửa sổ để bạn "
+"đăng nhập"
 
 #: app/content/setup_model.py:301
 msgid "日常 + 周常（推荐）"
-msgstr ""
+msgstr "Hằng ngày + hằng tuần (khuyến nghị)"
 
 #: app/setup/steps.py:602
 msgid "最小化到托盘，不会忘记打开"
-msgstr ""
+msgstr "Thu nhỏ xuống khay, không lo quên mở"
 
 #: app/content/setup_model.py:392
 msgid "有窗口"
-msgstr ""
+msgstr "Có cửa sổ"
 
 #: app/content/setup_model.py:134
 msgid "桌面分身正在使用设置，请回到主桌面并结束托管后打开向导。"
 msgstr ""
+"Phân thân màn hình đang dùng cài đặt, vui lòng quay lại màn hình chính và "
+"kết thúc giao quyền rồi mở trình hướng dẫn."
 
 #: app/setup/steps.py:385
 msgid "模拟器：填地址后点「连接」，MuMu 默认是 127.0.0.1:16384"
 msgstr ""
+"Trình giả lập: điền địa chỉ rồi bấm \"Kết nối\", MuMu mặc định là "
+"127.0.0.1:16384"
 
 #: app/setup/dialog.py:119
 msgid "欢迎使用三月七小助手"
-msgstr ""
+msgstr "Chào mừng bạn đến với Trợ lý March 7th"
 
 #: app/setup/steps.py:183
 msgid "正在查找游戏…"
-msgstr ""
+msgstr "Đang tìm game…"
 
 #: app/content/setup_model.py:331
 msgid "正在设置「{name}」的任务"
-msgstr ""
+msgstr "Đang cài đặt nhiệm vụ cho \"{name}\""
 
 #: app/content/setup_model.py:51
 msgid "正在运行的游戏"
-msgstr ""
+msgstr "Game đang chạy"
 
 #: app/setup/dialog.py:121
 msgid "每一步点「下一步」时保存"
-msgstr ""
+msgstr "Lưu mỗi khi bấm \"Tiếp\" ở từng bước"
 
 #: module/setup/tasks.py:47
 msgid "每周 3 次，优先消耗开拓力"
-msgstr ""
+msgstr "3 lần mỗi tuần, ưu tiên tiêu Năng Lượng Khai Phá"
 
 #: module/setup/tasks.py:47
 msgid "每周自动完成积分奖励"
-msgstr ""
+msgstr "Tự hoàn thành thưởng điểm mỗi tuần"
 
 #: app/content/setup_model.py:413
 msgid "每天做什么"
-msgstr ""
+msgstr "Mỗi ngày làm gì"
 
 #: app/setup/steps.py:571
 msgid "每天定时运行"
-msgstr ""
+msgstr "Chạy hẹn giờ hằng ngày"
 
 #: app/setup/steps.py:492
 msgid "每天想让小助手做什么？"
-msgstr ""
+msgstr "Mỗi ngày bạn muốn trợ lý làm gì?"
 
 #: app/setup/steps.py:599
 msgid "每天，按电脑时间"
-msgstr ""
+msgstr "Hằng ngày, theo giờ máy tính"
 
 #: module/setup/tasks.py:46
 msgid "每日签到和双倍掉落"
-msgstr ""
+msgstr "Điểm danh hằng ngày và rơi đồ nhân đôi"
 
 #: app/setup/steps.py:575
 msgid "每次登录后自动打开小助手，开始完整运行。"
-msgstr ""
+msgstr "Mỗi lần đăng nhập sẽ tự mở trợ lý và bắt đầu Chạy toàn bộ."
 
 #: app/setup/steps.py:261
 msgid "没有自动找到游戏，请选择安装目录里的 StarRail.exe。也可以先跳过，以后在「设置 › 运行方式」设置。"
 msgstr ""
+"Không tự tìm thấy game, vui lòng chọn StarRail.exe trong thư mục cài đặt. "
+"Cũng có thể tạm bỏ qua, sau này cài đặt trong \"Cài đặt › Cách chạy\"."
 
 #: app/content/setup_model.py:382
 msgid "没有通知"
-msgstr ""
+msgstr "Không thông báo"
 
 #: app/setup/steps.py:334
 msgid "浏览器"
-msgstr ""
+msgstr "Trình duyệt"
 
 #: module/setup/tasks.py:48
 msgid "混沌回忆等三项，需要先配好队伍"
-msgstr ""
+msgstr "Hồi Ức Hỗn Độn và hai chế độ khác, cần cấu hình đội trước"
 
 #: module/setup/run_plan.py:134
 msgid "游戏刷新时间应在 0 至 23 点之间。"
