@@ -327,32 +327,33 @@ jobs:
           else
             vi_changes=$(grep '^- ' "$log" | head -5)
           fi
-          [[ -n "$vi_changes" ]] || vi_changes="Không có thay đổi Việt hóa mới."
+          [[ -n "$vi_changes" ]] || vi_changes="Không có."
           section() { awk -v v="## $BASE_VERSION" '$0==v{on=1;next} on&&/^## /{exit} on' "$1"; }
           if [[ "${prev_tag%-*}" == "$BASE_VERSION" ]]; then
-            changes="Không có thay đổi mới từ bản gốc (vẫn là $BASE_VERSION)."
+            changes="Không đổi, vẫn là $BASE_VERSION."
           else
             changes=$(section assets/docs/Changelog_vi_VN.md)
             [[ -n "${changes//[[:space:]]/}" ]] || changes=$(section assets/docs/Changelog.md)
           fi
           if [[ "$SIGNED" == 1 ]]; then
-            sign_note="Bản này ký bằng khóa riêng của repo: các bản sau cài đè lên được và cập nhật được ngay trong app."
+            sign_note=""
           else
-            sign_note="Bản này ký bằng khóa tạm: mỗi bản build mới cần gỡ rồi cài lại."
+            sign_note="Bản này ký bằng key tạm, phải gỡ rồi cài lại."
           fi
           {
-            echo "### Cập nhật Việt hóa"
+            echo "### Việt hóa"
             echo
             echo "$vi_changes"
             echo
-            echo "### Cập nhật từ bản gốc $BASE_VERSION"
+            echo "### Bản gốc $BASE_VERSION"
             echo
             echo "$changes"
             echo
             echo "---"
-            echo "Windows: tải \`March7thAssistant_full.7z\` (hoặc \`.zip\`), giải nén vào thư mục không có dấu cách/tiếng Việt rồi chạy \`March7th Launcher.exe\`. Android: tải \`$APK\` rồi cài."
+            echo "Windows: tải \`March7thAssistant_full.7z\`, giải nén (đường dẫn không dấu, không cách) rồi chạy \`March7th Launcher.exe\`."
+            echo "Android: tải \`$APK\`."
             echo
-            echo "Android, lần đầu cài: gỡ bản chính thức (三月七小助手) trước, vì bản này ký bằng khóa khác. $sign_note"
+            echo "Cài lần đầu thì gỡ bản chính thức (三月七小助手) trước vì khác key ký. $sign_note"
             echo
             echo "commit ${{ needs.build.outputs.sha }}"
           } > "$RUNNER_TEMP/notes.md"
