@@ -1069,9 +1069,9 @@ class TaskController private constructor(private val context: Context) {
         return Catalog(
             InstanceType.entries.associateWith { type ->
                 val names = instances.getJSONObject(type.typeName)
-                names.keys().asSequence().filter { it != "无" }.map { CatalogItem(it, it, names.getString(it)) }.toList()
+                names.keys().asSequence().filter { it != "无" }.map { CatalogItem(it, viGameName(context, it), viGameName(context, names.getString(it))) }.toList()
             },
-            characters.keys().asSequence().map { CatalogItem(it, characters.getString(it)) }.toList(),
+            characters.keys().asSequence().map { CatalogItem(it, viGameName(context, characters.getString(it))) }.toList(),
         )
     }
 
