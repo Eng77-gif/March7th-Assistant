@@ -7764,1201 +7764,1264 @@ msgstr "Anaxa Combo"
 
 #: tasks/weekly/currency_wars_strategy.py:62
 msgid "寒鸦流萤（高难）"
-msgstr ""
+msgstr "Hanya và Firefly (độ khó cao)"
 
 #: tasks/weekly/currency_wars_strategy.py:62
 msgid "寒鸦希露瓦（高难）"
-msgstr ""
+msgstr "Hanya và Serval (độ khó cao)"
 
 #: module/game/adb_transport.py:155
 msgid "未找到 adb"
-msgstr ""
+msgstr "Không tìm thấy adb"
 
 #: app/card/adb_setting_cards.py:485
 msgid "下载 adb"
-msgstr ""
+msgstr "Tải adb"
 
 #: app/card/adb_setting_cards.py:370
 msgid "正在下载 adb…"
-msgstr ""
+msgstr "Đang tải adb…"
 
 #: app/tools/adb_service.py:148
 msgid "下载 adb 失败"
-msgstr ""
+msgstr "Tải adb thất bại"
 
 #: app/tools/adb_service.py:153
 msgid "安装 adb 失败"
-msgstr ""
+msgstr "Cài adb thất bại"
 
 #: app/tools/adb_service.py:232
 msgid "在“Android 设备”中下载 adb，或在“高级设置”里选择已有的 adb。"
 msgstr ""
+"Hãy tải adb ở mục \"Thiết bị Android\", hoặc chọn adb có sẵn trong \"Cài đặt"
+" nâng cao\"."
 
 #: assets/config/character_names.json
 msgid "星神★阿哈"
-msgstr ""
+msgstr "Aeon ★ Aha"
 
 #: assets/config/instance_names.json
 msgid "戏剧中人"
-msgstr ""
+msgstr "Dramatis Personae"
 
 #: assets/config/instance_names.json
 msgid "欢愉 / 亚空"
-msgstr ""
+msgstr "Hoan Lạc / Không Gian Con"
 
 #: assets/config/instance_names.json
 msgid "贪欢的月亮"
-msgstr ""
+msgstr "Moon of Indulgence"
 
 #: assets/config/instance_names.json
 msgid "贪欢的神颅"
-msgstr ""
+msgstr "Divine Skull of Indulgence"
 
 #: assets/config/character_names.json
 msgid "星神★阿哈·群星乐透"
-msgstr ""
+msgstr "Aeon ★ Aha • Star Lotto"
 
 #: app/sub_interfaces/accounts_interface.py:171
 msgid "这会清除该游戏的登录信息和画质、分辨率等设置。确定继续吗？"
 msgstr ""
+"Thao tác này sẽ xóa thông tin đăng nhập và các cài đặt như chất lượng hình "
+"ảnh, độ phân giải của game. Bạn có chắc muốn tiếp tục?"
 
 #: app/sub_interfaces/accounts_interface.py:179
 msgid "游戏登录信息和设置已清除"
-msgstr ""
+msgstr "Đã xóa thông tin đăng nhập và cài đặt game"
 
 #: app/tools/warp_import.py:20
 msgid "抽卡记录格式无效。"
-msgstr ""
+msgstr "Định dạng lịch sử Warp không hợp lệ."
 
 #: app/tools/warp_import.py:25
 msgid "仅支持单账号导入，请导出只包含一个星铁账号的文件。"
 msgstr ""
+"Chỉ hỗ trợ nhập một tài khoản, vui lòng xuất tệp chỉ chứa một tài khoản Star"
+" Rail."
 
 #: app/tools/warp_import.py:36
 msgid "文件缺少有效的账号 UID，无法安全导入。"
-msgstr ""
+msgstr "Tệp thiếu UID tài khoản hợp lệ, không thể nhập an toàn."
 
 #: app/tools/warp_import.py:42
 msgid "抽卡记录时区无效，无法安全合并。"
-msgstr ""
+msgstr "Múi giờ của lịch sử Warp không hợp lệ, không thể gộp an toàn."
 
 #: app/tools/warp_import.py:50
 msgid "抽卡记录缺少有效 ID 或必要字段。"
-msgstr ""
+msgstr "Lịch sử Warp thiếu ID hợp lệ hoặc trường bắt buộc."
 
 #: app/tools/warp_import.py:53
 msgid "抽卡记录包含不支持的卡池或星级。"
-msgstr ""
+msgstr "Lịch sử Warp chứa banner hoặc số sao không được hỗ trợ."
 
 #: app/tools/warp_import.py:55
 msgid "记录中的账号与文件账号不一致，已停止导入。"
 msgstr ""
+"Tài khoản trong bản ghi không khớp với tài khoản của tệp, đã dừng nhập."
 
 #: app/tools/warp_import.py:61
 msgid "抽卡记录时间无效。"
-msgstr ""
+msgstr "Thời gian trong lịch sử Warp không hợp lệ."
 
 #: app/tools/warp_import.py:73
 msgid "相同记录 ID 的内容不一致，已停止导入。"
-msgstr ""
+msgstr "Nội dung các bản ghi cùng ID không khớp nhau, đã dừng nhập."
 
 #: app/tools/warp_import.py:97
 msgid "账号不一致：现有 UID {existing}，导入 UID {incoming}。已停止导入，原记录未修改。"
 msgstr ""
+"Tài khoản không khớp: UID hiện có {existing}, UID nhập vào {incoming}. Đã "
+"dừng nhập, bản ghi gốc không bị thay đổi."
 
 #: app/tools/warp_import.py:100
 msgid "文件的语言或时区与现有记录不同，请统一后再导入。原记录未修改。"
 msgstr ""
+"Ngôn ngữ hoặc múi giờ của tệp khác với bản ghi hiện có, vui lòng thống nhất "
+"rồi nhập lại. Bản ghi gốc không bị thay đổi."
 
 #: app/tools/warp_import.py:114
 msgid "确认期间本地记录发生变化，请重新导入。"
 msgstr ""
+"Trong lúc chờ xác nhận, bản ghi trên máy đã thay đổi, vui lòng nhập lại."
 
 #: app/tools/warp_import.py:133
 msgid "临时文件校验失败，原记录未修改。"
-msgstr ""
+msgstr "Kiểm tra tệp tạm thất bại, bản ghi gốc không bị thay đổi."
 
 #: app/tools/warp_import.py:142
 msgid "备份校验失败，原记录未修改。"
-msgstr ""
+msgstr "Kiểm tra bản sao lưu thất bại, bản ghi gốc không bị thay đổi."
 
 #: app/warp_interface.py:143
 msgid "确认导入抽卡记录"
-msgstr ""
+msgstr "Xác nhận nhập lịch sử Warp"
 
 #: app/warp_interface.py:150
 msgid "确认合并"
-msgstr ""
+msgstr "Xác nhận gộp"
 
 #: app/warp_interface.py:142
 msgid "选择导入方式"
-msgstr ""
+msgstr "Chọn cách nhập"
 
 #: app/warp_interface.py:143
 msgid "默认合并会保留现有记录。只有希望用文件内容覆盖现有记录时，才选择强制替换。"
 msgstr ""
+"Mặc định, gộp sẽ giữ lại bản ghi hiện có. Chỉ chọn thay thế bắt buộc khi bạn"
+" muốn dùng nội dung tệp ghi đè lên bản ghi hiện có."
 
 #: app/warp_interface.py:147
 msgid "安全合并（推荐）"
-msgstr ""
+msgstr "Gộp an toàn (khuyến nghị)"
 
 #: app/warp_interface.py:147
 msgid "强制替换现有记录"
-msgstr ""
+msgstr "Thay thế bắt buộc bản ghi hiện có"
 
 #: app/warp_interface.py:150
 msgid "下一步"
-msgstr ""
+msgstr "Tiếp"
 
 #: app/warp_interface.py:167
 msgid "警告：替换现有抽卡记录"
-msgstr ""
+msgstr "Cảnh báo: thay thế lịch sử Warp hiện có"
 
 #: app/warp_interface.py:173
 msgid "确认替换"
-msgstr ""
+msgstr "Xác nhận thay thế"
 
 #: app/tools/warp_import.py:105
 msgid "现有记录无法读取，不能合并。请重新导入并选择替换现有记录。"
 msgstr ""
+"Không đọc được bản ghi hiện có nên không thể gộp. Vui lòng nhập lại và chọn "
+"thay thế bản ghi hiện có."
 
 #: app/warp_interface.py:174
 msgid "无法统计"
-msgstr ""
+msgstr "Không thống kê được"
 
 #: app/setting_interface.py:624
 msgid "未完成对局"
-msgstr ""
+msgstr "Ván chưa xong"
 
 #: app/setting_interface.py:626
 msgid "结算后重新开局"
-msgstr ""
+msgstr "Kết toán rồi bắt đầu ván mới"
 
 #: app/setting_interface.py:626
 msgid "继续进度"
-msgstr ""
+msgstr "Tiếp tục tiến trình"
 
 #: app/setting_interface.py:658
 msgid "投资选项优先级"
-msgstr ""
+msgstr "Ưu tiên lựa chọn đầu tư"
 
 #: app/setting_interface.py:660
 msgid "策略优先"
-msgstr ""
+msgstr "Ưu tiên chiến thuật"
 
 #: app/setting_interface.py:660
 msgid "图鉴优先"
-msgstr ""
+msgstr "Ưu tiên mục chưa có trong sổ tay"
 
 #: app/components/evey_animation.py:28
 msgid "忆灵「长夜」"
-msgstr ""
+msgstr "Ký Ức Linh: Evey"
 
 #: app/overview/greeting.py:150
 msgid "别晃啦！本姑娘头好晕( ꩜ ᯅ ꩜;)"
-msgstr ""
+msgstr "Đừng lắc nữa! Bổn cô nương chóng mặt rồi ( ꩜ ᯅ ꩜;)"
 
 msgid "长夜月小助手"
-msgstr ""
+msgstr "Trợ lý Evernight"
 
 #: app/setting_interface.py:615
 msgid "总时限"
-msgstr ""
+msgstr "Tổng thời hạn"
 
 #: app/setting_interface.py:616
 msgid "单次运行的分钟数，0 表示不限时"
-msgstr ""
+msgstr "Số phút cho mỗi lần chạy, 0 là không giới hạn"
 
 #: app/setting_interface.py:2658
 msgid "GitHub Token"
-msgstr ""
+msgstr "GitHub Token"
 
 #: module/update/version_check.py:374
 msgid "读取 GitHub Releases 页面失败（GitHub API 返回 HTTP 403）"
-msgstr ""
+msgstr "Không tải được trang GitHub Releases (GitHub API trả về HTTP 403)"
 
 #: module/game/adb.py:515
 msgid "检测到多个显示器，无法确定模拟器 display 0 对应的 SurfaceFlinger ID"
 msgstr ""
+"Phát hiện nhiều màn hình, không xác định được SurfaceFlinger ID tương ứng "
+"với display 0 của trình giả lập"
 
 #: module/game/adb.py:524
 msgid "模拟器 display 0 的截图输出为空"
-msgstr ""
+msgstr "Ảnh chụp display 0 của trình giả lập bị trống"
 
 #: module/game/adb.py:526
 msgid "模拟器 display 0 的截图输出不符合 PNG 格式（{size} 字节）"
 msgstr ""
+"Ảnh chụp display 0 của trình giả lập không đúng định dạng PNG ({size} byte)"
 
 #: app/tools/desktop_twin.py:713
 msgid "查看排查方法"
-msgstr ""
+msgstr "Xem cách khắc phục"
 
 #: app/setting_interface.py:1163
 msgid "界面主题"
-msgstr ""
+msgstr "Giao diện"
 
 #: app/setting_interface.py:1164
 msgid "选择应用的显示主题"
-msgstr ""
+msgstr "Chọn giao diện hiển thị của ứng dụng"
 
 #: app/setting_interface.py:1165
 msgid "跟随系统"
-msgstr ""
+msgstr "Theo hệ thống"
 
 #: app/setting_interface.py:1165
 msgid "浅色"
-msgstr ""
+msgstr "Sáng"
 
 #: app/setting_interface.py:1165
 msgid "深色"
-msgstr ""
+msgstr "Tối"
 
 #: app/card/comboboxsettingcard2.py:58 app/main_window.py:452
 msgid "长夜"
-msgstr ""
+msgstr "Đêm Dài"
 
 #: module/game/adb_ready.py:118
 msgid "等待列车补给弹窗关闭并返回主界面超时，请在游戏中检查领取状态"
 msgstr ""
+"Chờ hộp thoại Tiếp Tế Đoàn Tàu đóng và quay về giao diện chính quá thời "
+"gian, vui lòng kiểm tra trạng thái nhận thưởng trong game"
 
 #: app/sub_interfaces/hotkey_interface.py:58
 msgid "自动识别游戏按键"
-msgstr ""
+msgstr "Tự nhận diện phím trong game"
 
 #: app/sub_interfaces/hotkey_interface.py:22
 msgid "交互"
-msgstr ""
+msgstr "Tương tác"
 
 #: app/sub_interfaces/hotkey_interface.py:23
 msgid "战斗内角色详情"
-msgstr ""
+msgstr "Chi tiết nhân vật trong trận"
 
 #: app/card/pushsettingcard1.py:593
 msgid "该按键暂无识别模板"
-msgstr ""
+msgstr "Phím này chưa có mẫu nhận diện"
 
 #: app/tools/desktop_twin.py:748
 msgid "取消静音"
-msgstr ""
+msgstr "Bỏ tắt tiếng"
 
 #: app/tools/desktop_twin.py:748
 msgid "静音"
-msgstr ""
+msgstr "Tắt tiếng"
 
 #: app/tools/desktop_twin.py:746
 msgid "声音关闭"
-msgstr ""
+msgstr "Đã tắt âm thanh"
 
 #: app/tools/desktop_twin.py:746
 msgid "声音开启"
-msgstr ""
+msgstr "Đã bật âm thanh"
 
 #: app/tools/desktop_twin_password_dialog.py:69
 msgid "已保存分身密码"
-msgstr ""
+msgstr "Đã lưu mật khẩu phân thân"
 
 #: app/tools/desktop_twin.py:725
 msgid "通过“自动登录”保存Windows密码至本地凭证，后续启动无需输入密码"
 msgstr ""
+"Dùng \"Tự động đăng nhập\" để lưu mật khẩu Windows vào thông tin xác thực "
+"trên máy, các lần khởi động sau không cần nhập mật khẩu"
 
 #: app/tools/desktop_twin_credentials.py:24
 msgid "无法读取分身密码，请检查 Windows 凭据服务。"
 msgstr ""
+"Không đọc được mật khẩu phân thân, vui lòng kiểm tra dịch vụ Windows "
+"Credential Manager."
 
 #: app/tools/desktop_twin_credentials.py:63
 msgid "请填写有效的 Windows 账户名。"
-msgstr ""
+msgstr "Vui lòng điền tên tài khoản Windows hợp lệ."
 
 #: app/tools/desktop_twin_credentials.py:71
 msgid "请输入 Windows 账户密码"
-msgstr ""
+msgstr "Vui lòng nhập mật khẩu tài khoản Windows"
 
 #: app/tools/desktop_twin_credentials.py:82
 msgid "无法保存分身密码，请检查账户名和 Windows 凭据服务。"
 msgstr ""
+"Không lưu được mật khẩu phân thân, vui lòng kiểm tra tên tài khoản và dịch "
+"vụ Windows Credential Manager."
 
 #: app/tools/desktop_twin_credentials.py:90
 msgid "无法删除已保存的分身密码，请检查 Windows 凭据服务。"
 msgstr ""
+"Không xóa được mật khẩu phân thân đã lưu, vui lòng kiểm tra dịch vụ Windows "
+"Credential Manager."
 
 #: app/tools/desktop_twin_credentials.py:95
 msgid "分身密码仅用于本机连接"
-msgstr ""
+msgstr "Mật khẩu phân thân chỉ dùng để kết nối trên máy này"
 
 #: app/tools/desktop_twin_credentials.py:111
 msgid "已保存的凭据格式有误。请在「自动登录」中删除密码后重新保存。"
 msgstr ""
+"Thông tin xác thực đã lưu bị sai định dạng. Vui lòng xóa mật khẩu trong \"Tự"
+" động đăng nhập\" rồi lưu lại."
 
 #: app/tools/desktop_twin_credentials.py:118
 msgid "无法向本机分身提供已保存的凭据"
 msgstr ""
+"Không thể cung cấp thông tin xác thực đã lưu cho phân thân trên máy này"
 
 #: app/tools/desktop_twin_password_dialog.py:19
 msgid "MicrosoftAccount\\邮箱 或 计算机名\\用户名"
-msgstr ""
+msgstr "MicrosoftAccount\\email hoặc Tên máy\\tên người dùng"
 
 #: app/tools/desktop_twin_password_dialog.py:24
 msgid "Windows 账户"
-msgstr ""
+msgstr "Tài khoản Windows"
 
 #: app/tools/desktop_twin_password_dialog.py:25
 msgid "账户密码"
-msgstr ""
+msgstr "Mật khẩu tài khoản"
 
 #: app/tools/desktop_twin_password_dialog.py:47
 msgid "若保存的密码有误，启动分身时仍会要求输入"
 msgstr ""
+"Nếu mật khẩu đã lưu bị sai, khi khởi động phân thân vẫn sẽ yêu cầu nhập"
 
 #: app/tools/desktop_twin_password_dialog.py:56
 msgid "删除密码"
-msgstr ""
+msgstr "Xóa mật khẩu"
 
 #: app/tools/desktop_twin_password_dialog.py:34
 msgid "保存密码"
-msgstr ""
+msgstr "Lưu mật khẩu"
 
 #: app/tools/desktop_twin_credentials.py:100
 msgid "暂时无法更改分身密码，请稍后重试。"
-msgstr ""
+msgstr "Tạm thời không đổi được mật khẩu phân thân, vui lòng thử lại sau."
 
 #: app/tools/desktop_twin_password_dialog.py:114
 msgid "分身凭据已在其他位置更改，请核对后再操作。"
 msgstr ""
+"Thông tin xác thực phân thân đã bị thay đổi ở nơi khác, vui lòng kiểm tra "
+"lại trước khi thao tác."
 
 #: app/data_settings.py:30
 msgid "数据已移到 userdata 文件夹"
-msgstr ""
+msgstr "Dữ liệu đã được chuyển sang thư mục userdata"
 
 #: app/data_settings.py:31
 msgid "设置、账号、流程编排和记录现在都保存在这个文件夹里，迁移前的副本在 userdata\\backup。"
 msgstr ""
+"Cài đặt, tài khoản, quy trình và các bản ghi giờ đều lưu trong thư mục này, "
+"bản sao trước khi chuyển nằm ở userdata\\backup."
 
 #: app/data_settings.py:32 app/data_settings.py:62
 msgid "打开文件夹"
-msgstr ""
+msgstr "Mở thư mục"
 
 #: app/data_settings.py:61
 msgid "数据与备份"
-msgstr ""
+msgstr "Dữ liệu và sao lưu"
 
 #: app/data_settings.py:62
 msgid "数据文件夹"
-msgstr ""
+msgstr "Thư mục dữ liệu"
 
 #: app/data_settings.py:63
 msgid "备份到文件"
-msgstr ""
+msgstr "Sao lưu ra tệp"
 
 #: app/data_settings.py:63 app/data_settings.py:85
 msgid "备份数据"
-msgstr ""
+msgstr "Sao lưu dữ liệu"
 
 #: app/data_settings.py:64
 msgid "把设置、账号、流程编排和各种记录打包成一个 zip 文件，不含日志和云游戏浏览器数据"
 msgstr ""
+"Đóng gói cài đặt, tài khoản, quy trình và các bản ghi thành một tệp zip, "
+"không gồm nhật ký và dữ liệu trình duyệt game đám mây"
 
 #: app/data_settings.py:105 app/data_settings.py:65
 msgid "选择备份文件"
-msgstr ""
+msgstr "Chọn tệp sao lưu"
 
 #: app/data_settings.py:65
 msgid "从备份恢复"
-msgstr ""
+msgstr "Khôi phục từ bản sao lưu"
 
 #: app/data_settings.py:66
 msgid "恢复前会自动备份当前数据，恢复后需要重启小助手"
 msgstr ""
+"Trước khi khôi phục sẽ tự sao lưu dữ liệu hiện tại, sau khi khôi phục cần "
+"khởi động lại trợ lý"
 
 #: app/data_settings.py:67
 msgid "选择文件夹"
-msgstr ""
+msgstr "Chọn thư mục"
 
 #: app/data_settings.py:103 app/data_settings.py:67
 msgid "从旧版文件夹导入"
-msgstr ""
+msgstr "Nhập từ thư mục bản cũ"
 
 #: app/data_settings.py:68
 msgid "选择以前的小助手文件夹，把其中的设置、账号、流程编排和记录复制过来，导入前会自动备份当前数据"
 msgstr ""
+"Chọn thư mục trợ lý cũ để sao chép cài đặt, tài khoản, quy trình và bản ghi "
+"trong đó sang, trước khi nhập sẽ tự sao lưu dữ liệu hiện tại"
 
 #: app/data_settings.py:69 app/data_settings.py:85
 msgid "导出排查包"
-msgstr ""
+msgstr "Xuất gói chẩn đoán"
 
 #: app/data_settings.py:70
 msgid "导出脱敏设置、最近运行和最近失败的日志、失败记录与截图，以及崩溃、配置和桌面分身日志。分享前请检查截图。"
 msgstr ""
+"Xuất cài đặt đã ẩn thông tin nhạy cảm, nhật ký lần chạy gần nhất và lần thất"
+" bại gần nhất, bản ghi thất bại và ảnh chụp, cùng nhật ký sự cố, cấu hình và"
+" phân thân màn hình. Hãy kiểm tra ảnh chụp trước khi chia sẻ."
 
 msgid "正在导出…"
-msgstr ""
+msgstr "Đang xuất…"
 
 #: app/data_settings.py:37
 msgid "截图"
-msgstr ""
+msgstr "Ảnh chụp"
 
 #: app/data_settings.py:37
 msgid "云游戏浏览器数据"
-msgstr ""
+msgstr "Dữ liệu trình duyệt game đám mây"
 
 #: app/data_settings.py:38
 msgid "部分数据还在原来的位置"
-msgstr ""
+msgstr "Một phần dữ liệu vẫn ở vị trí cũ"
 
 #: app/data_settings.py:100 app/data_settings.py:115
 msgid "请先停止正在运行的任务"
-msgstr ""
+msgstr "Vui lòng dừng nhiệm vụ đang chạy trước"
 
 #: app/data_settings.py:123
 msgid "请重新启动小助手以使用这份数据。"
-msgstr ""
+msgstr "Vui lòng khởi động lại trợ lý để dùng dữ liệu này."
 
 #: app/data_settings.py:124
 msgid "关闭小助手"
-msgstr ""
+msgstr "Đóng trợ lý"
 
 #: app/data_settings.py:50
 msgid "数据迁移没有完成"
-msgstr ""
+msgstr "Chuyển dữ liệu chưa hoàn tất"
 
 #: app/data_settings.py:23
 msgid "无法打开数据文件夹"
-msgstr ""
+msgstr "Không mở được thư mục dữ liệu"
 
 #: app/data_settings.py:94
 msgid "文件已保存"
-msgstr ""
+msgstr "Đã lưu tệp"
 
 #: app/data_settings.py:117 app/data_settings.py:45
 msgid "数据操作没有完成"
-msgstr ""
+msgstr "Thao tác dữ liệu chưa hoàn tất"
 
 #: app/data_settings.py:122
 msgid "数据已导入"
-msgstr ""
+msgstr "Đã nhập dữ liệu"
 
 #: app/data_settings.py:122
 msgid "数据已恢复"
-msgstr ""
+msgstr "Đã khôi phục dữ liệu"
 
 #: app/data_settings.py:39
 msgid "{items}暂时沿用原位置，下次启动会再试。"
-msgstr ""
+msgstr "{items} tạm thời vẫn dùng vị trí cũ, lần khởi động sau sẽ thử lại."
 
 #: app/data_settings.py:92
 msgid "文件保存失败"
-msgstr ""
+msgstr "Lưu tệp thất bại"
 
 #: app/data_settings.py:51
 msgid "这次继续使用原来的位置，下次启动会再试。原因：{reason}"
 msgstr ""
+"Lần này tiếp tục dùng vị trí cũ, lần khởi động sau sẽ thử lại. Lý do: "
+"{reason}"
 
 #: utils/data_backup.py:106
 msgid "请选择 ZIP 文件"
-msgstr ""
+msgstr "Vui lòng chọn tệp ZIP"
 
 #: utils/data_backup.py:104
 msgid "请选择数据文件以外的位置保存压缩包"
-msgstr ""
+msgstr "Vui lòng chọn vị trí ngoài thư mục dữ liệu để lưu tệp nén"
 
 #: app/data_settings.py:113 app/data_settings.py:42 utils/data_backup.py:199
 msgid "上次还原尚未完成，请重启小助手后重试"
 msgstr ""
+"Lần khôi phục trước chưa hoàn tất, vui lòng khởi động lại trợ lý rồi thử lại"
 
 #: utils/data_backup.py:50
 msgid "备份中有无法恢复的项目：{name}"
-msgstr ""
+msgstr "Bản sao lưu có mục không thể khôi phục: {name}"
 
 #: utils/data_backup.py:213
 msgid "没有找到可以恢复的数据文件"
-msgstr ""
+msgstr "Không tìm thấy tệp dữ liệu nào để khôi phục"
 
 #: utils/data_backup.py:215
 msgid "备份中的设置文件无效"
-msgstr ""
+msgstr "Tệp cài đặt trong bản sao lưu không hợp lệ"
 
 #: utils/data_backup.py:317
 msgid "运行日志路径是链接"
-msgstr ""
+msgstr "Đường dẫn nhật ký chạy là một liên kết"
 
 #: utils/data_backup.py:67
 msgid "数据目录中包含链接：{path}"
-msgstr ""
+msgstr "Thư mục dữ liệu chứa liên kết: {path}"
 
 #: utils/data_backup.py:146
 msgid "无法导入文件：{name}"
-msgstr ""
+msgstr "Không thể nhập tệp: {name}"
 
 #: utils/data_backup.py:151
 msgid "导入期间文件发生了变化：{name}"
-msgstr ""
+msgstr "Tệp đã thay đổi trong lúc nhập: {name}"
 
 #: utils/data_backup.py:126
 msgid "备份中包含无效或重复的文件：{name}"
-msgstr ""
+msgstr "Bản sao lưu chứa tệp không hợp lệ hoặc bị trùng: {name}"
 
 #: utils/data_backup.py:169 utils/data_backup.py:241
 msgid "恢复校验失败：{name}"
-msgstr ""
+msgstr "Kiểm tra khôi phục thất bại: {name}"
 
 #: app/setting_interface.py:2976
 msgid "数据"
-msgstr ""
+msgstr "Dữ liệu"
 
 #: utils/data_migration.py:21
 msgid "另一个小助手进程正在使用原来的数据位置"
-msgstr ""
+msgstr "Một tiến trình trợ lý khác đang dùng vị trí dữ liệu cũ"
 
 #: utils/data_migration.py:22
 msgid "此安装的其他界面或任务仍在运行"
-msgstr ""
+msgstr "Giao diện hoặc nhiệm vụ khác của bản cài đặt này vẫn đang chạy"
 
 #: utils/data_migration.py:23
 msgid "其他进程仍在处理数据文件"
-msgstr ""
+msgstr "Tiến trình khác vẫn đang xử lý tệp dữ liệu"
 
 #: utils/data_migration.py:24
 msgid "设置文件不是有效的 YAML 配置"
-msgstr ""
+msgstr "Tệp cài đặt không phải cấu hình YAML hợp lệ"
 
 #: utils/data_migration.py:25
 msgid "userdata 与原数据目录重叠，无法安全移动文件"
-msgstr ""
+msgstr "userdata trùng với thư mục dữ liệu cũ, không thể chuyển tệp an toàn"
 
 #: utils/data_migration.py:26
 msgid "迁移记录格式无效"
-msgstr ""
+msgstr "Định dạng bản ghi chuyển dữ liệu không hợp lệ"
 
 #: utils/data_migration.py:27
 msgid "迁移记录中含有未知项目"
-msgstr ""
+msgstr "Bản ghi chuyển dữ liệu chứa mục không xác định"
 
 #: utils/data_migration.py:28
 msgid "迁移备份路径错误"
-msgstr ""
+msgstr "Đường dẫn sao lưu khi chuyển dữ liệu bị sai"
 
 #: utils/data_migration.py:29
 msgid "迁移记录中的目录无效"
-msgstr ""
+msgstr "Thư mục trong bản ghi chuyển dữ liệu không hợp lệ"
 
 #: utils/data_migration.py:30
 msgid "迁移后的设置文件与原文件不同"
-msgstr ""
+msgstr "Tệp cài đặt sau khi chuyển khác với tệp gốc"
 
 #: utils/data_backup.py:120
 msgid "请选择备份文件，排查包仅用于分享。"
-msgstr ""
+msgstr "Vui lòng chọn tệp sao lưu, gói chẩn đoán chỉ dùng để chia sẻ."
 
 #: module/update/extractor.py:136 module/update/update_engine.py:541
 msgid "更新临时路径与用户数据目录重叠：{path}"
 msgstr ""
+"Đường dẫn tạm của bản cập nhật trùng với thư mục dữ liệu người dùng: {path}"
 
 #: utils/data_backup.py:62
 msgid "文件名与现有目录冲突：{path}"
-msgstr ""
+msgstr "Tên tệp trùng với thư mục đã có: {path}"
 
 #: utils/data_migration.py:33
 msgid "上次还原尚未完成，请在设置的「数据」标签重新选择备份文件或导入文件夹。"
 msgstr ""
+"Lần khôi phục trước chưa hoàn tất, vui lòng vào thẻ \"Dữ liệu\" trong Cài "
+"đặt để chọn lại tệp sao lưu hoặc thư mục cần nhập."
 
 #: module/overview/snapshot.py
 msgid "{name}没有完成"
-msgstr ""
+msgstr "{name} chưa hoàn tất"
 
 #: module/overview/plan.py:18
 msgid "三星光锥叠加"
-msgstr ""
+msgstr "Chồng Nón Ánh Sáng 3 sao"
 
 #: module/overview/snapshot.py
 msgid "下午好，开拓者"
-msgstr ""
+msgstr "Chào buổi chiều, Nhà Khai Phá"
 
 #: module/overview/snapshot.py
 msgid "中午好，开拓者"
-msgstr ""
+msgstr "Chào buổi trưa, Nhà Khai Phá"
 
 #: module/overview/cards.py:10
 msgid "仅检查奖励"
-msgstr ""
+msgstr "Chỉ kiểm tra phần thưởng"
 
 #: module/overview/snapshot.py
 msgid "今天的任务都做完了"
-msgstr ""
+msgstr "Nhiệm vụ hôm nay đã làm xong hết"
 
 #: module/overview/cards.py:10
 msgid "今日已完成"
-msgstr ""
+msgstr "Hôm nay đã xong"
 
 #: module/overview/snapshot.py
 msgid "任务已暂停"
-msgstr ""
+msgstr "Đã tạm dừng nhiệm vụ"
 
 #: module/overview/cards.py
 msgid "体力计划 · {count} 项"
-msgstr ""
+msgstr "Kế hoạch thể lực · {count} mục"
 
 #: module/overview/plan.py:18
 msgid "余烬兑换"
-msgstr ""
+msgstr "Đổi Tàn Lửa"
 
 #: module/overview/snapshot.py
 msgid "停止"
-msgstr ""
+msgstr "Dừng"
 
 #: module/overview/snapshot.py:11
 msgid "准备"
-msgstr ""
+msgstr "Chuẩn bị"
 
 #: module/overview/cards.py:15
 msgid "叠加三星光锥"
-msgstr ""
+msgstr "Chồng Nón Ánh Sáng 3 sao"
 
 #: module/overview/cards.py
 msgid "可以设置自动启动任务的时间。"
-msgstr ""
+msgstr "Có thể đặt thời gian tự khởi động nhiệm vụ."
 
 #: module/overview/plan.py:18
 msgid "合成自塑尘脂"
-msgstr ""
+msgstr "Tổng hợp Nhựa Tự Tạo Hình"
 
 #: module/overview/cards.py
 msgid "周{day}起执行"
-msgstr ""
+msgstr "Chạy từ thứ {day}"
 
 #: module/overview/plan.py:18
 msgid "培养目标"
-msgstr ""
+msgstr "Mục tiêu bồi dưỡng"
 
 #: module/overview/samples.py
 msgid "完整运行后检查每周积分奖励与日常领取情况"
 msgstr ""
+"Sau khi Chạy toàn bộ, kiểm tra thưởng điểm tuần và tình trạng nhận thưởng "
+"hằng ngày"
 
 #: app/setting_interface.py
 msgid "定时计划"
-msgstr ""
+msgstr "Lịch hẹn giờ"
 
 #: app/overview/cards.py
 msgid "今日已完成，将再次执行"
-msgstr ""
+msgstr "Hôm nay đã xong, sẽ chạy lại"
 
 #: app/overview/cards.py
 msgid "↻ 表示再次进行“完整运行”时，会重复执行"
-msgstr ""
+msgstr "↻ nghĩa là khi Chạy toàn bộ lần nữa, mục này sẽ chạy lại"
 
 #: app/overview/cards.py
 msgid "按当前设置预览下次完整运行"
-msgstr ""
+msgstr "Xem trước lần Chạy toàn bộ tiếp theo theo cài đặt hiện tại"
 
 #: module/overview/cards.py:10
 msgid "将执行"
-msgstr ""
+msgstr "Sẽ chạy"
 
 #: module/overview/cards.py
 msgid "尚未设置远程推送"
-msgstr ""
+msgstr "Chưa cài đặt gửi thông báo từ xa"
 
 #: module/overview/snapshot.py
 msgid "就绪"
-msgstr ""
+msgstr "Sẵn sàng"
 
 #: module/overview/plan.py:18
 msgid "差分宇宙固定次数"
-msgstr ""
+msgstr "Số lần cố định Vũ Trụ Phân Kỳ"
 
 #: module/overview/plan.py:18
 msgid "差分宇宙积分奖励"
-msgstr ""
+msgstr "Thưởng điểm Vũ Trụ Phân Kỳ"
 
 #: module/overview/snapshot.py
 msgid "已停止"
-msgstr ""
+msgstr "Đã dừng"
 
 #: module/overview/snapshot.py
 msgid "已完成"
-msgstr ""
+msgstr "Đã hoàn thành"
 
 #: module/overview/snapshot.py
 msgid "开始完整运行"
-msgstr ""
+msgstr "Bắt đầu Chạy toàn bộ"
 
 #: module/overview/cards.py:10
 msgid "当前环境不支持"
-msgstr ""
+msgstr "Môi trường hiện tại không hỗ trợ"
 
 #: module/overview/snapshot.py
 msgid "待设置"
-msgstr ""
+msgstr "Cần cài đặt"
 
 #: module/overview/snapshot.py:11
 msgid "执行任务"
-msgstr ""
+msgstr "Chạy nhiệm vụ"
 
 #: module/overview/cards.py
 msgid "找不到本地游戏"
-msgstr ""
+msgstr "Không tìm thấy game cục bộ"
 
 #: module/overview/cards.py:15
 msgid "按配置路线运行"
-msgstr ""
+msgstr "Chạy theo tuyến đường đã cấu hình"
 
 #: module/overview/cards.py
 msgid "挑战第 {level} 层"
-msgstr ""
+msgstr "Khiêu chiến tầng {level}"
 
 #: module/overview/snapshot.py:11
 msgid "收尾"
-msgstr ""
+msgstr "Hoàn tất"
 
 #: module/overview/plan.py:18
 msgid "日常准备"
-msgstr ""
+msgstr "Chuẩn bị hằng ngày"
 
 #: module/overview/plan.py:18
 msgid "日常领奖"
-msgstr ""
+msgstr "Nhận thưởng hằng ngày"
 
 #: module/overview/snapshot.py
 msgid "早上好，开拓者"
-msgstr ""
+msgstr "Chào buổi sáng, Nhà Khai Phá"
 
 #: app/setting_interface.py
 msgid "星轨背景"
-msgstr ""
+msgstr "Nền vệt sao"
 
 #: app/setting_interface.py
 msgid "显示 Q 版小人"
-msgstr ""
+msgstr "Hiện nhân vật chibi"
 
 #: module/overview/snapshot.py
 msgid "晚上好，开拓者"
-msgstr ""
+msgstr "Chào buổi tối, Nhà Khai Phá"
 
 #: module/overview/snapshot.py
 msgid "暂停"
-msgstr ""
+msgstr "Tạm dừng"
 
 #: module/overview/cards.py:10
 msgid "未到执行日"
-msgstr ""
+msgstr "Chưa đến ngày chạy"
 
 #: module/overview/cards.py:10
 msgid "未开启"
-msgstr ""
+msgstr "Chưa bật"
 
 #: module/overview/cards.py:10
 msgid "本周已完成"
-msgstr ""
+msgstr "Tuần này đã xong"
 
 #: module/overview/cards.py:10
 msgid "本月已完成"
-msgstr ""
+msgstr "Tháng này đã xong"
 
 #: module/overview/snapshot.py
 msgid "本次完整运行有 {count} 项待执行。"
-msgstr ""
+msgstr "Lần Chạy toàn bộ này có {count} mục chờ chạy."
 
 #: module/overview/snapshot.py
 msgid "本次完整运行的结果已保存。"
-msgstr ""
+msgstr "Đã lưu kết quả lần Chạy toàn bộ này."
 
 #: module/overview/snapshot.py
 msgid "查看原因"
-msgstr ""
+msgstr "Xem nguyên nhân"
 
 #: module/overview/snapshot.py
 msgid "返回首页"
-msgstr ""
+msgstr "Về trang chủ"
 
 #: module/overview/snapshot.py
 msgid "返回运行结果"
-msgstr ""
+msgstr "Quay lại kết quả chạy"
 
 #: module/overview/snapshot.py
 msgid "查看本次结果"
-msgstr ""
+msgstr "Xem kết quả lần này"
 
 #: module/overview/snapshot.py
 msgid "查看运行"
-msgstr ""
+msgstr "Xem lần chạy"
 
 #: module/overview/snapshot.py
 msgid "查看运行日志了解原因。"
-msgstr ""
+msgstr "Xem nhật ký chạy để biết nguyên nhân."
 
 #: module/overview/plan.py:18
 msgid "查询支援实训"
-msgstr ""
+msgstr "Tra huấn luyện hỗ trợ"
 
 #: module/overview/cards.py:15
 msgid "检查实训活跃度"
-msgstr ""
+msgstr "Kiểm tra điểm năng động huấn luyện"
 
 #: module/overview/cards.py:15
 msgid "检查已开启的活动"
-msgstr ""
+msgstr "Kiểm tra sự kiện đã bật"
 
 #: module/overview/cards.py:15
 msgid "检查支援角色需求"
-msgstr ""
+msgstr "Kiểm tra nhu cầu nhân vật hỗ trợ"
 
 #: module/overview/cards.py:15
 msgid "检查新兑换码"
-msgstr ""
+msgstr "Kiểm tra mã đổi quà mới"
 
 #: module/overview/cards.py
 msgid "每周 {count} 次"
-msgstr ""
+msgstr "{count} lần mỗi tuần"
 
 #: module/overview/cards.py
 msgid "每周积分奖励"
-msgstr ""
+msgstr "Thưởng điểm hằng tuần"
 
 #: module/overview/plan.py:18
 msgid "每周遗器清理"
-msgstr ""
+msgstr "Dọn Di Vật hằng tuần"
 
 #: module/overview/cards.py
 msgid "每天 {count} 次"
-msgstr ""
+msgstr "{count} lần mỗi ngày"
 
 #: module/overview/cards.py:15
 msgid "每月合成"
-msgstr ""
+msgstr "Tổng hợp hằng tháng"
 
 #: module/overview/cards.py:15
 msgid "每月购买所选物品"
-msgstr ""
+msgstr "Mua vật phẩm đã chọn hằng tháng"
 
 #: module/overview/cards.py
 msgid "没有可运行的定时计划"
-msgstr ""
+msgstr "Không có lịch hẹn giờ nào sắp chạy"
 
 #: module/overview/plan.py:18
 msgid "活动"
-msgstr ""
+msgstr "Sự kiện"
 
 #: module/overview/cards.py
 msgid "游戏连接设置需要调整"
-msgstr ""
+msgstr "Cài đặt kết nối game cần điều chỉnh"
 
 #: app/setting_interface.py
 msgid "管理"
-msgstr ""
+msgstr "Quản lý"
 
 #: module/overview/snapshot.py
 msgid "继续设置"
-msgstr ""
+msgstr "Tiếp tục cài đặt"
 
 #: module/overview/snapshot.py
 msgid "继续运行"
-msgstr ""
+msgstr "Tiếp tục chạy"
 
 #: module/overview/snapshot.py
 msgid "继续运行时会重新检查已完成的项目。"
-msgstr ""
+msgstr "Khi tiếp tục chạy sẽ kiểm tra lại các mục đã hoàn thành."
 
 #: module/overview/cards.py
 msgid "要在其他设备收到任务通知，请开启推送并设置渠道。"
 msgstr ""
+"Để nhận thông báo nhiệm vụ trên thiết bị khác, hãy bật gửi thông báo và cài "
+"đặt kênh."
 
 #: module/overview/cards.py:15
 msgid "读取培养目标"
-msgstr ""
+msgstr "Đọc mục tiêu bồi dưỡng"
 
 #: module/overview/snapshot.py
 msgid "运行中"
-msgstr ""
+msgstr "Đang chạy"
 
 #: module/overview/snapshot.py
 msgid "运行单项"
-msgstr ""
+msgstr "Chạy một mục"
 
 #: module/overview/snapshot.py
 msgid "还差一步就能开始"
-msgstr ""
+msgstr "Còn một bước nữa là bắt đầu được"
 
 #: module/overview/cards.py:10
 msgid "进行中"
-msgstr ""
+msgstr "Đang làm"
 
 #: module/overview/samples.py
 msgid "连续几次未能识别副本结算画面，已保存日志供检查。"
 msgstr ""
+"Nhiều lần liên tiếp không nhận diện được màn hình kết toán phó bản, đã lưu "
+"nhật ký để kiểm tra."
 
 #: module/overview/cards.py
 msgid "选择游戏的可执行文件后即可开始。"
-msgstr ""
+msgstr "Chọn tệp chạy của game là có thể bắt đầu."
 
 #: module/overview/cards.py
 msgid "速通模式"
-msgstr ""
+msgstr "Chế độ speedrun"
 
 #: module/overview/snapshot.py
 msgid "重新运行"
-msgstr ""
+msgstr "Chạy lại"
 
 #: module/overview/snapshot.py
 msgid "重试这一项"
-msgstr ""
+msgstr "Thử lại mục này"
 
 #: app/setting_interface.py
 msgid "问候区背景图"
-msgstr ""
+msgstr "Ảnh nền khu chào hỏi"
 
 #: module/overview/cards.py
 msgid "难度 {level} · 周积分"
-msgstr ""
+msgstr "Độ khó {level} · Điểm tuần"
 
 #: module/overview/snapshot.py
 msgid "需要处理"
-msgstr ""
+msgstr "Cần xử lý"
 
 #: module/overview/cards.py:15
 msgid "领取已开启的奖励"
-msgstr ""
+msgstr "Nhận các phần thưởng đã bật"
 
 #: module/overview/cards.py
 msgid "上次启动时游戏要求重新登录，请打开本地客户端登录。"
 msgstr ""
+"Lần khởi động trước game yêu cầu đăng nhập lại, vui lòng mở client cục bộ để"
+" đăng nhập."
 
 #: module/overview/cards.py
 msgid "上次运行需要登录"
-msgstr ""
+msgstr "Lần chạy trước cần đăng nhập"
 
 #: module/overview/cards.py
 msgid "云游戏等待登录超时，请打开云游戏完成登录。"
 msgstr ""
+"Game đám mây chờ đăng nhập quá thời gian, vui lòng mở game đám mây để đăng "
+"nhập."
 
 #: module/overview/cards.py:24
 msgid "合成材料"
-msgstr ""
+msgstr "Tổng hợp nguyên liệu"
 
 #: module/overview/labels.py:4
 msgid "命令行"
-msgstr ""
+msgstr "Dòng lệnh"
 
 #: module/overview/cards.py:24
 msgid "回忆一"
-msgstr ""
+msgstr "Hồi Ức 1"
 
 #: module/overview/labels.py:4
 msgid "图形界面"
-msgstr ""
+msgstr "Giao diện đồ họa"
 
 #: module/overview/labels.py:4
 msgid "定时"
-msgstr ""
+msgstr "Hẹn giờ"
 
 #: module/overview/labels.py:4
 msgid "容器"
-msgstr ""
+msgstr "Container"
 
 #: module/overview/labels.py:8
 msgid "已中断"
-msgstr ""
+msgstr "Đã gián đoạn"
 
 #: module/overview/labels.py:8
 msgid "已跳过"
-msgstr ""
+msgstr "Đã bỏ qua"
 
 #: module/overview/labels.py:8
 msgid "异常结束"
-msgstr ""
+msgstr "Kết thúc bất thường"
 
 #: module/overview/shortcuts.py
 msgid "快捷启动已在其他窗口修改，请重新打开编辑。"
-msgstr ""
+msgstr "Khởi động nhanh đã được sửa ở cửa sổ khác, vui lòng mở lại để sửa."
 
 #: module/overview/shortcuts.py
 msgid "快捷启动的名称、图标或操作无效。"
-msgstr ""
+msgstr "Tên, biểu tượng hoặc thao tác của khởi động nhanh không hợp lệ."
 
 #: module/overview/labels.py:4
 msgid "手动"
-msgstr ""
+msgstr "Thủ công"
 
 #: module/overview/cards.py:24
 msgid "支援礼盒"
-msgstr ""
+msgstr "Hộp quà hỗ trợ"
 
 #: module/overview/labels.py:8
 msgid "部分失败"
-msgstr ""
+msgstr "Thất bại một phần"
 
 #: module/overview/labels.py:4
 msgid "非交互运行"
-msgstr ""
+msgstr "Chạy không tương tác"
 
 #: module/overview/snapshot.py
 msgid "{phase} · 已运行 {minutes} 分钟"
-msgstr ""
+msgstr "{phase} · đã chạy {minutes} phút"
 
 #: module/overview/snapshot.py
 msgid "暂时无法读取运行计划。"
-msgstr ""
+msgstr "Tạm thời không đọc được kế hoạch chạy."
 
 #: module/overview/cards.py
 msgid "计划次数为零"
-msgstr ""
+msgstr "Số lần trong kế hoạch bằng 0"
 
 #: app/overview/cards.py:213
 msgid "完整运行将执行"
-msgstr ""
+msgstr "Chạy toàn bộ sẽ làm"
 
 #: app/overview/cards.py:214
 msgid "按当前设置，已完成和未开启的会自动跳过"
-msgstr ""
+msgstr "Theo cài đặt hiện tại, mục đã hoàn thành và mục chưa bật sẽ tự bỏ qua"
 
 #: app/overview/cards.py:321
 msgid "上次运行"
-msgstr ""
+msgstr "Lần chạy trước"
 
 #: app/overview/cards.py:392
 msgid "快捷启动"
-msgstr ""
+msgstr "Khởi động nhanh"
 
 #: app/overview/cards.py:450
 msgid "去设置"
-msgstr ""
+msgstr "Đi cài đặt"
 
 #: app/overview/cards.py:489
 msgid "建议检查"
-msgstr ""
+msgstr "Nên kiểm tra"
 
 #: app/overview/cards.py:502
 msgid "暂时无法检查设置"
-msgstr ""
+msgstr "Tạm thời không kiểm tra được cài đặt"
 
 #: app/overview/cards.py:244
 msgid "暂时读不到完整运行清单"
-msgstr ""
+msgstr "Tạm thời không đọc được danh sách Chạy toàn bộ"
 
 #: app/overview/cards.py:244
 msgid "完整运行没有要执行的项目"
-msgstr ""
+msgstr "Chạy toàn bộ không có mục nào cần làm"
 
 #: app/overview/cards.py:248
 msgid "收起未开启的项目"
-msgstr ""
+msgstr "Thu gọn các mục chưa bật"
 
 #: app/overview/cards.py:322
 msgid "查看日志"
-msgstr ""
+msgstr "Xem nhật ký"
 
 #: app/overview/cards.py:409
 msgid "暂时读不到快捷启动"
-msgstr ""
+msgstr "Tạm thời không đọc được khởi động nhanh"
 
 #: app/overview/cards.py:335
 msgid "暂时读不到运行记录"
-msgstr ""
+msgstr "Tạm thời không đọc được lịch sử chạy"
 
 #: app/overview/cards.py:335
 msgid "还没有运行记录，完成一次运行后会显示每一项的结果"
 msgstr ""
+"Chưa có lịch sử chạy, sau khi chạy xong một lần sẽ hiện kết quả của từng mục"
 
 #: app/overview/cards.py:357
 msgid "以及另外 {count} 项"
-msgstr ""
+msgstr "và {count} mục khác"
 
 #: app/overview/cards.py:411
 msgid "还没有快捷启动，点「编辑」添加常用操作"
-msgstr ""
+msgstr "Chưa có khởi động nhanh, bấm \"Sửa\" để thêm thao tác hay dùng"
 
 #: app/overview/cards.py:411
 msgid "还没有快捷启动"
-msgstr ""
+msgstr "Chưa có khởi động nhanh"
 
 #: app/overview/cards.py:250
 msgid "显示未开启的 {count} 项"
-msgstr ""
+msgstr "Hiện {count} mục chưa bật"
 
 #: app/overview/cards.py:348
 msgid "用时 {duration}"
-msgstr ""
+msgstr "Mất {duration}"
 
 #: app/overview/cards.py:350
 msgid "{trigger}触发"
-msgstr ""
+msgstr "Kích hoạt bởi: {trigger}"
 
 #: app/main_window.py:555 app/main_window.py:912 app/overview/greeting.py:270
 msgid "总览"
-msgstr ""
+msgstr "Tổng quan"
 
 #: app/overview/greeting.py:270
 msgid "暂时读不到运行状态"
-msgstr ""
+msgstr "Tạm thời không đọc được trạng thái chạy"
 
 #: app/overview/greeting.py:270
 msgid "稍后会自动重试。"
-msgstr ""
+msgstr "Sẽ tự thử lại sau."
 
 #: app/overview/shortcut_dialog.py:23
 msgid "相机"
-msgstr ""
+msgstr "Máy ảnh"
 
 #: app/overview/shortcut_dialog.py:23
 msgid "运行"
-msgstr ""
+msgstr "Chạy"
 
 #: app/overview/shortcut_dialog.py:23 app/overview_interface.py:113
 msgid "开拓力"
-msgstr ""
+msgstr "Năng Lượng Khai Phá"
 
 #: app/overview/shortcut_dialog.py:24
 msgid "任务清单"
-msgstr ""
+msgstr "Danh sách nhiệm vụ"
 
 #: app/overview/shortcut_dialog.py:25
 msgid "宇宙"
-msgstr ""
+msgstr "Vũ trụ"
 
 #: app/overview/shortcut_dialog.py:25
 msgid "奖杯"
-msgstr ""
+msgstr "Cúp"
 
 #: app/overview/shortcut_dialog.py:26
 msgid "指南针"
-msgstr ""
+msgstr "La bàn"
 
 #: app/overview/shortcut_dialog.py:27
 msgid "发送"
-msgstr ""
+msgstr "Gửi"
 
 #: app/overview/shortcut_dialog.py:28
 msgid "下载"
-msgstr ""
+msgstr "Tải xuống"
 
 #: app/overview/shortcut_dialog.py:28
 msgid "礼物"
-msgstr ""
+msgstr "Quà"
 
 #: app/overview/shortcut_dialog.py:29
 msgid "列表"
-msgstr ""
+msgstr "Danh sách"
 
 #: app/overview/shortcut_dialog.py:29
 msgid "星星"
-msgstr ""
+msgstr "Ngôi sao"
 
 #: app/overview/shortcut_dialog.py:38
 msgid "编辑快捷启动"
-msgstr ""
+msgstr "Sửa khởi động nhanh"
 
 #: app/overview/style.py:104
 msgid "不到 1 分钟"
-msgstr ""
+msgstr "Chưa tới 1 phút"
 
 #: app/overview/style.py:111
 msgid "{hours} 小时 {minutes} 分钟"
-msgstr ""
+msgstr "{hours} giờ {minutes} phút"
 
 #: app/overview/style.py:92
 msgid "今天 {time}"
-msgstr ""
+msgstr "Hôm nay {time}"
 
 #: app/overview/style.py:94
 msgid "明天 {time}"
-msgstr ""
+msgstr "Ngày mai {time}"
 
 #: app/overview/style.py:96
 msgid "昨天 {time}"
