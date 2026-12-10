@@ -19,3 +19,20 @@ Quy tắc chính (theo `I18N.md`): giữ nguyên placeholder như `{count}`, `{n
 
 Để chạy thử: chép `assets/locales/vi_VN/`, `module/localization/languages.py` và `tools/i18n/__init__.py`
 vào bản clone upstream, rồi chạy `python -m tools.i18n compile` và `python -m tools.i18n check`.
+
+## Tự động đồng bộ với upstream
+
+Workflow `.github/workflows/sync-upstream.yml` chạy 6 tiếng một lần (hoặc bấm tay ở tab Actions →
+"Sync upstream" → "Run workflow"). Nó lấy bản mới nhất của nhánh `main` upstream, ghi đè lên repo này
+rồi commit, chỉ khi upstream có thay đổi. Commit upstream đã đồng bộ được ghi ở `.github/sync/UPSTREAM_COMMIT`.
+
+Giữ nguyên khi đồng bộ (không bị upstream ghi đè):
+- `assets/locales/vi_VN/`: được dựng lại theo `march7th.pot` mới của upstream, giữ mọi chuỗi đã dịch;
+  chuỗi đã dịch mà upstream bỏ đi được giữ ở cuối file dạng `#~`.
+- `assets/docs/*_vi_VN.md`, `VIETHOA.md`, `.github/workflows/`, `.github/sync/`.
+- Đăng ký `vi_VN` trong `module/localization/languages.py` và `tools/i18n/__init__.py` được thêm lại
+  sau mỗi lần đồng bộ. Nếu upstream đổi cấu trúc hai file đó, workflow sẽ báo lỗi thay vì âm thầm bỏ qua.
+
+Mọi file khác phải giống hệt upstream: sửa ở đây sẽ bị ghi đè ở lần đồng bộ sau.
+
+Chạy tay trên máy: `pip install polib && bash .github/sync/sync_upstream.sh` (chỉ stage, không commit).
