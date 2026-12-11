@@ -77,6 +77,6 @@ internal fun collectUpdateHistory(
     val latest = VersionNote("${release.version} (Việt hóa)", cleanUpdateNote(release.notes).ifEmpty { recorded?.markdown.orEmpty() })
     val skipped = versions.subMap(installed, false, target, false).descendingMap()
         .filterKeys { includePrerelease || !it.isPrerelease }.values
-    val base = versions.lowerEntry(target)?.takeIf { recorded == null && it.key <= installed }?.value
+    val base = versions.lowerEntry(target)?.takeIf { recorded == null && it.key <= installed && it.value.version == release.version.substringBeforeLast(".") }?.value
     return UpdateHistory(listOf(latest) + listOfNotNull(base) + skipped, partial = versions.firstKey() > installed)
 }
