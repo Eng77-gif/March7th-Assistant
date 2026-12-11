@@ -48,6 +48,7 @@ EDITS = {
          "            }\n",
          "            var attempt = 0\n"
          "            while (true) {\n"
+         "                val before = part.length()\n"
          "                try {\n"
          "                    transferApk(candidate, part, source, openConnection) { received, total ->\n"
          "                        onState(UpdatePackageState.Downloading(received, total))\n"
@@ -55,8 +56,10 @@ EDITS = {
          "                    break\n"
          "                } catch (error: IOException) {\n"
          "                    val network = error !is UpdateException || error.problem == UpdateProblem.NETWORK\n"
-         "                    if (source != UpdateSource.GITHUB || !network || ++attempt >= 5) throw error\n"
-         "                    delay(3_000L * attempt)\n"
+         "                    // a drop after some progress resumes again; only stalls with no new bytes count\n"
+         "                    if (part.length() > before) attempt = 0\n"
+         "                    if (source != UpdateSource.GITHUB || !network || ++attempt >= 8) throw error\n"
+         "                    delay(2_000L * attempt)\n"
          "                }\n"
          "            }\n"),
     ],

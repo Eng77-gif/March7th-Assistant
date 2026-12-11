@@ -68,6 +68,7 @@ internal class UpdateApkStore(context: Context, private val installedVersion: St
         try {
             var attempt = 0
             while (true) {
+                val before = part.length()
                 try {
                     transferApk(candidate, part, source, openConnection) { received, total ->
                         onState(UpdatePackageState.Downloading(received, total))
@@ -75,8 +76,10 @@ internal class UpdateApkStore(context: Context, private val installedVersion: St
                     break
                 } catch (error: IOException) {
                     val network = error !is UpdateException || error.problem == UpdateProblem.NETWORK
-                    if (source != UpdateSource.GITHUB || !network || ++attempt >= 5) throw error
-                    delay(3_000L * attempt)
+                    // a drop after some progress resumes again; only stalls with no new bytes count
+                    if (part.length() > before) attempt = 0
+                    if (source != UpdateSource.GITHUB || !network || ++attempt >= 8) throw error
+                    delay(2_000L * attempt)
                 }
             }
             onState(UpdatePackageState.Verifying)

@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Android: tải update bị rớt mạng nhiều lần vẫn tải tiếp, chỉ dừng khi 8 lần liền không nhận thêm được dữ liệu
 - Android: tên hiện trong app là «Trợ lý March 7th», tên ngoài màn hình chính giữ «March7th Assistant»
 - Thông báo cập nhật (cả lúc đã là bản mới nhất): thẻ «vX (Việt hóa)» ghi thay đổi bản Việt, thẻ bản gốc bên dưới ghi thay đổi của bản gốc
 - Android: tên phó bản, nhân vật hiện theo bản dịch (trước là tiếng Trung), «Kết thúc lượt» hiện tiếng Việt
