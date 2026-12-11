@@ -1758,8 +1758,8 @@ msgstr "Tự động Chiết Xuất Phụ Kiện Vị Diện nhanh"
 #: app/setting_interface.py:598
 msgid "在领取积分奖励后自动执行位面饰品快速提取消耗深度沉浸器"
 msgstr ""
-"Sau khi nhận thưởng điểm, tự động Chiết Xuất Phụ Kiện Vị Diện nhanh để tiêu"
-" Thiết Bị Kết Nối Sâu"
+"Sau khi nhận thưởng điểm, tự động Chiết Xuất Phụ Kiện Vị Diện nhanh để tiêu "
+"Thiết Bị Kết Nối Sâu"
 
 #: app/setting_interface.py:604
 msgid "职级难度"
@@ -1872,7 +1872,8 @@ msgstr "Tự động Chiết Xuất Trang Sức"
 #: app/setting_interface.py:661
 msgid "在领取积分奖励后自动执行饰品提取消耗沉浸器"
 msgstr ""
-"Sau khi nhận thưởng điểm, tự động Chiết Xuất Trang Sức để tiêu Thiết Bị Kết Nối"
+"Sau khi nhận thưởng điểm, tự động Chiết Xuất Trang Sức để tiêu Thiết Bị Kết "
+"Nối"
 
 #: app/setting_interface.py:666
 msgid "启用低性能兼容模式"
@@ -3393,17 +3394,13 @@ msgid "AI 助手"
 msgstr "Trợ lý AI"
 
 #: module/search/setting_text.py:43
-msgid "复制一段提示词发给 DeepSeek Harness、Codex、Claude Code 等 AI 助手，让它学会操作三月七小助手"
+msgid "将提示词发给千问办公、WorkBuddy、豆包工作、DeepSeek Harness 等本地 AI 助手，让它操作三月七小助手"
 msgstr ""
-"Sao chép một đoạn lời nhắc gửi cho các trợ lý AI như DeepSeek Harness, "
-"Codex, Claude Code để chúng biết cách điều khiển Trợ lý March 7th"
 
 #: app/content/settings/about.py
 #, python-brace-format
-msgid "复制一段提示词发给 DeepSeek Harness、Codex、Claude Code 等 AI 助手，让它学会操作{name}"
+msgid "将提示词发给千问办公、WorkBuddy、豆包工作、DeepSeek Harness 等本地 AI 助手，让它操作{name}"
 msgstr ""
-"Sao chép một đoạn lời nhắc gửi cho các trợ lý AI như DeepSeek Harness, "
-"Codex, Claude Code để chúng biết cách điều khiển {name}"
 
 #: app/setting_interface.py:2537
 msgid "立即前往"
@@ -3774,12 +3771,9 @@ msgstr "Cài đặt phím"
 #: app/tools/agent_prompt.py:16
 msgid ""
 "我在这台电脑上安装了「三月七小助手」（崩坏：星穹铁道自动化工具），版本 {version}，安装目录：{install_dir}\n"
-"请先阅读 {skill_file} ，按其中的说明帮我操作它。\n"
-"如果你支持 Skill（技能），请把文件夹 {skill_dir} 复制到你的用户级技能目录（例如 ~/.agents/skills/ 或 ~/.claude/skills/），以后就不需要我再提供这段说明。"
+"请先阅读 {skill_file} ，按其中的说明帮我操作它；如果当前无法访问本机文件或处于云端沙箱，请先提醒我切换到桌面端的本地模式。\n"
+"如果你支持 Skill（技能），请把文件夹 {skill_dir} 复制到你会加载的用户级技能目录（支持 ~/.agents/skills/ 时优先放这里，否则放到你自己的技能目录），以后就不需要我再提供这段说明。"
 msgstr ""
-"Tôi đã cài \"Trợ lý March 7th\" (công cụ tự động hóa Honkai: Star Rail) trên máy tính này, phiên bản {version}, thư mục cài đặt: {install_dir}\n"
-"Hãy đọc {skill_file} trước, rồi làm theo hướng dẫn trong đó để giúp tôi điều khiển nó.\n"
-"Nếu bạn hỗ trợ Skill (kỹ năng), hãy sao chép thư mục {skill_dir} vào thư mục kỹ năng cấp người dùng của bạn (ví dụ ~/.agents/skills/ hoặc ~/.claude/skills/), để sau này tôi không cần đưa lại đoạn hướng dẫn này."
 
 #: app/tools/check_update.py:62
 msgid "历史更新记录暂时无法加载，仍可正常更新"
@@ -6110,8 +6104,8 @@ msgid "虫虫来袭"
 msgstr "Bugs Incoming"
 
 #: assets/config/instance_names.json
-msgid "蛀星的旧靥"
-msgstr "Borehole Planet's Past Nightmares"
+msgid "蛀星的旧魇"
+msgstr ""
 
 #: assets/config/instance_names.json
 msgid "蠹役饥肠"
@@ -7695,8 +7689,8 @@ msgstr ""
 #: app/setting_interface.py:290
 msgid "同时启用后备开拓力时，后备库存用完才使用燃料"
 msgstr ""
-"Khi bật đồng thời Sức Mạnh Khai Phá dự trữ, chỉ dùng Nhiên Liệu khi kho dự"
-" trữ đã hết"
+"Khi bật đồng thời Sức Mạnh Khai Phá dự trữ, chỉ dùng Nhiên Liệu khi kho dự "
+"trữ đã hết"
 
 #: app/setting_interface.py:306
 msgid "满包时自动分解遗器"
@@ -13085,8 +13079,8 @@ msgstr "Đã xóa"
 #: app/pages/power_order.py:87
 msgid "按从上到下的顺序用开拓力：前一步用不上或刷完了，才轮到下一步"
 msgstr ""
-"Dùng Sức Mạnh Khai Phá theo thứ tự từ trên xuống: bước trước không dùng "
-"được hoặc đã cày xong thì mới tới bước sau"
+"Dùng Sức Mạnh Khai Phá theo thứ tự từ trên xuống: bước trước không dùng được"
+" hoặc đã cày xong thì mới tới bước sau"
 
 #: module/task_catalog.py:114
 msgid "计划刷完就停，不会刷"
@@ -13163,8 +13157,8 @@ msgstr ""
 #: module/task_catalog.py:47
 msgid "按体力计划、培养目标、默认副本的顺序消耗开拓力。"
 msgstr ""
-"Tiêu Sức Mạnh Khai Phá theo thứ tự kế hoạch thể lực, mục tiêu bồi dưỡng, "
-"phó bản mặc định."
+"Tiêu Sức Mạnh Khai Phá theo thứ tự kế hoạch thể lực, mục tiêu bồi dưỡng, phó"
+" bản mặc định."
 
 #: module/search/setting_text.py:3
 msgid "按列表里的副本和次数刷，排在培养目标和默认副本前面"
@@ -14014,7 +14008,7 @@ msgstr "Số phút khiêu chiến mỗi lượt, 0 nghĩa là không giới hạ
 
 #: app/content/tasks/currencywars.py:57
 msgid "启用局内自动推荐攻略阵容"
-msgstr "Bật tự động dùng đội hình gợi ý trong trận"
+msgstr ""
 
 #: app/content/tasks/currencywars.py:58
 msgid "当读取自动推荐阵容失败时，会用你上面选的货币战争策略阵容"
@@ -14033,8 +14027,6 @@ msgstr "Đã đến thời gian giới hạn mỗi lượt, lượt chơi đã �
 #: module/search/setting_text.py:3
 msgid "启用局内自动推荐攻略阵容，失败时回退到所选货币战争策略阵容"
 msgstr ""
-"Bật tự động dùng đội hình gợi ý trong trận, khi thất bại sẽ quay về đội hình"
-" chiến lược Chiến Tranh Tiền Tệ đã chọn"
 
 #: module/special_catalog.py:72
 msgid "先进入游戏，停在大世界、活动札记或厨房里"
@@ -14816,3 +14808,26 @@ msgstr "Thử tìm bằng từ khóa khác, hoặc báo cáo sự cố trực ti
 #: app/run/report.py:58
 msgid "正在整理或上传另一份报告，等它完成后再试。"
 msgstr "Đang sắp xếp hoặc tải lên một báo cáo khác, đợi xong rồi thử lại."
+
+#~ msgid "复制一段提示词发给 DeepSeek Harness、Codex、Claude Code 等 AI 助手，让它学会操作三月七小助手"
+#~ msgstr ""
+#~ "Sao chép một đoạn lời nhắc gửi cho các trợ lý AI như DeepSeek Harness, "
+#~ "Codex, Claude Code để chúng biết cách điều khiển Trợ lý March 7th"
+
+#, python-brace-format
+#~ msgid "复制一段提示词发给 DeepSeek Harness、Codex、Claude Code 等 AI 助手，让它学会操作{name}"
+#~ msgstr ""
+#~ "Sao chép một đoạn lời nhắc gửi cho các trợ lý AI như DeepSeek Harness, "
+#~ "Codex, Claude Code để chúng biết cách điều khiển {name}"
+
+#~ msgid ""
+#~ "我在这台电脑上安装了「三月七小助手」（崩坏：星穹铁道自动化工具），版本 {version}，安装目录：{install_dir}\n"
+#~ "请先阅读 {skill_file} ，按其中的说明帮我操作它。\n"
+#~ "如果你支持 Skill（技能），请把文件夹 {skill_dir} 复制到你的用户级技能目录（例如 ~/.agents/skills/ 或 ~/.claude/skills/），以后就不需要我再提供这段说明。"
+#~ msgstr ""
+#~ "Tôi đã cài \"Trợ lý March 7th\" (công cụ tự động hóa Honkai: Star Rail) trên máy tính này, phiên bản {version}, thư mục cài đặt: {install_dir}\n"
+#~ "Hãy đọc {skill_file} trước, rồi làm theo hướng dẫn trong đó để giúp tôi điều khiển nó.\n"
+#~ "Nếu bạn hỗ trợ Skill (kỹ năng), hãy sao chép thư mục {skill_dir} vào thư mục kỹ năng cấp người dùng của bạn (ví dụ ~/.agents/skills/ hoặc ~/.claude/skills/), để sau này tôi không cần đưa lại đoạn hướng dẫn này."
+
+#~ msgid "蛀星的旧靥"
+#~ msgstr "Borehole Planet's Past Nightmares"
