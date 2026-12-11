@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Android: thêm APK riêng cho điện thoại arm64, nhẹ hơn ~47 MB; app tự chọn đúng bản khi cập nhật
 - Android: tải update bị chậm rì (vài chục KB/s) thì tự kết nối lại để lấy lại tốc độ
 - Android: tải update bị rớt mạng nhiều lần vẫn tải tiếp, chỉ dừng khi 8 lần liền không nhận thêm được dữ liệu
 - Android: tên hiện trong app là «Trợ lý March 7th», tên ngoài màn hình chính giữ «March7th Assistant»

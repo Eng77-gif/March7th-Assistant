@@ -8,7 +8,11 @@ import java.net.URI
 import java.time.Instant
 import java.time.ZoneId
 
-internal const val ANDROID_ASSET = "March7thAssistant_full_android.apk"
+internal val ANDROID_ASSET = if (android.os.Build.SUPPORTED_ABIS?.firstOrNull() == "arm64-v8a") {
+    "March7thAssistant_full_android_arm64.apk"
+} else {
+    "March7thAssistant_full_android.apk"
+}
 private const val PAGE_SIZE = 30
 
 internal data class AndroidRelease(

@@ -44,6 +44,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       KEY_PASSWORD: ${{ secrets.ANDROID_VI_KEY_PASSWORD }}
       APK: March7thAssistant_full_android.apk
+      APK_ARM64: March7thAssistant_full_android_arm64.apk  # no x86_64 libs, ~47 MB smaller
     steps:
       - uses: actions/checkout@v6
         with:
@@ -118,13 +119,16 @@ jobs:
               curl -4 -fsSL --retry 5 --retry-all-errors --retry-delay 5 -o "$cache/${url##*/}" "$url" || true
           done < app/native-wheels.txt
           "$python" app/prepare_wheels.py app/build/wheelhouse
-          for attempt in 1 2 3; do
-            ./gradlew --no-daemon '-Dorg.gradle.jvmargs=-Xmx3g -Dfile.encoding=UTF-8' :app:assembleDebug \
-              "-Pm7a.hostPython=$python" -Pm7a.versionCode=${{ github.run_number }} && break
-            (( attempt == 3 )) && exit 1
-            sleep $((15 * attempt))
+          for abi in universal arm64-v8a; do
+            for attempt in 1 2 3; do
+              ./gradlew --no-daemon '-Dorg.gradle.jvmargs=-Xmx3g -Dfile.encoding=UTF-8' :app:assembleDebug \
+                "-Pm7a.hostPython=$python" -Pm7a.versionCode=${{ github.run_number }} "-Pm7a.abi=$abi" && break
+              (( attempt == 3 )) && exit 1
+              sleep $((15 * attempt))
+            done
           done
           cp app/build/universal/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/$APK"
+          cp app/build/arm64-v8a/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/$APK_ARM64"
           git -C .. checkout -- assets/config/version.txt
 
       - name: Sign with the fixed key
@@ -142,16 +146,20 @@ jobs:
             git pull --rebase -q origin main && git push origin HEAD:main
           fi
           build_tools=$(sed -n 's/^m7a\.buildTools=//p' Android/gradle.properties)
-          "$ANDROID_HOME/build-tools/$build_tools/apksigner" sign --ks "$ks" --ks-key-alias m7a-vi \
-            --ks-pass env:KEY_PASSWORD --key-pass env:KEY_PASSWORD "$RUNNER_TEMP/$APK"
-          "$ANDROID_HOME/build-tools/$build_tools/apksigner" verify --print-certs "$RUNNER_TEMP/$APK" | head -3
+          for apk in "$RUNNER_TEMP/$APK" "$RUNNER_TEMP/$APK_ARM64"; do
+            "$ANDROID_HOME/build-tools/$build_tools/apksigner" sign --ks "$ks" --ks-key-alias m7a-vi \
+              --ks-pass env:KEY_PASSWORD --key-pass env:KEY_PASSWORD "$apk"
+            "$ANDROID_HOME/build-tools/$build_tools/apksigner" verify --print-certs "$apk" | head -3
+          done
           echo "signed=1" >> "$GITHUB_OUTPUT"
 
       - uses: actions/upload-artifact@v7
         if: steps.skip.outputs.skip != 'true'
         with:
           name: android-vi
-          path: ${{ runner.temp }}/${{ env.APK }}
+          path: |
+            ${{ runner.temp }}/${{ env.APK }}
+            ${{ runner.temp }}/${{ env.APK_ARM64 }}
           compression-level: 0
           if-no-files-found: error
 
@@ -304,6 +312,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       APK: March7thAssistant_full_android.apk
+      APK_ARM64: March7thAssistant_full_android_arm64.apk  # no x86_64 libs, ~47 MB smaller
       VERSION: ${{ needs.build.outputs.version }}
       BASE_VERSION: ${{ needs.build.outputs.base_version }}
       SIGNED: ${{ needs.build.outputs.signed }}
@@ -353,7 +362,7 @@ jobs:
             echo
             echo "---"
             echo "Windows: tải \`March7thAssistant_full.7z\`, giải nén (đường dẫn không dấu, không cách) rồi chạy \`March7th Launcher.exe\`."
-            echo "Android: tải \`$APK\`."
+            echo "Android: điện thoại tải \`$APK_ARM64\` (nhẹ hơn), giả lập x86 tải \`$APK\`."
             echo
             echo "Cài lần đầu thì gỡ bản chính thức (三月七小助手) trước vì khác key ký. $sign_note"
             echo
@@ -363,7 +372,7 @@ jobs:
           gh release delete android-vi -R "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true  # old rolling release
           gh release create "$VERSION" -R "$GITHUB_REPOSITORY" --target "${{ needs.build.outputs.sha }}" \
             --title "March7th Assistant $VERSION (Tiếng Việt)" --notes-file "$RUNNER_TEMP/notes.md" --latest \
-            dist/March7thAssistant_full.zip dist/March7thAssistant_full.7z dist/update.7z "dist/$APK"
+            dist/March7thAssistant_full.zip dist/March7thAssistant_full.7z dist/update.7z "dist/$APK" "dist/$APK_ARM64"
 
   # Docker image of the Vietnamese build, shown under "Packages" on the repo page.
   docker:

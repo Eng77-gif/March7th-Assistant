@@ -89,6 +89,15 @@ EDITS = {
         ('"$REPOSITORY/contents/$CHANGELOG_PATH" to "/repositories/680196753/contents/$CHANGELOG_PATH"',
          f'"$REPOSITORY/contents/$CHANGELOG_PATH" to "/repositories/{REPO_ID}/contents/$CHANGELOG_PATH"'),
     ],
+    # Phones get the arm64-only APK (~47 MB smaller); x86_64 emulators keep the universal one.
+    UI + "GitHubUpdateReleases.kt": [
+        ('internal const val ANDROID_ASSET = "March7thAssistant_full_android.apk"\n',
+         'internal val ANDROID_ASSET = if (android.os.Build.SUPPORTED_ABIS?.firstOrNull() == "arm64-v8a") {\n'
+         '    "March7thAssistant_full_android_arm64.apk"\n'
+         '} else {\n'
+         '    "March7thAssistant_full_android.apk"\n'
+         '}\n'),
+    ],
     UI + "UpdateScreen.kt": [
         ("var source by remember(preferences) { mutableStateOf(preferences.source) }",
          "var source by remember(preferences) { mutableStateOf(UpdateSource.GITHUB) }"),
