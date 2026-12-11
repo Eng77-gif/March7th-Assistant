@@ -2,7 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
-- Android: tên app đổi thành «Trợ lý March 7th» (giống bản máy tính)
+- Android: tên hiện trong app là «Trợ lý March 7th», tên ngoài màn hình chính giữ «March7th Assistant»
 - Thông báo cập nhật (cả lúc đã là bản mới nhất): thẻ «vX (Việt hóa)» ghi thay đổi bản Việt, thẻ bản gốc bên dưới ghi thay đổi của bản gốc
 - Android: tên phó bản, nhân vật hiện theo bản dịch (trước là tiếng Trung), «Kết thúc lượt» hiện tiếng Việt
 - Đổi cách đánh số bản: `v2026.12.10.1`, `.2`... thay cho `-<số lần build>`

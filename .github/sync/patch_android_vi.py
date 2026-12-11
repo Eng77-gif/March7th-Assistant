@@ -139,8 +139,13 @@ EDITS = {
         ('        <package android:name="com.HoYoverse.hkrpgoversea" />\n',
          '        <package android:name="com.HoYoverse.hkrpgoversea" />\n'
          '        <package android:name="com.HoYoverse.hkrpgvn" />\n'),
+        # Launcher keeps "March7th Assistant"; app_name (shown inside the app) is translated.
+        ('        android:label="@string/app_name"\n', '        android:label="@string/launcher_name"\n'),
     ],
     "Android/app/src/main/res/values/strings.xml": [
+        ('    <string name="app_name">三月七小助手</string>\n',
+         '    <string name="app_name">三月七小助手</string>\n'
+         '    <string name="launcher_name">@string/app_name</string>\n'),
         ('    <string name="settings_project_summary">github.com/moesnow/March7thAssistant</string>\n',
          '    <string name="settings_project_summary">github.com/moesnow/March7thAssistant</string>\n'
          '    <string name="settings_vi_project">越南语汉化</string>\n'
