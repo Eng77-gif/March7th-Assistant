@@ -34,6 +34,6 @@ jobs:
             exit 0
           fi
           git config user.name "Vynoxel"
-          git config user.email "hiojuno@gmail.com"
+          git config user.email "dov77471@gmail.com"
           git commit -m "Sync upstream moesnow/March7thAssistant@$(cut -c1-7 .github/sync/UPSTREAM_COMMIT)"
           git push
