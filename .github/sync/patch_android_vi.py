@@ -36,6 +36,10 @@ EDITS = {
          '    return UpdateHistory(listOf(latest) + listOfNotNull(base) + skipped, partial = versions.firstKey() > installed)\n'),
     ],
     # A 164 MB download over mobile data often drops once; resume it a few times before giving up.
+    UI + "UpdateNotes.kt": [
+        ("    val latest = remember(release) { listOf(VersionNote(release.version, cleanUpdateNote(release.notes))) }\n",
+         "    val latest = remember(release) { viReleaseCards(release.version, release.notes) }\n"),
+    ],
     UI + "UpdateApkStore.kt": [
         ("import kotlinx.coroutines.Dispatchers\n",
          "import kotlinx.coroutines.Dispatchers\nimport kotlinx.coroutines.delay\n"),

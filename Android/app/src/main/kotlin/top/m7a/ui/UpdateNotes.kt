@@ -52,7 +52,7 @@ internal fun UpdateNotes(
     var history by remember(installedVersion, release, includePrerelease, updater) { mutableStateOf<UpdateHistory?>(null) }
     var loadFailed by remember(installedVersion, release, includePrerelease, updater) { mutableStateOf(false) }
     var visibleCount by rememberSaveable(installedVersion, release.version) { mutableIntStateOf(10) }
-    val latest = remember(release) { listOf(VersionNote(release.version, cleanUpdateNote(release.notes))) }
+    val latest = remember(release) { viReleaseCards(release.version, release.notes) }
     val sections = history?.sections ?: latest
 
     LaunchedEffect(installedVersion, release, includePrerelease, loadHistory, updater) {
