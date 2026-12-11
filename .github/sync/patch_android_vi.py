@@ -40,6 +40,25 @@ EDITS = {
         ("    val latest = remember(release) { listOf(VersionNote(release.version, cleanUpdateNote(release.notes))) }\n",
          "    val latest = remember(release) { viReleaseCards(release.version, release.notes) }\n"),
     ],
+    # GitHub's CDN sometimes slows one connection to a trickle (~10 KB/s) without dropping it, so the read
+    # timeout never fires. Reconnect (resuming) when a 20 s window brings under 512 KB.
+    UI + "ApkUpdateDownload.kt": [
+        ("                    var reportedAt = System.nanoTime()\n",
+         "                    var reportedAt = System.nanoTime()\n"
+         "                    var windowAt = reportedAt\n"
+         "                    var windowFrom = start\n"),
+        ("                            progress(received, candidate.size)\n"
+         "                            reportedAt = now\n"
+         "                        }\n",
+         "                            progress(received, candidate.size)\n"
+         "                            reportedAt = now\n"
+         "                        }\n"
+         "                        if (resumable && now - windowAt >= 20_000_000_000L) {\n"
+         "                            if (received - windowFrom < 512L * 1024) throw UpdateException(UpdateProblem.NETWORK)\n"
+         "                            windowAt = now\n"
+         "                            windowFrom = received\n"
+         "                        }\n"),
+    ],
     UI + "UpdateApkStore.kt": [
         ("import kotlinx.coroutines.Dispatchers\n",
          "import kotlinx.coroutines.Dispatchers\nimport kotlinx.coroutines.delay\n"),

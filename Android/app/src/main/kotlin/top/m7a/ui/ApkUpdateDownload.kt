@@ -80,6 +80,8 @@ internal suspend fun transferApk(
                 FileOutputStream(part, start > 0).buffered().use { output ->
                     var received = start
                     var reportedAt = System.nanoTime()
+                    var windowAt = reportedAt
+                    var windowFrom = start
                     val buffer = ByteArray(64 * 1024)
                     while (true) {
                         currentCoroutineContext().ensureActive()
@@ -92,6 +94,11 @@ internal suspend fun transferApk(
                         if (now - reportedAt >= 100_000_000 || received == candidate.size) {
                             progress(received, candidate.size)
                             reportedAt = now
+                        }
+                        if (resumable && now - windowAt >= 20_000_000_000L) {
+                            if (received - windowFrom < 512L * 1024) throw UpdateException(UpdateProblem.NETWORK)
+                            windowAt = now
+                            windowFrom = received
                         }
                     }
                     if (received != candidate.size) throw UpdateException(UpdateProblem.NETWORK)
