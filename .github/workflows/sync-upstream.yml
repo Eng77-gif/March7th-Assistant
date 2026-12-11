@@ -33,7 +33,7 @@ jobs:
             echo "Already up to date."
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Vynoxel"
+          git config user.email "hiojuno@gmail.com"
           git commit -m "Sync upstream moesnow/March7thAssistant@$(cut -c1-7 .github/sync/UPSTREAM_COMMIT)"
           git push
