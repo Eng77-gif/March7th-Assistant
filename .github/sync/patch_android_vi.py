@@ -32,7 +32,7 @@ EDITS = {
         ('    val latest = VersionNote(release.version, ',
          '    val latest = VersionNote("${release.version} (Việt hóa)", '),
         ('    return UpdateHistory(listOf(latest) + skipped, partial = recorded == null || versions.firstKey() > installed)\n',
-         '    val base = versions.lowerEntry(target)?.takeIf { recorded == null && it.key <= installed }?.value\n'
+         '    val base = versions.lowerEntry(target)?.takeIf { recorded == null && it.key <= installed && it.value.version == release.version.substringBeforeLast(".") }?.value\n'
          '    return UpdateHistory(listOf(latest) + listOfNotNull(base) + skipped, partial = versions.firstKey() > installed)\n'),
     ],
     # A 164 MB download over mobile data often drops once; resume it a few times before giving up.
