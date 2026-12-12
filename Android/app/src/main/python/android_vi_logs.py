@@ -110,7 +110,7 @@ _TABLE = {
     '检测到游戏登录网络异常提示（{a}），已点按确认尝试恢复（{b}/{c}）':
         'Phát hiện thông báo lỗi mạng khi đăng nhập game ({a}), đã bấm xác nhận để thử khôi phục ({b}/{c})',
     'ADB 已点按{a}列车补给':
-        'ADB đã bấm {a} Tiếp Tế Đoàn Tàu',
+        'ADB đã bấm {a} Chứng Nhận Tiếp Tế Đội Tàu',
     'ADB 已点按标题进入':
         'ADB đã bấm vào màn hình tiêu đề',
     '游戏退出确认已关闭，游戏画面恢复，继续运行':
@@ -428,7 +428,7 @@ _TABLE = {
     '已确认副本选中队伍 {a}':
         'Đã xác nhận phó bản chọn đội {a}',
     '已确认本场历战余响无挑战奖励':
-        'Đã xác nhận trận Dư Âm Chiến Trận này không còn phần thưởng',
+        'Đã xác nhận trận Dư Âm Chiến Đấu này không còn phần thưởng',
     '锚点恢复功能暂时禁用':
         'Tạm tắt tính năng khôi phục bằng điểm neo',
     '开始触屏清体力':
@@ -444,7 +444,7 @@ _TABLE = {
     '已结算 {a} 次':
         'Đã kết toán {a} lần',
     '历战余响设为周{a}开始，跳过本次':
-        'Dư Âm Chiến Trận đặt bắt đầu từ thứ {a}, bỏ qua lần này',
+        'Dư Âm Chiến Đấu đặt bắt đầu từ thứ {a}, bỏ qua lần này',
     '{a}未开启':
         '{a} chưa bật',
     '生存索引查找副本超时：已耗时 {a}s，最长检查间隔 {b}s':
@@ -470,7 +470,7 @@ _TABLE = {
     '获取培养目标副本失败，使用配置的副本：{a}':
         'Không lấy được phó bản mục tiêu bồi dưỡng, dùng phó bản trong cấu hình: {a}',
     '触屏历战余响：{a}':
-        'Dư Âm Chiến Trận (cảm ứng): {a}',
+        'Dư Âm Chiến Đấu (cảm ứng): {a}',
     '使用培养目标副本：{a} · {b}':
         'Dùng phó bản mục tiêu bồi dưỡng: {a} · {b}',
     '触屏清体力：{a}':
@@ -528,9 +528,9 @@ _TABLE = {
     '邮箱暂无可领取附件':
         'Hộp thư chưa có quà để nhận',
     '已确认无名勋礼到账，领取后未确认返回':
-        'Đã xác nhận nhận Huân Chương Vô Danh, chưa xác nhận quay lại sau khi nhận',
+        'Đã xác nhận nhận Vinh Dự Vô Danh, chưa xác nhận quay lại sau khi nhận',
     '未确认无名勋礼付费档仍锁定，跳过等级奖励':
-        'Chưa xác nhận Huân Chương Vô Danh bản trả phí vẫn khóa, bỏ qua thưởng cấp độ',
+        'Chưa xác nhận Vinh Dự Vô Danh bản trả phí vẫn khóa, bỏ qua thưởng cấp độ',
     '已确认更多菜单无红点':
         'Đã xác nhận menu Thêm không có chấm đỏ',
     '暂无支援礼盒':
@@ -538,11 +538,11 @@ _TABLE = {
     '委托派遣中，暂无奖励':
         'Ủy thác đang đi, chưa có thưởng',
     '手机菜单暂无无名勋礼':
-        'Menu điện thoại chưa có Huân Chương Vô Danh',
+        'Menu điện thoại chưa có Vinh Dự Vô Danh',
     '已领取短信奖励':
         'Đã nhận thưởng Tin nhắn',
     '已领取无名勋礼{a}':
-        'Đã nhận Huân Chương Vô Danh {a}',
+        'Đã nhận Vinh Dự Vô Danh {a}',
     '短信会话已结束，未出现奖励弹窗':
         'Hội thoại tin nhắn đã hết, không có popup phần thưởng',
     '已确认短信奖励到账，弹窗仍未关闭，停止本次短信处理':
@@ -580,7 +580,7 @@ _TABLE = {
     "未找到与 '{a}' 匹配的副本信息":
         "Không tìm thấy phó bản khớp với '{a}'",
     '培养目标仅识别到侵蚀隧洞/饰品提取，按配置回退至自定义副本':
-        'Mục tiêu bồi dưỡng chỉ nhận ra Hang Xâm Thực/Chiết Xuất Trang Sức, quay về phó bản tùy chỉnh theo cấu hình',
+        'Mục tiêu bồi dưỡng chỉ nhận ra Hang Động Xâm Thực/Chiết Xuất Trang Sức, quay về phó bản tùy chỉnh theo cấu hình',
     '未能识别培养目标入口':
         'Không nhận ra lối vào mục tiêu bồi dưỡng',
     '未检测到任何可进入的培养目标副本':
@@ -598,11 +598,11 @@ _TABLE = {
     '目标副本识别错误，{a} 不在任何已知副本列表中':
         'Nhận dạng sai phó bản mục tiêu, {a} không nằm trong danh sách phó bản đã biết',
     '尝试提取拟造花萼副本信息时失败，无法识别特定副本页面':
-        'Lấy thông tin phó bản Đài Hoa thất bại, không nhận ra trang phó bản cụ thể',
+        'Lấy thông tin phó bản Đài Hoa Nhân Tạo thất bại, không nhận ra trang phó bản cụ thể',
     '尝试提取拟造花萼副本信息时失败，无法获取光锥晋阶材料信息':
-        'Lấy thông tin phó bản Đài Hoa thất bại, không lấy được nguyên liệu đột phá Nón Ánh Sáng',
+        'Lấy thông tin phó bản Đài Hoa Nhân Tạo thất bại, không lấy được nguyên liệu đột phá Nón Ánh Sáng',
     '尝试提取拟造花萼副本信息时失败，无法获取副本地点名称':
-        'Lấy thông tin phó bản Đài Hoa thất bại, không lấy được tên địa điểm phó bản',
+        'Lấy thông tin phó bản Đài Hoa Nhân Tạo thất bại, không lấy được tên địa điểm phó bản',
     '兑换已成功并已保存，但确认弹窗未能关闭，已中断本轮兑换':
         'Đổi mã thành công và đã lưu, nhưng không đóng được popup xác nhận, đã dừng đổi mã lượt này',
     '获取最新兑换码':
@@ -648,7 +648,7 @@ _TABLE = {
     '兑换结果检测超时: {a} ({b}/{c})':
         'Kiểm tra kết quả đổi mã quá thời gian: {a} ({b}/{c})',
     '历战余响本周剩余奖励次数：{a}/3':
-        'Dư Âm Chiến Trận tuần này còn {a}/3 lần nhận thưởng',
+        'Dư Âm Chiến Đấu tuần này còn {a}/3 lần nhận thưởng',
     '已尝试点击开始挑战 {a} 次，按钮仍可见，等待游戏转场':
         'Đã thử bấm Bắt đầu khiêu chiến {a} lần, nút vẫn còn, chờ game chuyển cảnh',
     '正在寻找传送锚点':
@@ -674,7 +674,7 @@ _TABLE = {
     '进入战斗':
         'Vào trận',
     '未能勾选历战余响的不再弹出，继续确认剧情提示':
-        'Không tích được «Không hiện lại» của Dư Âm Chiến Trận, tiếp tục xác nhận thông báo cốt truyện',
+        'Không tích được «Không hiện lại» của Dư Âm Chiến Đấu, tiếp tục xác nhận thông báo cốt truyện',
     '暂时无法识别战斗倍速控件：{a}':
         'Tạm thời chưa nhận ra nút tốc độ trận: {a}',
     '饰品提取预设编队列表已回到顶部，按固定位置选择第一队':

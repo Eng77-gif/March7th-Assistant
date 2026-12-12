@@ -127,7 +127,7 @@ A: Sau khi nâng cấp, lần đầu mở danh sách ở trang tài khoản Wind
 
 A: `Chạy toàn bộ` sẽ dựa trên các công tắc và trạng thái làm mới hiện tại để tự xử lý các nội dung đã bật, thường gồm:
 
-mã đổi quà, Huấn luyện hằng ngày, sự kiện, Dư Âm Chiến Trận, Tiêu thể lực, phần thưởng điểm Chiến Tranh Tiền Tệ, phần thưởng điểm Vũ Trụ Phân Kỳ,
+mã đổi quà, Huấn luyện hằng ngày, sự kiện, Dư Âm Chiến Đấu, Tiêu thể lực, phần thưởng điểm Chiến Tranh Tiền Tệ, phần thưởng điểm Vũ Trụ Phân Kỳ,
 
 càn quét bản đồ, Vũ Trụ Mô Phỏng / Vũ Trụ Phân Kỳ, Hồi Ức Hỗn Độn, Truyện Hư Cấu, Ảo Ảnh Tận Thế, và cuối cùng là nhận phần thưởng.
 

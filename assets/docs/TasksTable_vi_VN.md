@@ -11,11 +11,11 @@
 | Hoàn thành "Vũ Trụ Phân Kỳ" hoặc "Chiến Tranh Tiền Tệ" 1 lần | +500 | ✅ |
 | Hoàn thành 1 nhiệm vụ hằng ngày | +200 | Đã gỡ bỏ |
 | Chụp ảnh 1 lần | +100 | Đã gỡ bỏ |
-| Hoàn thành "Đài Hoa (Vàng)" 1 lần | +100 | Đã gỡ bỏ |
-| Hoàn thành "Đài Hoa (Đỏ)" 1 lần | +100 | Đã gỡ bỏ |
-| Hoàn thành "Bóng Ngưng Trệ" 1 lần | +100 | Đã gỡ bỏ |
-| Hoàn thành "Hang Xâm Thực" 1 lần | +100 | Đã gỡ bỏ |
-| Hoàn thành "Dư Âm Chiến Trận" 1 lần | +200 | Đã gỡ bỏ |
+| Hoàn thành "Đài Hoa Nhân Tạo (Vàng)" 1 lần | +100 | Đã gỡ bỏ |
+| Hoàn thành "Đài Hoa Nhân Tạo (Đỏ)" 1 lần | +100 | Đã gỡ bỏ |
+| Hoàn thành "Hư Ảnh Ngưng Đọng" 1 lần | +100 | Đã gỡ bỏ |
+| Hoàn thành "Hang Động Xâm Thực" 1 lần | +100 | Đã gỡ bỏ |
+| Hoàn thành "Dư Âm Chiến Đấu" 1 lần | +200 | Đã gỡ bỏ |
 | Hoàn thành "Sảnh Lãng Quên" (Forgotten Hall) 1 lần | +200 | Đã gỡ bỏ |
 | Vượt qua 1 khu vực của "Vũ Trụ Mô Phỏng" (thế giới bất kỳ) | +200 | Đã gỡ bỏ |
 | Hoàn thành "Vũ Trụ Mô Phỏng" 1 lần | +500 | Đã gỡ bỏ |

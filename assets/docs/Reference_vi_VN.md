@@ -18,7 +18,7 @@ Lần đầu dùng hãy xem [Hướng dẫn sử dụng](/assets/docs/Tutorial_v
 
 **Cloud Star Rail** hỗ trợ Windows, macOS, Linux và Android. Người dùng macOS, Linux có thể chạy từ mã nguồn, cũng có thể [triển khai bằng Docker](/assets/docs/Docker_vi_VN.md). Điện thoại Android khuyên dùng thẳng [bản Android](/assets/docs/Android_vi_VN.md), muốn chạy game đám mây trong Termux có thể tham khảo [Triển khai Termux trên Android](/assets/docs/Termux_vi_VN.md). Bật Cloud Star Rail rồi, các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Vũ Trụ Phân Kỳ không còn cần cửa sổ cố định, có thể chạy nền. Càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn phải giữ toàn màn hình ở cửa sổ chính.
 
-**Thiết bị di động** nghĩa là game chạy trên điện thoại, máy tính bảng Android hoặc trình giả lập, hỗ trợ Tiêu thể lực, Dư Âm Chiến Trận, Huấn luyện hằng ngày và nhận phần thưởng, các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ, càn quét bản đồ tạm chưa hỗ trợ. Hiện có hai cách dùng, dùng chung một quy trình di động, hỗ trợ cùng các nhiệm vụ:
+**Thiết bị di động** nghĩa là game chạy trên điện thoại, máy tính bảng Android hoặc trình giả lập, hỗ trợ Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và nhận phần thưởng, các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ, càn quét bản đồ tạm chưa hỗ trợ. Hiện có hai cách dùng, dùng chung một quy trình di động, hỗ trợ cùng các nhiệm vụ:
 
 - **Bản Android**: cài thẳng trên điện thoại hoặc máy tính bảng Android, nhờ Shizuku hoặc Root để chạy game ở nền, chi tiết xem [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md).
 - **"Thiết bị Android" của bản máy tính**: ở "Cài đặt → Cách chạy" của bản máy tính Windows chọn "Thiết bị Android", kết nối điện thoại hoặc trình giả lập (như MuMu) qua ADB. Điện thoại không cần cài Shizuku, còn kết hợp được lịch hẹn giờ của bản máy tính. Cách kết nối xem mục "Thiết bị Android" bên dưới.
@@ -46,28 +46,28 @@ Trang "Nhiệm vụ" liệt kê toàn bộ nhiệm vụ theo nhóm "Mỗi ngày"
 
 `Chạy toàn bộ` là lối vào được khuyên dùng nhất, hợp cho việc treo máy hằng ngày. Nó chỉ chạy các nội dung đã bật và đã làm mới, xử lý lần lượt theo thứ tự dưới đây:
 
-mã đổi quà, dọn Di Vật hằng tuần, mục tiêu bồi dưỡng, tra huấn luyện hỗ trợ, sự kiện, Dư Âm Chiến Trận, Tiêu thể lực, hợp thành Tự Tạo Nhựa (自塑尘脂), đổi Tàn Tro, phần thưởng điểm Chiến Tranh Tiền Tệ, phần thưởng điểm Vũ Trụ Phân Kỳ, càn quét bản đồ, Vũ Trụ Mô Phỏng (hoặc Vũ Trụ Phân Kỳ số lần cố định), Hồi Ức Hỗn Độn, Truyện Hư Cấu, Ảo Ảnh Tận Thế, chồng Nón Ánh Sáng 3 sao, nhận thưởng hằng ngày, Huấn luyện hằng ngày.
+mã đổi quà, dọn Di Vật hằng tuần, mục tiêu bồi dưỡng, tra huấn luyện hỗ trợ, sự kiện, Dư Âm Chiến Đấu, Tiêu thể lực, hợp thành Tự Tạo Nhựa (自塑尘脂), đổi Tàn Tro, phần thưởng điểm Chiến Tranh Tiền Tệ, phần thưởng điểm Vũ Trụ Phân Kỳ, càn quét bản đồ, Vũ Trụ Mô Phỏng (hoặc Vũ Trụ Phân Kỳ số lần cố định), Hồi Ức Hỗn Độn, Truyện Hư Cấu, Ảo Ảnh Tận Thế, chồng Nón Ánh Sáng 3 sao, nhận thưởng hằng ngày, Huấn luyện hằng ngày.
 
 Nhiệm vụ chưa bật sẽ tự bỏ qua. Nhiệm vụ đã xác định là hoàn thành và chưa làm mới sang chu kỳ tiếp theo cũng không chạy lặp lại. Giờ làm mới mặc định là 4 giờ sáng mỗi ngày, có thể sửa ở "Cài đặt → Game và khởi động → Thời gian làm mới game". Nội dung hằng tuần thường làm mới lúc 4 giờ sáng thứ Hai.
 
-`Hằng ngày` bỏ qua trạng thái làm mới của nhóm nội dung này, xử lý lần lượt theo cài đặt hiện tại: mã đổi quà, dọn Di Vật hằng tuần, mục tiêu bồi dưỡng, tra huấn luyện hỗ trợ, sự kiện, Dư Âm Chiến Trận, Tiêu thể lực, cuối cùng nhận phần thưởng và hoàn thành Huấn luyện hằng ngày. Chỉ các nội dung chưa bật mới bị bỏ qua.
+`Hằng ngày` bỏ qua trạng thái làm mới của nhóm nội dung này, xử lý lần lượt theo cài đặt hiện tại: mã đổi quà, dọn Di Vật hằng tuần, mục tiêu bồi dưỡng, tra huấn luyện hỗ trợ, sự kiện, Dư Âm Chiến Đấu, Tiêu thể lực, cuối cùng nhận phần thưởng và hoàn thành Huấn luyện hằng ngày. Chỉ các nội dung chưa bật mới bị bỏ qua.
 
 #### Sắp xếp lại
 
 Muốn làm xong nhiệm vụ hằng ngày trước rồi mới chạy nội dung hằng tuần tốn thời gian, có thể bấm "Sắp xếp lại" ở góc trên bên phải mục "Chạy toàn bộ sẽ làm" ở Tổng quan, dùng Lên, Xuống sắp xếp xong rồi bấm "Lưu". Thứ tự cũng như các cài đặt nhiệm vụ khác, được lưu theo phương án của tài khoản hiện tại; "Khôi phục mặc định" quay về thứ tự mặc định ở trên.
 
-- Các mục từ mã đổi quà tới Tiêu thể lực gọi chung là "Chuẩn bị hằng ngày", di chuyển cả nhóm: tra huấn luyện hỗ trợ sẽ xem Huấn luyện hằng ngày có cần mượn nhân vật hỗ trợ không, sự kiện, Dư Âm Chiến Trận và Tiêu thể lực dựa vào đó để quyết định có mượn không, dọn Di Vật hằng tuần và mục tiêu bồi dưỡng cũng phải làm xong trước khi đánh.
+- Các mục từ mã đổi quà tới Tiêu thể lực gọi chung là "Chuẩn bị hằng ngày", di chuyển cả nhóm: tra huấn luyện hỗ trợ sẽ xem Huấn luyện hằng ngày có cần mượn nhân vật hỗ trợ không, sự kiện, Dư Âm Chiến Đấu và Tiêu thể lực dựa vào đó để quyết định có mượn không, dọn Di Vật hằng tuần và mục tiêu bồi dưỡng cũng phải làm xong trước khi đánh.
 - Huấn luyện hằng ngày luôn nằm sau Chuẩn bị hằng ngày, vì các nhiệm vụ huấn luyện như tiêu Sức Mạnh Khai Phá, mượn nhân vật hỗ trợ phải chờ Tiêu thể lực xong.
-- Khi Huấn luyện hằng ngày hoặc nhận thưởng hằng ngày được xếp trước nhiệm vụ khác, cuối Chạy toàn bộ sẽ thêm một mục "Nhận thưởng kết thúc", nhận lại phần thưởng Huấn luyện và Huân Chương Vô Danh mà các nhiệm vụ sau tiện tay hoàn thành.
+- Khi Huấn luyện hằng ngày hoặc nhận thưởng hằng ngày được xếp trước nhiệm vụ khác, cuối Chạy toàn bộ sẽ thêm một mục "Nhận thưởng kết thúc", nhận lại phần thưởng Huấn luyện và Vinh Dự Vô Danh mà các nhiệm vụ sau tiện tay hoàn thành.
 - Nhiệm vụ xếp trước dùng Sức Mạnh Khai Phá trước. Ví dụ khi bật "Tự chạy Chiết Xuất Trang Sức nhanh", xếp phần thưởng điểm Chiến Tranh Tiền Tệ trước Chuẩn bị hằng ngày thì Sức Mạnh Khai Phá sẽ được dùng cho Chiết Xuất Trang Sức trước.
 
 Khi cách chạy là "Thiết bị Android" hoặc dùng app bản Android, thứ tự Chạy toàn bộ cố định, không điều chỉnh được.
 
 ### Tiêu thể lực
 
-Tiêu thể lực tiêu Sức Mạnh Khai Phá theo thứ tự trong "Cày gì", số lần khiêu chiến tự tính, các tùy chọn như Sức Mạnh Khai Phá dự trữ, Nhiên Liệu và nhân vật hỗ trợ cũng có hiệu lực cùng lúc.
+Tiêu thể lực tiêu Sức Mạnh Khai Phá theo thứ tự trong "Cày gì", số lần khiêu chiến tự tính, các tùy chọn như Sức Mạnh Khai Phá Dự Bị, Nhiên Liệu và nhân vật hỗ trợ cũng có hiệu lực cùng lúc.
 
-Nếu tắt công tắc ở "Nhiệm vụ → Tiêu thể lực → Đưa vào Chạy toàn bộ", `Chạy toàn bộ` và `Hằng ngày` sẽ bỏ qua cả Dư Âm Chiến Trận lẫn Tiêu thể lực. Chạy riêng `Tiêu thể lực` không bị ảnh hưởng bởi công tắc này.
+Nếu tắt công tắc ở "Nhiệm vụ → Tiêu thể lực → Đưa vào Chạy toàn bộ", `Chạy toàn bộ` và `Hằng ngày` sẽ bỏ qua cả Dư Âm Chiến Đấu lẫn Tiêu thể lực. Chạy riêng `Tiêu thể lực` không bị ảnh hưởng bởi công tắc này.
 
 #### Cày gì
 
@@ -82,14 +82,14 @@ Nếu phát hiện sự kiện nhân đôi như `位面分裂` (Planar Fissure),
 Chi tiết mục tiêu bồi dưỡng:
 
 - "Phương án nhận diện": nhận diện tên phó bản sẽ vào trang khiêu chiến đọc thông tin phó bản, nhận diện vật phẩm rơi thì khớp phó bản theo vật phẩm rơi trong danh sách. Nhận diện bất thường thì có thể thử cách còn lại.
-- "Số lần Chiết Xuất Trang Sức mỗi tuần": số lần chạy Chiết Xuất Trang Sức sau khi đủ tài nguyên mục tiêu, thời gian còn lại cày Hang Xâm Thực.
-- "Chỉ dùng phó bản tùy chỉnh khi nhận diện được Hang Xâm Thực/Chiết Xuất Trang Sức": khi mục tiêu bồi dưỡng chỉ gồm hai loại phó bản này, chuyển sang cày phó bản mặc định bạn đã cấu hình.
+- "Số lần Chiết Xuất Trang Sức mỗi tuần": số lần chạy Chiết Xuất Trang Sức sau khi đủ tài nguyên mục tiêu, thời gian còn lại cày Hang Động Xâm Thực.
+- "Chỉ dùng phó bản tùy chỉnh khi nhận diện được Hang Động Xâm Thực/Chiết Xuất Trang Sức": khi mục tiêu bồi dưỡng chỉ gồm hai loại phó bản này, chuyển sang cày phó bản mặc định bạn đã cấu hình.
 
 #### Khi không đủ Sức Mạnh Khai Phá
 
-- "Dùng Sức Mạnh Khai Phá dự trữ": mỗi mục phó bản bổ sung tối đa một lần, số lượng theo cửa sổ bật lên trong game.
-- "Dùng Nhiên Liệu": khi bật cùng Sức Mạnh Khai Phá dự trữ, dùng hết Sức Mạnh Khai Phá dự trữ mới dùng Nhiên Liệu.
-- "Ưu tiên dùng vé trợ nhiên (thử nghiệm)": ở bản máy tính, Đài Hoa và Bóng Ngưng Trệ ưu tiên cày nhanh, sẽ giữ lại huấn luyện hỗ trợ, không đủ vé thì chuyển sang khiêu chiến thường.
+- "Dùng Sức Mạnh Khai Phá Dự Bị": mỗi mục phó bản bổ sung tối đa một lần, số lượng theo cửa sổ bật lên trong game.
+- "Dùng Nhiên Liệu": khi bật cùng Sức Mạnh Khai Phá Dự Bị, dùng hết Sức Mạnh Khai Phá Dự Bị mới dùng Nhiên Liệu.
+- "Ưu tiên dùng vé trợ nhiên (thử nghiệm)": ở bản máy tính, Đài Hoa Nhân Tạo và Hư Ảnh Ngưng Đọng ưu tiên cày nhanh, sẽ giữ lại huấn luyện hỗ trợ, không đủ vé thì chuyển sang khiêu chiến thường.
 
 #### Chiến đấu và nhân vật hỗ trợ
 
@@ -114,13 +114,13 @@ Trang này còn có hai cách hoàn thành bổ sung:
 
 Bật lên sẽ kiểm tra các sự kiện sau:
 
-- "Điểm danh hằng ngày": tự nhận "Vé Tàu Sao Đặc Biệt" hoặc "Ngọc Sao", gồm các quà đăng nhập theo sự kiện và quà lễ hội.
-- "花藏繁生" (Garden of Plenty), "异器盈界" (Realm of the Strange), "位面分裂" (Planar Fissure): khi có số lần nhân đôi, Sức Mạnh Khai Phá lần lượt được ưu tiên dùng cho Đài Hoa, Hang Xâm Thực và Chiết Xuất Trang Sức.
+- "Điểm danh hằng ngày": tự nhận "Vé Tàu Sao Đặc Biệt" hoặc "Ngọc Ánh Sao", gồm các quà đăng nhập theo sự kiện và quà lễ hội.
+- "花藏繁生" (Garden of Plenty), "异器盈界" (Realm of the Strange), "位面分裂" (Planar Fissure): khi có số lần nhân đôi, Sức Mạnh Khai Phá lần lượt được ưu tiên dùng cho Đài Hoa Nhân Tạo, Hang Động Xâm Thực và Chiết Xuất Trang Sức.
 - "Thông báo điểm nóng sự kiện": mỗi lần chạy gửi một thông báo kèm ảnh chụp điểm nóng sự kiện.
 
 ### Nhận phần thưởng
 
-Đánh dấu nội dung cần nhận: Ủy thác, thư, hỗ trợ, Huấn luyện hằng ngày, Huân Chương Vô Danh, mã đổi quà, thành tựu và tin nhắn. Mã đổi quà cũng có thể tự nhập hoặc đổi hàng loạt trong "Hộp công cụ".
+Đánh dấu nội dung cần nhận: Ủy thác, thư, hỗ trợ, Huấn luyện hằng ngày, Vinh Dự Vô Danh, mã đổi quà, thành tựu và tin nhắn. Mã đổi quà cũng có thể tự nhập hoặc đổi hàng loạt trong "Hộp công cụ".
 
 ### Càn quét bản đồ
 
@@ -137,12 +137,12 @@ Trước khi dùng hãy mở hết các điểm neo cần thiết, và hoàn th�
 >
 > Lộ trình chạy bản đồ đều do cộng đồng tự nguyện ghi lại thủ công, nếu bạn hứng thú, rất hoan nghênh tải lên lộ trình đã tối ưu hoặc lộ trình bản đồ phiên bản mới, giảm gánh nặng cho người bảo trì.
 
-### Dư Âm Chiến Trận
+### Dư Âm Chiến Đấu
 
-Bật lên thì Chạy toàn bộ sẽ ưu tiên dùng Sức Mạnh Khai Phá hoàn thành ba lượt `Dư Âm Chiến Trận` mỗi tuần.
+Bật lên thì Chạy toàn bộ sẽ ưu tiên dùng Sức Mạnh Khai Phá hoàn thành ba lượt `Dư Âm Chiến Đấu` mỗi tuần.
 
-- "Phó bản Dư Âm Chiến Trận": chọn mỗi tuần đánh boss nào. Khi bật `Nhiệm vụ → Tiêu thể lực → Cày gì → Bật mục tiêu bồi dưỡng`, mục tiêu bồi dưỡng có Dư Âm Chiến Trận thì đánh nó, không có mới đánh boss chọn ở đây.
-- "Bắt đầu Dư Âm Chiến Trận từ thứ mấy": hoãn ngày bắt đầu đánh. Ví dụ chọn thứ Năm, thứ Hai tới thứ Tư không đánh, thứ Năm tới Chủ nhật mới đánh.
+- "Phó bản Dư Âm Chiến Đấu": chọn mỗi tuần đánh boss nào. Khi bật `Nhiệm vụ → Tiêu thể lực → Cày gì → Bật mục tiêu bồi dưỡng`, mục tiêu bồi dưỡng có Dư Âm Chiến Đấu thì đánh nó, không có mới đánh boss chọn ở đây.
+- "Bắt đầu Dư Âm Chiến Đấu từ thứ mấy": hoãn ngày bắt đầu đánh. Ví dụ chọn thứ Năm, thứ Hai tới thứ Tư không đánh, thứ Năm tới Chủ nhật mới đánh.
 
 ### Chiến Tranh Tiền Tệ
 
@@ -203,7 +203,7 @@ Nên xếp đội hình trước, rồi mới để Chạy toàn bộ tiếp qu�
 
 ## Nhiệm vụ chuyên đề
 
-Sự kiện có thời hạn và các chế độ chơi nhận hết phần thưởng rồi thì không cần mở nữa được đặt ở trang "Nhiệm vụ chuyên đề" trên thanh bên, ví dụ [Vũ Trụ Mô Phỏng: Unknowable Domain](/assets/docs/Unknowable_vi_VN.md). Chúng không thuộc Chạy toàn bộ, khi cần thì chạy riêng ở đây, cũng có thể thêm vào Khởi động nhanh và lịch hẹn giờ.
+Sự kiện có thời hạn và các chế độ chơi nhận hết phần thưởng rồi thì không cần mở nữa được đặt ở trang "Nhiệm vụ chuyên đề" trên thanh bên, ví dụ [Vũ Trụ Mô Phỏng: Vùng Không Biết](/assets/docs/Unknowable_vi_VN.md). Chúng không thuộc Chạy toàn bộ, khi cần thì chạy riêng ở đây, cũng có thể thêm vào Khởi động nhanh và lịch hẹn giờ.
 
 - Bên trái chia nhóm theo trạng thái: "Đang tiến hành" ở trên; các nhiệm vụ đánh dấu đã nhận hết và sự kiện có thời hạn đã kết thúc được gom vào "Đã nhận hết · Đã kết thúc", mặc định thu gọn.
 - Bên phải là giải thích của nhiệm vụ đang chọn, kết quả lần chạy trước, lưu ý trước khi chạy và cài đặt. Trong lưu ý trước khi chạy, mục có dấu tích là điều kiện chương trình đã kiểm tra, dấu chéo là phải sửa trước, dấu chấm tròn là cần bạn tự xác nhận.

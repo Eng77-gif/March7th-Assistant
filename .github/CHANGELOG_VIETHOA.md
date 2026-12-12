@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Thuật ngữ theo wiki Việt: Dư Âm Chiến Đấu, Đài Hoa Nhân Tạo, Hư Ảnh Ngưng Đọng, Hang Động Xâm Thực, Vinh Dự Vô Danh, Chứng Nhận Tiếp Tế Đội Tàu, Ngọc Ánh Sao, Sức Mạnh Khai Phá Dự Bị, Vùng Không Biết, Rèn Luyện
 - Dịch phần mới của bản gốc v2026.12.12: chế độ PlayCover (macOS), trợ lý AI, changelog
 - Android: thêm APK riêng cho điện thoại arm64, nhẹ hơn ~47 MB; app tự chọn đúng bản khi cập nhật
 - Android: tải update bị chậm rì (vài chục KB/s) thì tự kết nối lại để lấy lại tốc độ

@@ -35,7 +35,7 @@ Gặp sự cố, hãy xem trước khi hỏi: [Câu hỏi thường gặp](../as
 ## Tính năng
 
 - **Hằng ngày**: Tiêu thể lực, Huấn luyện hằng ngày, nhận thưởng, Ủy thác, dọn bản đồ
-- **Hằng tuần**: Dư Âm Chiến Trận, Vũ Trụ Mô Phỏng, Vũ Trụ Phân Kỳ, Chiến Tranh Tiền Tệ, Hồi Ức Hỗn Độn, Truyện Hư Cấu, Ảo Ảnh Tận Thế
+- **Hằng tuần**: Dư Âm Chiến Đấu, Vũ Trụ Mô Phỏng, Vũ Trụ Phân Kỳ, Chiến Tranh Tiền Tệ, Hồi Ức Hỗn Độn, Truyện Hư Cấu, Ảo Ảnh Tận Thế
 - **Cloud Star Rail**: hỗ trợ chạy nền, chạy không cửa sổ và chạy bằng [Docker](../assets/docs/Docker_vi_VN.md)
 - **Bản Android**: cài thẳng lên điện thoại, game chạy trong màn hình ảo ở nền, hỗ trợ Hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md)
 - **Luân phiên nhiều tài khoản**: bản Windows chạy client trên máy có thể thêm nhiều tài khoản và làm nhiệm vụ lần lượt theo thứ tự; máy chủ chính thức Trung Quốc đổi tài khoản ngay trong khung đăng nhập của game, lịch hẹn giờ và `m7a.exe --account` cũng chạy được theo tài khoản, xem [Chi tiết tính năng và cài đặt](../assets/docs/Reference_vi_VN.md)

@@ -91,7 +91,7 @@ Khi không muốn làm hết một lượt, có hai cách:
 - **Khởi động nhanh**: trang Tổng quan mặc định có hai nút "Hằng ngày", "Tiêu thể lực" và hai menu "Chiến Tranh Tiền Tệ", "Vũ Trụ Phân Kỳ", bấm một cái là bắt đầu. Bấm "Sửa" để thêm các thao tác hay dùng của bạn.
 - **Chạy một mục**: bấm "Chạy một mục" ở trang Tổng quan, chọn một nhiệm vụ trong danh sách để chạy riêng.
 
-"Hằng ngày" chỉ làm nhóm việc mỗi ngày: mã đổi quà, sự kiện, Dư Âm Chiến Trận, Tiêu thể lực, Huấn luyện hằng ngày, cuối cùng nhận phần thưởng. Khác với Chạy toàn bộ, nó không xét hôm nay đã làm chưa, mục nào đã bật đều sẽ làm lại một lần.
+"Hằng ngày" chỉ làm nhóm việc mỗi ngày: mã đổi quà, sự kiện, Dư Âm Chiến Đấu, Tiêu thể lực, Huấn luyện hằng ngày, cuối cùng nhận phần thưởng. Khác với Chạy toàn bộ, nó không xét hôm nay đã làm chưa, mục nào đã bật đều sẽ làm lại một lần.
 
 ## Chọn phó bản để cày
 
@@ -103,7 +103,7 @@ Phần này cho bạn biết Sức Mạnh Khai Phá sẽ được tiêu vào đ�
 
 Bước trước không dùng được hoặc đã cày xong thì mới tới bước sau. Bên phải mỗi bước đều ghi rõ với cài đặt hiện tại có cày tới nó hay không.
 
-Mới bắt đầu dùng thì chỉ cần chọn phó bản muốn cày ở "Phó bản mặc định" là được, hai bước đầu có thể tạm bỏ qua. Muốn dùng Sức Mạnh Khai Phá dự trữ hoặc Nhiên Liệu khi không đủ Sức Mạnh Khai Phá, hãy bật ở "Nhiệm vụ → Tiêu thể lực → Khi không đủ Sức Mạnh Khai Phá".
+Mới bắt đầu dùng thì chỉ cần chọn phó bản muốn cày ở "Phó bản mặc định" là được, hai bước đầu có thể tạm bỏ qua. Muốn dùng Sức Mạnh Khai Phá Dự Bị hoặc Nhiên Liệu khi không đủ Sức Mạnh Khai Phá, hãy bật ở "Nhiệm vụ → Tiêu thể lực → Khi không đủ Sức Mạnh Khai Phá".
 
 Muốn xem toàn bộ tùy chọn của Tiêu thể lực, xem mục "Tiêu thể lực" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#tiêu-thể-lực).
 
@@ -136,7 +136,7 @@ Nội dung hằng tuần mặc định không bật hết. Muốn Chạy toàn b
 - **Chiến Tranh Tiền Tệ**: sau khi bật "Nhiệm vụ → Chiến Tranh Tiền Tệ → Đưa vào Chạy toàn bộ", Chạy toàn bộ sẽ tự đi đánh khi phần thưởng điểm tuần này chưa nhận đủ. Mặc định dùng Ván cờ ép xung và cấp bậc thấp nhất, Ván cờ ép xung phải mở khóa trong game trước. Muốn cày điểm thăng cấp hoặc leo cấp bậc, chọn trong "Cấu hình nhanh" cùng trang. Chỉ hỗ trợ client PC Tiếng Trung giản thể.
 - **Vũ Trụ Phân Kỳ**: sau khi bật "Nhiệm vụ → Vũ Trụ Phân Kỳ → Đưa vào Chạy toàn bộ", mỗi tuần tự nhận phần thưởng điểm.
 - **Treasures Lightward**: trong "Nhiệm vụ → Treasures Lightward" bật riêng Hồi Ức Hỗn Độn, Truyện Hư Cấu và Ảo Ảnh Tận Thế, rồi sắp xếp đội hình cần dùng. Nên xếp đội hình trước rồi mới giao cho Chạy toàn bộ.
-- **Dư Âm Chiến Trận**: sau khi bật "Nhiệm vụ → Dư Âm Chiến Trận", ba lượt Dư Âm Chiến Trận mỗi tuần sẽ được ưu tiên dùng Sức Mạnh Khai Phá để hoàn thành. Có thể chọn đánh boss nào, bắt đầu đánh từ thứ mấy.
+- **Dư Âm Chiến Đấu**: sau khi bật "Nhiệm vụ → Dư Âm Chiến Đấu", ba lượt Dư Âm Chiến Đấu mỗi tuần sẽ được ưu tiên dùng Sức Mạnh Khai Phá để hoàn thành. Có thể chọn đánh boss nào, bắt đầu đánh từ thứ mấy.
 - **Càn quét bản đồ**: bật ở "Nhiệm vụ → Càn quét bản đồ". Trước khi dùng hãy mở hết các điểm neo cần thiết, hoàn thành các nhiệm vụ gây cản trở dịch chuyển và tìm đường, và đặt FPS game là 60.
 
 > "Vũ Trụ Mô Phỏng" trong cùng trang đã ngừng bảo trì, gặp vấn đề hãy chuyển sang dùng Vũ Trụ Phân Kỳ.

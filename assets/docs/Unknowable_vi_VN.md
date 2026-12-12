@@ -1,6 +1,6 @@
-# Vũ Trụ Mô Phỏng: Unknowable Domain
+# Vũ Trụ Mô Phỏng: Vùng Không Biết
 
-Tự động khiêu chiến "Unknowable Domain" của Vũ Trụ Mô Phỏng: Fractal Archive vượt ải theo độ khó và số lần bạn chọn, Commonfolk Anthology đánh hết sáu ải theo thứ tự. Đây là chế độ chơi nhận hết phần thưởng rồi thì không cần mở nữa, nên không thuộc Chạy toàn bộ, chạy riêng ở trang "Nhiệm vụ chuyên đề" trên thanh bên.
+Tự động khiêu chiến "Vùng Không Biết" của Vũ Trụ Mô Phỏng: Fractal Archive vượt ải theo độ khó và số lần bạn chọn, Commonfolk Anthology đánh hết sáu ải theo thứ tự. Đây là chế độ chơi nhận hết phần thưởng rồi thì không cần mở nữa, nên không thuộc Chạy toàn bộ, chạy riêng ở trang "Nhiệm vụ chuyên đề" trên thanh bên.
 
 ## Chuẩn bị trước khi chạy
 
@@ -11,14 +11,14 @@ Tự động khiêu chiến "Unknowable Domain" của Vũ Trụ Mô Phỏng: Fra
 
 ## Cách chạy
 
-Mở "Nhiệm vụ chuyên đề" ở thanh bên, chọn "Vũ Trụ Mô Phỏng: Unknowable Domain":
+Mở "Nhiệm vụ chuyên đề" ở thanh bên, chọn "Vũ Trụ Mô Phỏng: Vùng Không Biết":
 
-- Bấm "Chạy ngay" (Chạy theo cài đặt): vào Unknowable Domain từ Vũ Trụ Mô Phỏng, khiêu chiến theo cài đặt bên dưới; nếu đang ở trong lượt chơi rồi, hãy dùng "Tiếp quản giữa chừng".
-- Mũi tên bên phải "Chạy ngay" có "Tiếp quản giữa chừng": dùng khi bạn đang ở trong lượt chơi Unknowable Domain, chỉ tiếp quản màn hình hiện tại, không vào lại, cũng không đổi tài khoản.
+- Bấm "Chạy ngay" (Chạy theo cài đặt): vào Vùng Không Biết từ Vũ Trụ Mô Phỏng, khiêu chiến theo cài đặt bên dưới; nếu đang ở trong lượt chơi rồi, hãy dùng "Tiếp quản giữa chừng".
+- Mũi tên bên phải "Chạy ngay" có "Tiếp quản giữa chừng": dùng khi bạn đang ở trong lượt chơi Vùng Không Biết, chỉ tiếp quản màn hình hiện tại, không vào lại, cũng không đổi tài khoản.
 - Trong lúc chạy có thể tạm dừng, tiếp tục hoặc dừng ở trang "Chạy".
 - Nhận hết phần thưởng rồi thì bấm "Đánh dấu đã nhận hết", mục này sẽ được chuyển xuống cuối danh sách; muốn chạy lại thì cứ mở ra, cũng có thể "Khôi phục về đang tiến hành".
 
-Khởi động nhanh và lịch hẹn giờ cũng chọn được "Vũ Trụ Mô Phỏng: Unknowable Domain". Khi bật nhiều tài khoản, nó chạy theo tài khoản đang chọn, không tham gia luân phiên nhiều tài khoản; "Đã nhận hết" cũng được ghi riêng theo tài khoản.
+Khởi động nhanh và lịch hẹn giờ cũng chọn được "Vũ Trụ Mô Phỏng: Vùng Không Biết". Khi bật nhiều tài khoản, nó chạy theo tài khoản đang chọn, không tham gia luân phiên nhiều tài khoản; "Đã nhận hết" cũng được ghi riêng theo tài khoản.
 
 ## Giải thích cài đặt
 
@@ -48,7 +48,7 @@ Khi chọn Commonfolk Anthology, nhóm này sẽ bị ẩn.
 - Dừng lại và báo chưa mở khóa "Someone's Mausoleum": các ải cốt truyện tiền đề (消逝的帝国, 未来的预演, 冰冷的技术, 知识的中心) chưa được hỗ trợ. Hãy tự vượt các ải cốt truyện tiền đề trong game trước, mở khóa "Someone's Mausoleum" rồi mới chạy; nếu muốn hỗ trợ ải cốt truyện, hãy tự vào khu vực ải trước rồi dùng "Tiếp quản giữa chừng", nhưng gặp cốt truyện hoặc tạm rời về màn hình chính vẫn cần xử lý thủ công.
 - Dừng lại và báo "Chaos Ripple": đoạn cốt truyện này chưa được hỗ trợ. Hãy tự hoàn thành ải cốt truyện và đoạn hội thoại phía sau trong game, rồi chạy lại một lần. Cố dùng "Tiếp quản giữa chừng" có thể gặp vấn đề ngoài dự kiến.
 - Đến thời gian giới hạn mỗi lượt: nhiệm vụ dừng và giữ lại lượt chơi hiện tại, lần chạy sau đánh tiếp.
-- Thua: sẽ bấm "终止战斗并结算" (Kết thúc trận và kết toán) để về màn hình chính Unknowable Domain, mặc định tiếp tục khiêu chiến; tắt "Thua vẫn tiếp tục lượt sau" thì dừng luôn. Commonfolk Anthology thua sẽ thử lại các ải chưa vượt.
+- Thua: sẽ bấm "终止战斗并结算" (Kết thúc trận và kết toán) để về màn hình chính Vùng Không Biết, mặc định tiếp tục khiêu chiến; tắt "Thua vẫn tiếp tục lượt sau" thì dừng luôn. Commonfolk Anthology thua sẽ thử lại các ải chưa vượt.
 
 ## Dòng lệnh
 
@@ -100,7 +100,7 @@ Khi tới gần khung tranh, dùng lại cách phán đoán dọn chướng ng�
 
 Ở khu trận thường, đánh xong mà không vào màn hình chiến đấu thì tạm rời và tiếp tục khu vực cũ để kiểm tra lại một lần. Vào lại vẫn không thấy thông báo mục tiêu mới thử lối vào khu vực tiếp theo, dùng chuyển cảnh thực tế để xác nhận đã qua khu vực, không ghi chiến thắng boss chưa được xác nhận. Kiểm tra lại, tấn công và dẫn đường ra lối thoát dùng chung thời hạn khôi phục lần này; vẫn còn mục tiêu mà không vào trận được thì giữ lượt chơi và nêu lý do.
 
-Sau khi tạm rời mà không về văn phòng hoặc trang chủ Unknowable Domain, trước tiên dùng kiểm tra bỏ qua, xác nhận bỏ qua, lựa chọn hội thoại và mũi tên tiếp tục của tự động hội thoại để xử lý cốt truyện, rồi tiếp tục lượt cũ. Việc xử lý dùng chung thời hạn của bước hiện tại và thời gian giới hạn mỗi lượt, có phản hồi tạm dừng và dừng; liên tục không khôi phục được thì ghi rõ lý do.
+Sau khi tạm rời mà không về văn phòng hoặc trang chủ Vùng Không Biết, trước tiên dùng kiểm tra bỏ qua, xác nhận bỏ qua, lựa chọn hội thoại và mũi tên tiếp tục của tự động hội thoại để xử lý cốt truyện, rồi tiếp tục lượt cũ. Việc xử lý dùng chung thời hạn của bước hiện tại và thời gian giới hạn mỗi lượt, có phản hồi tạm dừng và dừng; liên tục không khôi phục được thì ghi rõ lý do.
 
 Khi nhắm lối ra, mục tiêu liên tục tiến dần vào giữa màn hình thì tiếp tục xoay; 10 giây liên tục không có tiến triển rõ rệt mới thử dịch ngang đi vòng A 0,5 giây, W 0,5 giây, rồi dùng khung hình mới định vị lại. Mỗi lần dẫn đường ra lối thoát đi vòng tối đa hai lần, dùng chung số lần và thời gian với việc đi vòng khi bàn điều chỉnh chắn đường. Không tìm thấy điểm tương tác, đi vòng hai lần vẫn không nhắm trúng, hoặc trên đường tới gần liên tục mất mục tiêu, thì trước tiên dùng khung hình mới xác nhận chưa chuyển cảnh, rồi tạm rời và tiếp tục lượt cũ một lần, định vị lại lối ra; không chơi lại lượt mới, không xóa số lần đi vòng đã dùng, cũng không kéo dài thời hạn dẫn đường lần này. Vào lại vẫn không tiếp tục được thì ghi rõ lý do; chế độ nhà phát triển giữ lượt chơi, chạy chính thức theo quy trình chơi lại đã cấu hình.
 

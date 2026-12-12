@@ -455,7 +455,7 @@ msgstr ""
 
 #: app/card/messagebox_custom.py:1064
 msgid "历战余响"
-msgstr "Dư Âm Chiến Trận"
+msgstr "Dư Âm Chiến Đấu"
 
 #: app/card/messagebox_custom.py:1074
 msgid "体力计划会在清体力前优先执行，未勾选保留时，完成后会自动从列表中删除"
@@ -1381,19 +1381,19 @@ msgstr "Loại phó bản"
 
 #: app/setting_interface.py:225
 msgid "拟造花萼（金）"
-msgstr "Đài Hoa (Vàng)"
+msgstr "Đài Hoa Nhân Tạo (Vàng)"
 
 #: app/setting_interface.py:225
 msgid "拟造花萼（赤）"
-msgstr "Đài Hoa (Đỏ)"
+msgstr "Đài Hoa Nhân Tạo (Đỏ)"
 
 #: app/setting_interface.py:225
 msgid "凝滞虚影"
-msgstr "Bóng Ngưng Trệ"
+msgstr "Hư Ảnh Ngưng Đọng"
 
 #: app/setting_interface.py:225
 msgid "侵蚀隧洞"
-msgstr "Hang Xâm Thực"
+msgstr "Hang Động Xâm Thực"
 
 #: app/setting_interface.py:225
 msgid "饰品提取"
@@ -1418,12 +1418,12 @@ msgstr "Bật tiêu thể lực"
 #: app/setting_interface.py:261
 msgid "仅影响完整运行和“日常”中的历战余响与清体力，不影响单独执行“清体力”任务"
 msgstr ""
-"Chỉ ảnh hưởng Dư Âm Chiến Trận và tiêu thể lực trong Chạy toàn bộ và \"Hằng "
+"Chỉ ảnh hưởng Dư Âm Chiến Đấu và tiêu thể lực trong Chạy toàn bộ và \"Hằng "
 "ngày\", không ảnh hưởng khi chạy riêng nhiệm vụ \"Tiêu thể lực\""
 
 #: app/setting_interface.py:273
 msgid "使用后备开拓力"
-msgstr "Dùng Sức Mạnh Khai Phá dự trữ"
+msgstr "Dùng Sức Mạnh Khai Phá Dự Bị"
 
 #: app/setting_interface.py:279
 msgid "使用燃料"
@@ -1436,7 +1436,7 @@ msgstr "Ưu tiên dùng phiếu trợ nhiên liệu (thử nghiệm)"
 #: app/setting_interface.py:304
 msgid "PC 花萼、凝滞虚影优先快速刷取，保留支援实训，券不足时普通挑战"
 msgstr ""
-"Trên PC, ưu tiên càn nhanh Đài Hoa và Bóng Ngưng Trệ, giữ lại mục tiêu Huấn "
+"Trên PC, ưu tiên càn nhanh Đài Hoa Nhân Tạo và Hư Ảnh Ngưng Đọng, giữ lại mục tiêu Huấn "
 "luyện hằng ngày cần nhân vật hỗ trợ, khi thiếu phiếu thì khiêu chiến thường"
 
 #: app/setting_interface.py:287
@@ -1516,34 +1516,34 @@ msgstr "Số lần Chiết Xuất Trang Sức mỗi tuần"
 msgid "目标有足够资源后，执行饰品提取的次数，其余时间执行侵蚀隧洞"
 msgstr ""
 "Số lần chạy Chiết Xuất Trang Sức sau khi mục tiêu đủ tài nguyên, thời gian "
-"còn lại chạy Hang Xâm Thực"
+"còn lại chạy Hang Động Xâm Thực"
 
 #: app/setting_interface.py:357
 msgid "仅识别到侵蚀隧洞/饰品提取时使用自定义副本"
 msgstr ""
-"Dùng phó bản tùy chỉnh khi chỉ nhận diện được Hang Xâm Thực/Chiết Xuất Trang"
+"Dùng phó bản tùy chỉnh khi chỉ nhận diện được Hang Động Xâm Thực/Chiết Xuất Trang"
 " Sức"
 
 #: app/setting_interface.py:358
 msgid "开启后，当培养目标仅包含侵蚀隧洞和饰品提取时，清体力将改用你在体力设置中配置的副本"
 msgstr ""
-"Khi bật, nếu mục tiêu bồi dưỡng chỉ gồm Hang Xâm Thực và Chiết Xuất Trang "
+"Khi bật, nếu mục tiêu bồi dưỡng chỉ gồm Hang Động Xâm Thực và Chiết Xuất Trang "
 "Sức, tiêu thể lực sẽ chuyển sang phó bản bạn đã cấu hình trong Cài đặt thể "
 "lực"
 
 #: app/setting_interface.py:364
 msgid "启用历战余响"
-msgstr "Bật Dư Âm Chiến Trận"
+msgstr "Bật Dư Âm Chiến Đấu"
 
 #: app/setting_interface.py:365
 msgid "每周体力优先完成三次「历战余响」，支持配置从周几后开始执行，仅限完整运行生效"
 msgstr ""
-"Mỗi tuần ưu tiên dùng thể lực hoàn thành 3 lần \"Dư Âm Chiến Trận\", có thể "
+"Mỗi tuần ưu tiên dùng thể lực hoàn thành 3 lần \"Dư Âm Chiến Đấu\", có thể "
 "cấu hình bắt đầu từ thứ mấy, chỉ có hiệu lực khi Chạy toàn bộ"
 
 #: app/setting_interface.py:370
 msgid "上次完成历战余响的时间"
-msgstr "Lần cuối hoàn thành Dư Âm Chiến Trận"
+msgstr "Lần cuối hoàn thành Dư Âm Chiến Đấu"
 
 #: app/setting_interface.py:399
 msgid "日常设置"
@@ -1588,7 +1588,7 @@ msgstr "Điểm danh hằng ngày"
 #: app/setting_interface.py:441
 msgid "自动领取「星轨专票」或「星琼」，包含巡星之礼、巡光之礼和庆典祝礼活动"
 msgstr ""
-"Tự động nhận \"Vé Đặc Biệt Tinh Quỹ\" hoặc \"Ngọc Sao\", gồm các sự kiện quà"
+"Tự động nhận \"Vé Đặc Biệt Tinh Quỹ\" hoặc \"Ngọc Ánh Sao\", gồm các sự kiện quà"
 " đăng nhập và quà lễ hội"
 
 #: app/setting_interface.py:446
@@ -1597,7 +1597,7 @@ msgstr "Hoa Tàng Phồn Sinh"
 
 #: app/setting_interface.py:447
 msgid "存在双倍次数时体力优先「拟造花萼」"
-msgstr "Khi có lượt nhân đôi, ưu tiên dùng thể lực cho \"Đài Hoa\""
+msgstr "Khi có lượt nhân đôi, ưu tiên dùng thể lực cho \"Đài Hoa Nhân Tạo\""
 
 #: app/setting_interface.py:452
 msgid "异器盈界"
@@ -1605,7 +1605,7 @@ msgstr "Dị Khí Doanh Giới"
 
 #: app/setting_interface.py:453
 msgid "存在双倍次数时体力优先「侵蚀隧洞」"
-msgstr "Khi có lượt nhân đôi, ưu tiên dùng thể lực cho \"Hang Xâm Thực\""
+msgstr "Khi có lượt nhân đôi, ưu tiên dùng thể lực cho \"Hang Động Xâm Thực\""
 
 #: app/setting_interface.py:458
 msgid "位面分裂"
@@ -1641,7 +1641,7 @@ msgstr "Hỗ trợ"
 
 #: app/setting_interface.py:500
 msgid "无名勋礼"
-msgstr "Huân Chương Vô Danh"
+msgstr "Vinh Dự Vô Danh"
 
 #: app/setting_interface.py:506
 msgid "成就"
@@ -7696,7 +7696,7 @@ msgstr ""
 #: app/setting_interface.py:290
 msgid "同时启用后备开拓力时，后备库存用完才使用燃料"
 msgstr ""
-"Khi bật đồng thời Sức Mạnh Khai Phá dự trữ, chỉ dùng Nhiên Liệu khi kho dự "
+"Khi bật đồng thời Sức Mạnh Khai Phá Dự Bị, chỉ dùng Nhiên Liệu khi kho dự "
 "trữ đã hết"
 
 #: app/setting_interface.py:306
@@ -8040,7 +8040,7 @@ msgstr "Đêm Dài"
 #: module/game/adb_ready.py:118
 msgid "等待列车补给弹窗关闭并返回主界面超时，请在游戏中检查领取状态"
 msgstr ""
-"Chờ hộp thoại Tiếp Tế Đoàn Tàu đóng và quay về giao diện chính quá thời "
+"Chờ hộp thoại Chứng Nhận Tiếp Tế Đội Tàu đóng và quay về giao diện chính quá thời "
 "gian, vui lòng kiểm tra trạng thái nhận thưởng trong game"
 
 #: app/sub_interfaces/hotkey_interface.py:58
@@ -9210,7 +9210,7 @@ msgstr "Tệp chạy adb"
 
 #: module/search/setting_text.py:3
 msgid "上次完成3次「历战余响」的时间戳"
-msgstr "Mốc thời gian lần cuối hoàn thành 3 lần \"Dư Âm Chiến Trận\""
+msgstr "Mốc thời gian lần cuối hoàn thành 3 lần \"Dư Âm Chiến Đấu\""
 
 #: module/search/setting_text.py:3
 msgid "上次运行模拟宇宙的时间戳，用于记录和控制运行频率"
@@ -9310,13 +9310,13 @@ msgstr "Bắt buộc điền khi bật gửi ảnh"
 #: module/search/setting_text.py:3
 msgid "周几开始执行「历战余响」，假设值为4，那么周1、2、3不执行「历战余响」，周4、5、6、7则执行"
 msgstr ""
-"Bắt đầu chạy \"Dư Âm Chiến Trận\" từ thứ mấy trong tuần, ví dụ giá trị là 4 "
-"thì thứ 2, 3, 4 không chạy \"Dư Âm Chiến Trận\", còn thứ 5, 6, 7, CN thì "
+"Bắt đầu chạy \"Dư Âm Chiến Đấu\" từ thứ mấy trong tuần, ví dụ giá trị là 4 "
+"thì thứ 2, 3, 4 không chạy \"Dư Âm Chiến Đấu\", còn thứ 5, 6, 7, CN thì "
 "chạy"
 
 #: module/settings_registry.py:125
 msgid "周几开始执行历战余响"
-msgstr "Bắt đầu chạy Dư Âm Chiến Trận từ thứ mấy"
+msgstr "Bắt đầu chạy Dư Âm Chiến Đấu từ thứ mấy"
 
 #: module/search/setting_text.py:3
 msgid "在总览问候区显示 Q 版小人"
@@ -9436,7 +9436,7 @@ msgstr "Dọn kẻ địch thế giới mở theo tuyến đường bản đồ.
 
 #: module/task_catalog.py:52
 msgid "按所选星期挑战历战余响。"
-msgstr "Khiêu chiến Dư Âm Chiến Trận từ ngày đã chọn trong tuần."
+msgstr "Khiêu chiến Dư Âm Chiến Đấu từ ngày đã chọn trong tuần."
 
 #: module/content_pages.py:108
 msgid "按月和其他"
@@ -9470,7 +9470,7 @@ msgstr "Không kết nối được dịch vụ thông báo"
 
 #: module/search/setting_text.py:3
 msgid "是否体力优先完成3次「历战余响」"
-msgstr "Ưu tiên dùng thể lực hoàn thành 3 lần \"Dư Âm Chiến Trận\""
+msgstr "Ưu tiên dùng thể lực hoàn thành 3 lần \"Dư Âm Chiến Đấu\""
 
 #: module/search/setting_text.py:3
 msgid "是否使用支援角色"
@@ -9567,7 +9567,7 @@ msgstr "Nhận thưởng hỗ trợ"
 
 #: module/search/setting_text.py:3
 msgid "是否领取无名勋礼奖励"
-msgstr "Nhận thưởng Huân Chương Vô Danh"
+msgstr "Nhận thưởng Vinh Dự Vô Danh"
 
 #: module/search/setting_text.py:3
 msgid "是否领取每日实训奖励"
@@ -10065,7 +10065,7 @@ msgid "上次发送成功"
 msgstr "Lần gửi trước thành công"
 
 msgid "上次完成历战余响"
-msgstr "Lần cuối hoàn thành Dư Âm Chiến Trận"
+msgstr "Lần cuối hoàn thành Dư Âm Chiến Đấu"
 
 msgid "上次完成每日实训"
 msgstr "Lần cuối hoàn thành Huấn luyện hằng ngày"
@@ -10351,7 +10351,7 @@ msgstr "Thường không cần sửa, chỉ chỉnh khi cần tìm lỗi."
 msgid "通过 ADB 连接手机或模拟器，支持清体力、每日实训、领奖和历战余响。"
 msgstr ""
 "Kết nối điện thoại hoặc trình giả lập qua ADB, hỗ trợ tiêu thể lực, Huấn "
-"luyện hằng ngày, nhận thưởng và Dư Âm Chiến Trận."
+"luyện hằng ngày, nhận thưởng và Dư Âm Chiến Đấu."
 
 msgid "部分任务"
 msgstr "Một phần nhiệm vụ"
@@ -10813,7 +10813,7 @@ msgstr "lượt chưa ra 5★"
 
 #: app/gacha/cards.py:152
 msgid "距离保底 {pulls} 抽（约 {jade} 星琼）"
-msgstr "Còn {pulls} lượt tới bảo hiểm (khoảng {jade} Ngọc Sao)"
+msgstr "Còn {pulls} lượt tới bảo hiểm (khoảng {jade} Ngọc Ánh Sao)"
 
 #: app/gacha/cards.py:183
 msgid "五星出货分布"
@@ -11696,7 +11696,7 @@ msgstr ""
 
 #: module/accounts/differences.py:86
 msgid "拟造花萼（金）偏好地区"
-msgstr "Khu vực ưu tiên cho Đài Hoa (Vàng)"
+msgstr "Khu vực ưu tiên cho Đài Hoa Nhân Tạo (Vàng)"
 
 #: app/schedule_dialog.py:320
 msgid "指定的账号不可用"
@@ -12472,7 +12472,7 @@ msgstr ""
 
 #: module/setup/tasks.py:46
 msgid "委托、邮件、无名勋礼、兑换码等"
-msgstr "Ủy thác, thư, Huân Chương Vô Danh, mã đổi quà..."
+msgstr "Ủy thác, thư, Vinh Dự Vô Danh, mã đổi quà..."
 
 #: app/setup/dialog.py:235
 msgid "安装位置或连接方式"
@@ -13873,7 +13873,7 @@ msgstr "Lần trước chưa hoàn thành"
 
 #: utils/tasks.py:15
 msgid "不可知域中途接管"
-msgstr "Tiếp quản giữa chừng Unknowable Domain"
+msgstr "Tiếp quản giữa chừng Vùng Không Biết"
 
 #: module/search/setting_text.py:192
 msgid "击破"
@@ -13947,7 +13947,7 @@ msgstr "Chưa chạy"
 
 #: utils/tasks.py:15
 msgid "模拟宇宙·不可知域"
-msgstr "Vũ Trụ Mô Phỏng: Unknowable Domain"
+msgstr "Vũ Trụ Mô Phỏng: Vùng Không Biết"
 
 #: app/content/special_model.py:35
 msgid "没有完成"
@@ -14065,7 +14065,7 @@ msgstr ""
 "Các mục trong chuẩn bị hằng ngày phụ thuộc lẫn nhau, chỉ có thể di chuyển cả"
 " nhóm, Huấn luyện hằng ngày phải xếp sau nhóm này. Khi Huấn luyện hằng ngày "
 "hoặc nhận thưởng hằng ngày được xếp trước các nhiệm vụ khác, cuối Chạy toàn "
-"bộ sẽ nhận lại phần thưởng Huấn luyện và Huân Chương Vô Danh một lần nữa."
+"bộ sẽ nhận lại phần thưởng Huấn luyện và Vinh Dự Vô Danh một lần nữa."
 
 #: module/overview/order.py:58
 msgid "完整运行顺序已在其他窗口修改，请重新打开调整。"
@@ -14448,7 +14448,7 @@ msgstr "Đánh boss nào"
 
 #: module/settings_registry.py:112
 msgid "历战余响副本"
-msgstr "Phó bản Dư Âm Chiến Trận"
+msgstr "Phó bản Dư Âm Chiến Đấu"
 
 #: app/card/comboboxsettingcard2.py:42
 msgid "每周 3 次奖励都打这个副本"
@@ -14457,22 +14457,22 @@ msgstr "Cả 3 lượt thưởng mỗi tuần đều đánh phó bản này"
 #: app/card/comboboxsettingcard2.py:70
 msgid "已启用培养目标：培养目标里有历战余响时打它，没有时才打这个"
 msgstr ""
-"Đã bật mục tiêu bồi dưỡng: khi mục tiêu bồi dưỡng có Dư Âm Chiến Trận thì "
+"Đã bật mục tiêu bồi dưỡng: khi mục tiêu bồi dưỡng có Dư Âm Chiến Đấu thì "
 "đánh nó, không có mới đánh phó bản này"
 
 #: app/card/comboboxsettingcard2.py:71
 msgid "已启用培养目标：培养目标里有历战余响时打它，没有时不打（这里还没选）"
 msgstr ""
-"Đã bật mục tiêu bồi dưỡng: khi mục tiêu bồi dưỡng có Dư Âm Chiến Trận thì "
+"Đã bật mục tiêu bồi dưỡng: khi mục tiêu bồi dưỡng có Dư Âm Chiến Đấu thì "
 "đánh nó, không có thì không đánh (ở đây chưa chọn)"
 
 #: app/card/comboboxsettingcard2.py:73
 msgid "还没选副本，不会打历战余响"
-msgstr "Chưa chọn phó bản, sẽ không đánh Dư Âm Chiến Trận"
+msgstr "Chưa chọn phó bản, sẽ không đánh Dư Âm Chiến Đấu"
 
 #: app/card/messagebox_custom.py:832
 msgid "历战余响在「任务 › 历战余响」里选"
-msgstr "Chọn Dư Âm Chiến Trận ở \"Nhiệm vụ › Dư Âm Chiến Trận\""
+msgstr "Chọn Dư Âm Chiến Đấu ở \"Nhiệm vụ › Dư Âm Chiến Đấu\""
 
 #: app/tools/adb_service.py:311
 msgid ""

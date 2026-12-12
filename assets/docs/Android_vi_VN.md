@@ -14,12 +14,12 @@ Cả quá trình chỉ có ba bước: **cài app → cấp quyền theo hướn
 
 ## Làm được gì
 
-- **Hằng ngày (日常)** (khuyên dùng): làm một lượt mã đổi quà → Dư Âm Chiến Trận → Tiêu thể lực → nhận phần thưởng → Huấn luyện hằng ngày. Một bước chưa xong thì các bước sau vẫn tiếp tục bình thường.
+- **Hằng ngày (日常)** (khuyên dùng): làm một lượt mã đổi quà → Dư Âm Chiến Đấu → Tiêu thể lực → nhận phần thưởng → Huấn luyện hằng ngày. Một bước chưa xong thì các bước sau vẫn tiếp tục bình thường.
 - **Huấn luyện hằng ngày (每日实训)**: làm bù các nhiệm vụ huấn luyện chưa xong, nhận điểm năng động và hộp quà.
-- **Tiêu thể lực (清体力)**: tiêu Sức Mạnh Khai Phá vào phó bản bạn chọn, có thể kết hợp kế hoạch thể lực, mục tiêu bồi dưỡng, Sức Mạnh Khai Phá dự trữ, Nhiên Liệu và nhân vật hỗ trợ.
+- **Tiêu thể lực (清体力)**: tiêu Sức Mạnh Khai Phá vào phó bản bạn chọn, có thể kết hợp kế hoạch thể lực, mục tiêu bồi dưỡng, Sức Mạnh Khai Phá Dự Bị, Nhiên Liệu và nhân vật hỗ trợ.
 - **Mã đổi quà (兑换码)**: một chạm lấy mã đổi quà mới nhất từ livestream, sự kiện rồi đổi lần lượt, cũng có thể tự điền.
 
-"Nhận phần thưởng" gồm Ủy thác, thư, hỗ trợ, Huấn luyện hằng ngày, Huân Chương Vô Danh, mã đổi quà và tin nhắn, có thể bật tắt từng mục trong cài đặt. Bật mã đổi quà thì trợ lý sẽ tự lấy mã mới nhất, khi đổi sẽ ghi đè nội dung trong clipboard của điện thoại.
+"Nhận phần thưởng" gồm Ủy thác, thư, hỗ trợ, Huấn luyện hằng ngày, Vinh Dự Vô Danh, mã đổi quà và tin nhắn, có thể bật tắt từng mục trong cài đặt. Bật mã đổi quà thì trợ lý sẽ tự lấy mã mới nhất, khi đổi sẽ ghi đè nội dung trong clipboard của điện thoại.
 
 Các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ, càn quét bản đồ, Treasures Lightward, cùng các tính năng như tự chạy theo lịch hẹn giờ, gửi thông báo tới QQ / WeChat, hiện chỉ có [bản máy tính](/assets/docs/Tutorial_vi_VN.md) hỗ trợ. Bản Android mỗi lần cần bạn tự bấm "Bắt đầu (开始)".
 
@@ -100,7 +100,7 @@ Bấm "Kiểm tra Root (检查 Root)", trong cửa sổ bật lên của ứng d
 ## Bước 3: Chọn nhiệm vụ, bắt đầu chạy
 
 1. Bấm "Nhiệm vụ (任务)" ở dưới, chọn một nhiệm vụ cần chạy. Lần đầu dùng khuyên chọn "Hằng ngày (日常)". Nếu chọn "Mã đổi quà (兑换码)", bấm "Lấy mã đổi quà mới nhất (获取最新兑换码)" bên dưới (cũng có thể tự điền), rồi bấm "Bắt đầu đổi (开始兑换)".
-2. Ở "Cài đặt (设置)" bên dưới, điều chỉnh việc cần làm, ví dụ Tiêu thể lực cày phó bản nào ("Loại phó bản (副本类型)" và "Tên phó bản (副本名称)"), có dùng Sức Mạnh Khai Phá dự trữ không. Bật "Bật mục tiêu bồi dưỡng (启用培养目标)" thì Tiêu thể lực và Dư Âm Chiến Trận sẽ đọc mục tiêu bồi dưỡng trong game trước, chọn phó bản theo mục tiêu, không đọc được thì mới cày phó bản bạn chọn. Các cài đặt này dùng chung cho Hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực, sửa một lần là được.
+2. Ở "Cài đặt (设置)" bên dưới, điều chỉnh việc cần làm, ví dụ Tiêu thể lực cày phó bản nào ("Loại phó bản (副本类型)" và "Tên phó bản (副本名称)"), có dùng Sức Mạnh Khai Phá Dự Bị không. Bật "Bật mục tiêu bồi dưỡng (启用培养目标)" thì Tiêu thể lực và Dư Âm Chiến Đấu sẽ đọc mục tiêu bồi dưỡng trong game trước, chọn phó bản theo mục tiêu, không đọc được thì mới cày phó bản bạn chọn. Các cài đặt này dùng chung cho Hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực, sửa một lần là được.
 3. Nếu điện thoại cài server Bilibili, server quốc tế hoặc Cloud Star Rail, vào "Cài đặt → Game → Client game (设置 → 游戏 → 游戏客户端)" chọn bản tương ứng; cài đặt liên quan tới Cloud Star Rail xem mục "Dùng Cloud Star Rail" bên dưới.
 4. Quay về "Trang chủ (首页)" bấm "Bắt đầu Hằng ngày (开始日常)" (chữ trên nút đổi theo nhiệm vụ đã chọn). Android 13 trở lên lần đầu bắt đầu sẽ hỏi có cho phép thông báo không, nên cho phép, như vậy có thể xem tiến độ trên thanh thông báo và dừng bất cứ lúc nào.
 5. Tiếp theo giao cho March 7th:

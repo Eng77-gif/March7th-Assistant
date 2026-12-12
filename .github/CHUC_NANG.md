@@ -5,13 +5,13 @@ Liệt kê theo nền tảng. Chi tiết cài đặt xem [Reference_vi_VN.md](..
 ## Windows
 
 Hằng ngày
-- Tiêu Sức Mạnh Khai Phá: Đài Hoa (Vàng/Đỏ), Hang Xâm Thực, Chiết Xuất Trang Sức, Dư Âm Chiến Trận; dùng Nhiên Liệu, Thiết Bị Kết Nối
+- Tiêu Sức Mạnh Khai Phá: Đài Hoa Nhân Tạo (Vàng/Đỏ), Hang Động Xâm Thực, Chiết Xuất Trang Sức, Dư Âm Chiến Đấu; dùng Nhiên Liệu, Thiết Bị Kết Nối
 - Huấn luyện hằng ngày: tự làm bù nhiệm vụ huấn luyện
-- Nhận thưởng: Ủy thác, Thư, Hỗ trợ, Huân Chương Vô Danh, Tiếp Tế Đoàn Tàu
+- Nhận thưởng: Ủy thác, Thư, Hỗ trợ, Vinh Dự Vô Danh, Chứng Nhận Tiếp Tế Đội Tàu
 - Mã đổi quà, mục tiêu bồi dưỡng, dọn bản đồ
 
 Hằng tuần
-- Dư Âm Chiến Trận
+- Dư Âm Chiến Đấu
 - Vũ Trụ Mô Phỏng, Vũ Trụ Phân Kỳ
 - Chiến Tranh Tiền Tệ
 - Hồi Ức Hỗn Độn, Truyện Hư Cấu, Ảo Ảnh Tận Thế
@@ -30,7 +30,7 @@ Khác
 
 ## Android
 
-- Hằng ngày: Mã đổi quà → mục tiêu bồi dưỡng → Dư Âm Chiến Trận → Tiêu thể lực → Nhận thưởng → Huấn luyện hằng ngày
+- Hằng ngày: Mã đổi quà → mục tiêu bồi dưỡng → Dư Âm Chiến Đấu → Tiêu thể lực → Nhận thưởng → Huấn luyện hằng ngày
 - Game chạy trong màn hình ảo ở nền, cần Shizuku hoặc Root
 - Hỗ trợ client CN, Global, VN (`com.HoYoverse.hkrpgvn`), Cloud Star Rail
 - Cập nhật trong app từ repo này, có kênh thử nghiệm
