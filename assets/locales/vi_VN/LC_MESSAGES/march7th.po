@@ -3396,11 +3396,15 @@ msgstr "Trợ lý AI"
 #: module/search/setting_text.py:43
 msgid "将提示词发给千问办公、WorkBuddy、豆包工作、DeepSeek Harness 等本地 AI 助手，让它操作三月七小助手"
 msgstr ""
+"Gửi prompt cho trợ lý AI chạy trên máy như Qwen Office, WorkBuddy, Doubao "
+"Work, DeepSeek Harness để nó điều khiển Trợ lý March 7th"
 
 #: app/content/settings/about.py
 #, python-brace-format
 msgid "将提示词发给千问办公、WorkBuddy、豆包工作、DeepSeek Harness 等本地 AI 助手，让它操作{name}"
 msgstr ""
+"Gửi prompt cho trợ lý AI chạy trên máy như Qwen Office, WorkBuddy, Doubao "
+"Work, DeepSeek Harness để nó điều khiển {name}"
 
 #: app/setting_interface.py:2537
 msgid "立即前往"
@@ -3774,6 +3778,9 @@ msgid ""
 "请先阅读 {skill_file} ，按其中的说明帮我操作它；如果当前无法访问本机文件或处于云端沙箱，请先提醒我切换到桌面端的本地模式。\n"
 "如果你支持 Skill（技能），请把文件夹 {skill_dir} 复制到你会加载的用户级技能目录（支持 ~/.agents/skills/ 时优先放这里，否则放到你自己的技能目录），以后就不需要我再提供这段说明。"
 msgstr ""
+"Tôi đã cài \"Trợ lý March 7th\" (công cụ tự động hóa Honkai: Star Rail) trên máy tính này, phiên bản {version}, thư mục cài đặt: {install_dir}\n"
+"Hãy đọc {skill_file} trước, rồi làm theo hướng dẫn trong đó để giúp tôi điều khiển nó; nếu hiện bạn không truy cập được file trên máy này hoặc đang chạy trong sandbox trên cloud, hãy nhắc tôi chuyển sang chế độ chạy cục bộ trên máy tính trước.\n"
+"Nếu bạn hỗ trợ Skill (kỹ năng), hãy sao chép thư mục {skill_dir} vào thư mục kỹ năng cấp người dùng mà bạn sẽ tải (ưu tiên ~/.agents/skills/ nếu được hỗ trợ, nếu không thì thư mục kỹ năng của riêng bạn), để sau này tôi không cần đưa lại đoạn hướng dẫn này."
 
 #: app/tools/check_update.py:62
 msgid "历史更新记录暂时无法加载，仍可正常更新"
@@ -6105,7 +6112,7 @@ msgstr "Bugs Incoming"
 
 #: assets/config/instance_names.json
 msgid "蛀星的旧魇"
-msgstr ""
+msgstr "Borehole Planet's Past Nightmares"
 
 #: assets/config/instance_names.json
 msgid "蠹役饥肠"
@@ -6618,6 +6625,8 @@ msgstr "Tệp mẫu cảm ứng không tồn tại: {path}"
 #: module/config/platform.py:96
 msgid "无效的 control_backend：{value}，可选值为 local、cloud、adb、playcover"
 msgstr ""
+"control_backend không hợp lệ: {value}, giá trị có thể chọn là local, cloud, "
+"adb, playcover"
 
 #: module/config/platform.py:66
 msgid "无效的 ui_profile：{value}，可选值为 pc_1080、touch_720"
@@ -14006,7 +14015,7 @@ msgstr "Số phút khiêu chiến mỗi lượt, 0 nghĩa là không giới hạ
 
 #: app/content/tasks/currencywars.py:57
 msgid "启用局内自动推荐攻略阵容"
-msgstr ""
+msgstr "Bật tự động dùng đội hình gợi ý trong trận"
 
 #: app/content/tasks/currencywars.py:58
 msgid "当读取自动推荐阵容失败时，会用你上面选的货币战争策略阵容"
@@ -14025,6 +14034,8 @@ msgstr "Đã đến thời gian giới hạn mỗi lượt, lượt chơi đã �
 #: module/search/setting_text.py:3
 msgid "启用局内自动推荐攻略阵容，失败时回退到所选货币战争策略阵容"
 msgstr ""
+"Bật tự động dùng đội hình gợi ý trong trận, khi thất bại sẽ quay về đội hình"
+" chiến lược Chiến Tranh Tiền Tệ đã chọn"
 
 #: module/special_catalog.py:72
 msgid "先进入游戏，停在大世界、活动札记或厨房里"
@@ -14810,120 +14821,159 @@ msgstr "Đang sắp xếp hoặc tải lên một báo cáo khác, đợi xong r
 #: module/game/playcover_transport.py:119 module/game/playcover.py:175
 msgid "与 PlayCover 中游戏的连接已断开，游戏可能已退出或闪退"
 msgstr ""
+"Mất kết nối với game trong PlayCover, game có thể đã thoát hoặc bị văng"
 
 #: module/game/playcover_transport.py:125
 msgid "MaaTools 没有在时限内应答，游戏可能正在加载或卡顿"
-msgstr ""
+msgstr "MaaTools không phản hồi kịp thời, game có thể đang tải hoặc bị đơ"
 
 #: module/game/playcover_transport.py:49
 msgid "PlayCover 运行方式仅支持 Apple Silicon 芯片的 Mac"
-msgstr ""
+msgstr "Chế độ chạy PlayCover chỉ hỗ trợ máy Mac chip Apple Silicon"
 
 #: module/game/playcover_transport.py:80
 msgid "启动 PlayCover 中的游戏失败：{error}"
-msgstr ""
+msgstr "Không khởi động được game trong PlayCover: {error}"
 
 #: module/game/playcover_transport.py:82
 msgid "未找到 PlayCover 中的星穹铁道（{bundle}），请先在 PlayCover 中安装并运行一次游戏"
 msgstr ""
+"Không tìm thấy Honkai: Star Rail ({bundle}) trong PlayCover, hãy cài và chạy"
+" game một lần trong PlayCover trước"
 
 #: module/game/playcover_transport.py:148
 msgid "MaaTools 端口 {port} 未开启"
-msgstr ""
+msgstr "Cổng MaaTools {port} chưa mở"
 
 #: module/game/playcover_transport.py:161
 msgid "端口 {port} 上的服务不是 MaaTools，请确认 PlayCover 中设置的 MaaTools 端口没有被其他程序占用"
 msgstr ""
+"Dịch vụ trên cổng {port} không phải MaaTools, hãy kiểm tra cổng MaaTools đặt"
+" trong PlayCover không bị chương trình khác chiếm"
 
 #: module/game/playcover_transport.py:221
 msgid "MaaTools 返回了无效的数据，请确认使用的是带 MaaTools 的 PlayCover 版本"
 msgstr ""
+"MaaTools trả về dữ liệu không hợp lệ, hãy kiểm tra bạn đang dùng bản "
+"PlayCover có MaaTools"
 
 #: module/automation/automation.py:311
 msgid "PlayCover 截图超时，未取得可用的游戏画面"
 msgstr ""
+"Chụp màn hình PlayCover quá thời gian, không lấy được hình ảnh game dùng "
+"được"
 
 #: module/automation/playcover_input.py:11
 msgid "PlayCover 后端不支持文本输入，请在游戏窗口中手动输入"
-msgstr ""
+msgstr "Chế độ PlayCover không hỗ trợ nhập chữ, hãy tự nhập trong cửa sổ game"
 
 #: module/game/__init__.py:31
 msgid "PlayCover 模式不支持「{task}」，请使用本地或云游戏后端"
 msgstr ""
+"Chế độ PlayCover không hỗ trợ «{task}», hãy dùng chế độ chạy trên máy hoặc "
+"Cloud"
 
 #: module/game/playcover.py:70
 msgid "PlayCover 中没有安装星穹铁道，请先在 PlayCover 中安装并运行一次游戏"
 msgstr ""
+"Chưa cài Honkai: Star Rail trong PlayCover, hãy cài và chạy game một lần "
+"trong PlayCover trước"
 
 #: module/game/playcover.py:71
 msgid "PlayCover 中同时安装了国服和国际服的星穹铁道，无法判断要运行哪一个。请先只打开要运行的那一个，再启动小助手"
 msgstr ""
+"PlayCover có cài cả bản máy chủ Trung Quốc lẫn bản quốc tế của Honkai: Star "
+"Rail, không biết nên chạy bản nào. Hãy mở riêng bản muốn chạy rồi mới khởi "
+"động trợ lý"
 
 #: module/game/playcover.py:82
 msgid ""
 "MaaTools 端口 {port} 上运行的是 {running}，不是星穹铁道（{bundle}）。请先关闭该应用，或在 PlayCover "
 "中为它设置其他 MaaTools 端口"
 msgstr ""
+"Trên cổng MaaTools {port} đang chạy {running}, không phải Honkai: Star Rail "
+"({bundle}). Hãy đóng ứng dụng đó trước, hoặc đặt cổng MaaTools khác cho nó "
+"trong PlayCover"
 
 #: module/game/playcover.py:87
 msgid ""
 "PlayCover 中的游戏分辨率为 {width}×{height}，需要 16:9。请在 PlayCover 的游戏设置中选择 1280×720 "
 "后重启游戏"
 msgstr ""
+"Độ phân giải game trong PlayCover là {width}×{height}, cần tỷ lệ 16:9. Hãy "
+"chọn 1280×720 trong cài đặt game của PlayCover rồi khởi động lại game"
 
 #: module/game/playcover.py:102
 msgid "PlayCover 中没有为星穹铁道开启 MaaTools。请在 PlayCover 中打开游戏设置，开启 MaaTools 后重新启动游戏"
 msgstr ""
+"Chưa bật MaaTools cho Honkai: Star Rail trong PlayCover. Hãy mở cài đặt game"
+" trong PlayCover, bật MaaTools rồi khởi động lại game"
 
 #: module/game/playcover.py:109
 msgid "PlayCover 后端需要设置 ui_profile: touch_720"
-msgstr ""
+msgstr "Chế độ PlayCover cần đặt ui_profile: touch_720"
 
 #: module/game/playcover.py:144
 msgid "星穹铁道启动后又退出了。请先在 PlayCover 中手动启动一次游戏，确认可以正常进入"
 msgstr ""
+"Honkai: Star Rail vừa mở đã thoát. Hãy tự mở game một lần trong PlayCover, "
+"xác nhận vào game bình thường"
 
 #: module/game/playcover.py:152
 msgid ""
 "游戏已经运行，但连不上 MaaTools 端口 {port}。请确认安装的是带 MaaTools 的 PlayCover 版本，并在游戏设置中开启了 "
 "MaaTools"
 msgstr ""
+"Game đã chạy nhưng không kết nối được cổng MaaTools {port}. Hãy kiểm tra bạn"
+" cài bản PlayCover có MaaTools và đã bật MaaTools trong cài đặt game"
 
 #: module/game/playcover.py:156
 msgid "等待 PlayCover 中的星穹铁道启动超时"
-msgstr ""
+msgstr "Chờ Honkai: Star Rail trong PlayCover khởi động quá thời gian"
 
 #: module/game/playcover.py:168
 msgid "PlayCover 会话尚未启动，请先启动游戏"
-msgstr ""
+msgstr "Phiên PlayCover chưa bắt đầu, hãy khởi động game trước"
 
 #: module/game/playcover.py:192
 msgid ""
 "星穹铁道的窗口被最小化或隐藏了，PlayCover "
 "在这种状态下不会更新画面，也收不到点击。请还原游戏窗口后重试；运行时窗口可以被其他窗口挡住或放在其他屏幕上，但不要最小化"
 msgstr ""
+"Cửa sổ Honkai: Star Rail đang bị thu nhỏ hoặc ẩn, khi đó PlayCover không cập"
+" nhật hình ảnh và không nhận được thao tác bấm. Hãy mở lại cửa sổ game rồi "
+"thử lại; khi chạy, cửa sổ có thể bị cửa sổ khác che hoặc nằm ở màn hình "
+"khác, nhưng đừng thu nhỏ"
 
 #: module/game/playcover.py:345
 msgid "PlayCover 后端不支持该操作：{command}"
-msgstr ""
+msgstr "Chế độ PlayCover không hỗ trợ thao tác này: {command}"
 
 #: module/game/playcover.py:406
 msgid "已连续多次点按标题界面仍无响应，请检查游戏是否有弹窗挡住画面，并确认 PlayCover 中该游戏的键位映射已关闭"
 msgstr ""
+"Đã bấm màn hình tiêu đề nhiều lần liền mà không phản hồi, hãy kiểm tra game "
+"có cửa sổ bật lên che màn hình không, và xác nhận đã tắt ánh xạ phím của "
+"game trong PlayCover"
 
 #: module/game/playcover.py:408
 msgid ""
 "检测到游戏已进入标题画面，但画面存在缩放或模糊，导致无法识别「点击进入」。请在 PlayCover 的游戏设置中把分辨率设为 1280×720 "
 "后重启游戏"
 msgstr ""
+"Game đã vào màn hình tiêu đề nhưng hình ảnh bị phóng to/thu nhỏ hoặc mờ nên "
+"không nhận ra «Bấm để vào». Hãy đặt độ phân giải 1280×720 trong cài đặt game"
+" của PlayCover rồi khởi động lại game"
 
 #: module/game/playcover.py:411
 msgid "PlayCover 中的星穹铁道启动超时，请在游戏窗口中检查是否需要登录或更新游戏"
 msgstr ""
+"Honkai: Star Rail trong PlayCover khởi động quá thời gian, hãy xem trong cửa"
+" sổ game có cần đăng nhập hoặc cập nhật không"
 
 #: module/game/playcover.py:499
 msgid "PlayCover 后端暂不支持复制文本"
-msgstr ""
+msgstr "Chế độ PlayCover chưa hỗ trợ sao chép chữ"
 
 #~ msgid "无效的 control_backend：{value}，可选值为 local、cloud、adb"
 #~ msgstr ""

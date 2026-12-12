@@ -504,7 +504,7 @@ Nhóm "Khởi động và quyền":
 
 Hiển thị phiên bản hiện tại, có thể kiểm tra cập nhật, mở trang chủ dự án. Trong "Cộng đồng và công cụ" có:
 
-- "Trợ lý AI": sao chép một đoạn prompt gửi cho các trợ lý AI như DeepSeek Harness, Codex, Claude Code, để nó học cách điều khiển Trợ lý March 7th, xem chi tiết ở [Trợ lý AI](/assets/docs/Agent_vi_VN.md).
+- "Trợ lý AI": gửi prompt cho các trợ lý AI chạy trên máy như Qwen Office, WorkBuddy, Doubao Work, DeepSeek Harness, Claude Code, Codex, để nó điều khiển Trợ lý March 7th, xem chi tiết ở [Trợ lý AI](/assets/docs/Agent_vi_VN.md).
 - "Bilibili": theo dõi tài khoản Bilibili, nhận tin mới nhất và hướng dẫn.
 - "Nhóm QQ": tham gia nhóm trao đổi của người dùng.
 

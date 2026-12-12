@@ -1,8 +1,8 @@
 # Trợ lý AI
 
-Trợ lý March 7th có thể giao cho trợ lý AI điều khiển. Các trợ lý AI chạy được lệnh như Claude Code, Codex, DeepSeek Harness, sau khi đọc hướng dẫn sử dụng (Skill) phát hành kèm chương trình, sẽ giúp bạn cài trợ lý, chạy nhiệm vụ, sửa cài đặt, xem nhật ký và tìm lỗi.
+Trợ lý March 7th có thể giao cho trợ lý AI điều khiển. Các trợ lý AI chạy được lệnh trên máy như Qwen Office, WorkBuddy, Doubao Work, DeepSeek Harness, Claude Code, Codex, sau khi đọc hướng dẫn sử dụng (Skill) phát hành kèm chương trình, sẽ giúp bạn cài trợ lý, chạy nhiệm vụ, sửa cài đặt, xem nhật ký và tìm lỗi.
 
-> Trợ lý AI chỉ là thêm một cách sử dụng. Không dùng AI, giao diện đồ họa vẫn làm được mọi thao tác.
+> Trợ lý AI chỉ là thêm một cách sử dụng. Không dùng AI, giao diện đồ họa vẫn làm được mọi thao tác. Trước khi dùng, hãy chắc là bạn đang mở **chế độ cục bộ** của ứng dụng máy tính, đừng gửi trong bản web hay sandbox trên cloud.
 
 ## Bắt đầu sử dụng
 
@@ -26,9 +26,9 @@ Khi khởi động trợ lý AI ngay trong thư mục cài đặt, nó sẽ đ�
 
 ### Cài Skill vào trợ lý AI
 
-Với trợ lý AI có hỗ trợ Skill (kỹ năng), có thể sao chép thư mục `assets\agent\skills\march7th-assistant` trong thư mục cài đặt vào thư mục kỹ năng cấp người dùng của nó (ví dụ `~/.claude/skills/` hoặc `~/.agents/skills/`, theo hướng dẫn của trợ lý AI bạn dùng).
+Với trợ lý AI có hỗ trợ Skill (kỹ năng), có thể sao chép thư mục `assets\agent\skills\march7th-assistant` trong thư mục cài đặt vào thư mục kỹ năng cấp người dùng mà nó sẽ tải (nếu hỗ trợ `~/.agents/skills/` thì ưu tiên đặt ở đây, các thư mục khác như `~/.qwenworkcn/skills/`, `~/.claude/skills/` theo hướng dẫn của trợ lý AI bạn dùng).
 
-Sau đó cứ nói "giúp tôi Tiêu thể lực", "xem sao hôm qua thất bại" là được, không cần lần nào cũng đưa hướng dẫn.
+Sau đó cứ nói "giúp tôi Tiêu thể lực", "xem sao hôm qua thất bại" là được, không cần lần nào cũng đưa hướng dẫn. Nếu trợ lý AI bạn dùng mặc định thu gọn một số kỹ năng đã cài (ví dụ Doubao Work), khi ra lệnh hãy kèm chữ "Trợ lý March 7th" để dễ kích hoạt hơn.
 
 Sao chép xong thì không cần quan tâm nữa: sau khi trợ lý cập nhật và khởi động lại, nó sẽ tự cập nhật bản sao trong thư mục kỹ năng lên phiên bản hiện tại. Nó chỉ cập nhật bản sao đã cài, không tự thêm Skill cho các trợ lý AI khác, xóa đi cũng không khôi phục; nếu bạn đã sửa nội dung bản sao, nó sẽ giữ nguyên, muốn theo bản cập nhật thì sao chép lại một lần.
 

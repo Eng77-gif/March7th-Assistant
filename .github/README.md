@@ -72,7 +72,7 @@ Chi tiết xem phần cài đặt trong giao diện hoặc [file cấu hình](..
 
 ## Điều khiển bằng trợ lý AI
 
-Các trợ lý AI chạy được lệnh như DeepSeek Harness, Codex, Claude Code đều có thể điều khiển trực tiếp trợ lý: cài đặt, chạy nhiệm vụ, sửa cài đặt, xem nhật ký và xử lý sự cố.
+Các trợ lý AI chạy được lệnh trên máy như Qwen Office, WorkBuddy, Doubao Work, DeepSeek Harness, Claude Code, Codex đều có thể điều khiển trực tiếp trợ lý: cài đặt, chạy nhiệm vụ, sửa cài đặt, xem nhật ký và xử lý sự cố.
 
 - Đã cài: vào «Cài đặt → Giới thiệu → Cộng đồng và công cụ → Trợ lý AI», bấm «Sao chép prompt» rồi dán cho trợ lý AI của bạn
 - Chưa cài: nói với trợ lý AI «Cài giúp tôi March7th Assistant, hướng dẫn ở https://m7a.top/assets/agent/skills/march7th-assistant/SKILL.md »

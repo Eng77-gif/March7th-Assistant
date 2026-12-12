@@ -1,6 +1,35 @@
 # Nhật ký cập nhật
 
-> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.10. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.12. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+
+## v2026.12.12
+
+Người dùng **v2026.12.5 ～ v2026.12.7** gặp thông báo "更新被阻塞" (cập nhật bị chặn), vui lòng xem [Cách xử lý khi nâng cấp từ bản cũ](https://m7a.top/docs/#/assets/docs/UpdateBlocked) (tiếng Trung).
+
+***
+
+Nhà Khai Phá ơi Nhà Khai Phá! Bản cô nương lại vừa trở về từ "Unknowable Domain" đây! ✨
+
+Lần này đúng là bị hành ra trò! Lúc thì không tìm thấy cửa, lúc thì đi nhầm đường, còn động tác chờ của "Aeon ★ Aha" thì cứ che mất tầm nhìn… Huhu, Aha! Có phải ngài cố tình không hả?! 😤
+
+May mà mấy rắc rối nhỏ này lần lượt được xử lý hết rồi! Danh sách phó bản cũng được sắp xếp lại từ mới đến cũ, Nhà Khai Phá dùng macOS khi chạy nhiệm vụ cũng không phải lo máy lén ngủ nữa!
+
+À đúng rồi! **Mã đổi quà của buổi giới thiệu Star Rail 4.8** đã công bố rồi! Nhà Khai Phá nào chưa đổi thì đừng quên nhé, hết hạn rồi thì bản cô nương cũng không biến ra Stellar Jade được đâu! 😭
+
+Thôi, lần này nói tới đây thôi! Mong chuyến phiêu lưu tiếp theo suôn sẻ hơn chút, đừng bắt bản cô nương đi bắt Bug khắp nơi nữa nha! 💕
+
+- macOS tự chặn máy ngủ khi rảnh trong lúc chạy nhiệm vụ [#1576](https://github.com/moesnow/March7thAssistant/pull/1576) @ruizhengu
+- "Unknowable Domain": khi vị trí 1 là "Aeon ★ Aha", tự đổi sang vị trí 2 trước khi xoay tìm và đổi lại sau khi xong
+- Danh sách chọn phó bản thống nhất sắp xếp từ mới đến cũ, bổ sung nhân vật phù hợp cho "Shape of Devour"
+- Cải thiện lời dẫn và prompt cho trợ lý AI, thêm nhắc nhở chế độ chạy cục bộ và giải thích thư mục kỹ năng
+- Thống nhất mức độ thông báo trên giao diện bản máy tính và bản Android, sửa biểu tượng sai của thông báo gửi báo cáo thất bại trên Android [#1578](https://github.com/moesnow/March7thAssistant/pull/1578) @Oc8369
+- Cải thiện quy trình tìm lối vào khu vực tiếp theo và tạm rời rồi vào lại trong "Unknowable Domain", nhận diện nhanh hơn, sửa lỗi bỏ sót cửa boss phát sáng yếu và cửa xanh, cũng như nhận nhầm băng rôn phía trên khi vào bản đồ
+- Cải thiện việc tiến lên đánh nốt sau khi khóa mục tiêu trong chiến đấu và di chuyển lại gần Creation Workbench trong "Unknowable Domain"
+- Sửa tên phó bản Dư Âm Chiến Trận "Borehole Planet's Past Nightmares", tương thích cấu hình cũ của bản máy tính và Android
+- Sửa lỗi Phân thân màn hình sau khi ẩn cửa sổ vẫn di chuyển con trỏ chuột của màn hình chính [#1583](https://github.com/moesnow/March7thAssistant/pull/1583) @23swccp
+- Cải thiện điều kiện kích hoạt việc sửa chính sách "Guest only" khi Phân thân màn hình xác thực đăng nhập thất bại, bao quát thêm nhiều mã lỗi kết nối
+- Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
+- [Hãy theo dõi tài khoản Bilibili của chúng tôi để nhận tin mới và hướng dẫn](https://space.bilibili.com/3706960664857075)
 
 ## v2026.12.10
 
