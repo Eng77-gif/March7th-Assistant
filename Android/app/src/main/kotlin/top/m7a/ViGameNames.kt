@@ -223,6 +223,7 @@ private val names = mapOf(
     "虎克" to "Hook",
     "虚无之蕾" to "Bud of Nihility",
     "虫虫来袭" to "Bugs Incoming",
+    "蛀星的旧魇" to "Borehole Planet's Past Nightmares",
     "蠹役饥肠" to "Famished Worker",
     "西风丛中" to "Within the West Wind",
     "观火之径" to "Path of Insight",
