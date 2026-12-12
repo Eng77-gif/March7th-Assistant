@@ -1436,8 +1436,9 @@ msgstr "Ưu tiên dùng phiếu trợ nhiên liệu (thử nghiệm)"
 #: app/setting_interface.py:304
 msgid "PC 花萼、凝滞虚影优先快速刷取，保留支援实训，券不足时普通挑战"
 msgstr ""
-"Trên PC, ưu tiên càn nhanh Đài Hoa Nhân Tạo và Hư Ảnh Ngưng Đọng, giữ lại mục tiêu Huấn "
-"luyện hằng ngày cần nhân vật hỗ trợ, khi thiếu phiếu thì khiêu chiến thường"
+"Trên PC, ưu tiên càn nhanh Đài Hoa Nhân Tạo và Hư Ảnh Ngưng Đọng, giữ lại "
+"mục tiêu Huấn luyện hằng ngày cần nhân vật hỗ trợ, khi thiếu phiếu thì khiêu"
+" chiến thường"
 
 #: app/setting_interface.py:287
 msgid "每周清理遗器"
@@ -1521,15 +1522,15 @@ msgstr ""
 #: app/setting_interface.py:357
 msgid "仅识别到侵蚀隧洞/饰品提取时使用自定义副本"
 msgstr ""
-"Dùng phó bản tùy chỉnh khi chỉ nhận diện được Hang Động Xâm Thực/Chiết Xuất Trang"
-" Sức"
+"Dùng phó bản tùy chỉnh khi chỉ nhận diện được Hang Động Xâm Thực/Chiết Xuất "
+"Trang Sức"
 
 #: app/setting_interface.py:358
 msgid "开启后，当培养目标仅包含侵蚀隧洞和饰品提取时，清体力将改用你在体力设置中配置的副本"
 msgstr ""
-"Khi bật, nếu mục tiêu bồi dưỡng chỉ gồm Hang Động Xâm Thực và Chiết Xuất Trang "
-"Sức, tiêu thể lực sẽ chuyển sang phó bản bạn đã cấu hình trong Cài đặt thể "
-"lực"
+"Khi bật, nếu mục tiêu bồi dưỡng chỉ gồm Hang Động Xâm Thực và Chiết Xuất "
+"Trang Sức, tiêu thể lực sẽ chuyển sang phó bản bạn đã cấu hình trong Cài đặt"
+" thể lực"
 
 #: app/setting_interface.py:364
 msgid "启用历战余响"
@@ -1588,8 +1589,8 @@ msgstr "Điểm danh hằng ngày"
 #: app/setting_interface.py:441
 msgid "自动领取「星轨专票」或「星琼」，包含巡星之礼、巡光之礼和庆典祝礼活动"
 msgstr ""
-"Tự động nhận \"Vé Đặc Biệt Tinh Quỹ\" hoặc \"Ngọc Ánh Sao\", gồm các sự kiện quà"
-" đăng nhập và quà lễ hội"
+"Tự động nhận \"Vé Đặc Biệt Tinh Quỹ\" hoặc \"Ngọc Ánh Sao\", gồm các sự kiện"
+" quà đăng nhập và quà lễ hội"
 
 #: app/setting_interface.py:446
 msgid "花藏繁生"
@@ -8040,8 +8041,8 @@ msgstr "Đêm Dài"
 #: module/game/adb_ready.py:118
 msgid "等待列车补给弹窗关闭并返回主界面超时，请在游戏中检查领取状态"
 msgstr ""
-"Chờ hộp thoại Chứng Nhận Tiếp Tế Đội Tàu đóng và quay về giao diện chính quá thời "
-"gian, vui lòng kiểm tra trạng thái nhận thưởng trong game"
+"Chờ hộp thoại Chứng Nhận Tiếp Tế Đội Tàu đóng và quay về giao diện chính quá"
+" thời gian, vui lòng kiểm tra trạng thái nhận thưởng trong game"
 
 #: app/sub_interfaces/hotkey_interface.py:58
 msgid "自动识别游戏按键"
@@ -9311,8 +9312,7 @@ msgstr "Bắt buộc điền khi bật gửi ảnh"
 msgid "周几开始执行「历战余响」，假设值为4，那么周1、2、3不执行「历战余响」，周4、5、6、7则执行"
 msgstr ""
 "Bắt đầu chạy \"Dư Âm Chiến Đấu\" từ thứ mấy trong tuần, ví dụ giá trị là 4 "
-"thì thứ 2, 3, 4 không chạy \"Dư Âm Chiến Đấu\", còn thứ 5, 6, 7, CN thì "
-"chạy"
+"thì thứ 2, 3, 4 không chạy \"Dư Âm Chiến Đấu\", còn thứ 5, 6, 7, CN thì chạy"
 
 #: module/settings_registry.py:125
 msgid "周几开始执行历战余响"
@@ -14015,7 +14015,7 @@ msgstr "Số phút khiêu chiến mỗi lượt, 0 nghĩa là không giới hạ
 
 #: app/content/tasks/currencywars.py:57
 msgid "启用局内自动推荐攻略阵容"
-msgstr "Bật tự động dùng đội hình gợi ý trong trận"
+msgstr ""
 
 #: app/content/tasks/currencywars.py:58
 msgid "当读取自动推荐阵容失败时，会用你上面选的货币战争策略阵容"
@@ -14034,8 +14034,6 @@ msgstr "Đã đến thời gian giới hạn mỗi lượt, lượt chơi đã �
 #: module/search/setting_text.py:3
 msgid "启用局内自动推荐攻略阵容，失败时回退到所选货币战争策略阵容"
 msgstr ""
-"Bật tự động dùng đội hình gợi ý trong trận, khi thất bại sẽ quay về đội hình"
-" chiến lược Chiến Tranh Tiền Tệ đã chọn"
 
 #: module/special_catalog.py:72
 msgid "先进入游戏，停在大世界、活动札记或厨房里"
@@ -14974,6 +14972,200 @@ msgstr ""
 #: module/game/playcover.py:499
 msgid "PlayCover 后端暂不支持复制文本"
 msgstr "Chế độ PlayCover chưa hỗ trợ sao chép chữ"
+
+#: app/card/playcover_setting_cards.py:10
+msgid "逐项检查这台 Mac 能不能通过 PlayCover 运行，不会启动游戏"
+msgstr ""
+
+#: app/content/backend.py:27
+msgid "PlayCover"
+msgstr ""
+
+#: app/content/backend.py:38
+msgid "在 Mac 上运行 iOS 版游戏。"
+msgstr ""
+
+#: app/content/settings/run_mode.py:175
+msgid "环境检查会连接游戏，请等任务结束后再检查"
+msgstr ""
+
+#: app/main_window.py:1721
+msgid "PlayCover 不需要单独启动游戏"
+msgstr ""
+
+#: app/main_window.py:1722
+msgid "运行任务时会自动在后台启动游戏，也可以直接在 PlayCover 中打开"
+msgstr ""
+
+#: app/pages/run_mode.py:168
+msgid "这台电脑不能使用「{name}」运行方式，请重新选择。"
+msgstr ""
+
+#: app/setup/dialog.py:237
+msgid "PlayCover、云游戏或安卓设备"
+msgstr ""
+
+#: app/setup/steps.py:31
+msgid "在 Mac 上运行 iOS 版游戏，不占用鼠标，游戏窗口可以被遮挡"
+msgstr ""
+
+#: app/setup/steps.py:32
+msgid "实验性功能，只支持清体力、每日实训、领取奖励和历战余响"
+msgstr ""
+
+#: app/setup/steps.py:33
+msgid "需要支持 MaaTools 的 PlayCover 版本，任务期间游戏窗口不能最小化"
+msgstr ""
+
+#: app/setup/steps.py:441
+msgid "安装支持 MaaTools 的 PlayCover 版本（hguandl/PlayCover），在其中安装星穹铁道 iOS 版并手动登录一次"
+msgstr ""
+
+#: app/setup/steps.py:442
+msgid "在 PlayCover 中右键游戏 › 设置，开启 MaaTools，分辨率选 1280×720，关闭键位映射"
+msgstr ""
+
+#: app/setup/steps.py:443
+msgid "运行任务时会自动在后台启动游戏；国服和国际服都装了时，请先打开要运行的那一个"
+msgstr ""
+
+#: app/setup/steps.py:472
+msgid "准备 PlayCover"
+msgstr ""
+
+#: app/setup/steps.py:482
+msgid "小助手通过 PlayCover 的 MaaTools 接口截图和点击，不需要选择游戏路径。"
+msgstr ""
+
+#: app/tools/playcover_service.py:22
+msgid "芯片"
+msgstr ""
+
+#: app/tools/playcover_service.py:25
+msgid "MaaTools"
+msgstr ""
+
+#: app/tools/playcover_service.py:33
+msgid "仅支持 Apple Silicon"
+msgstr ""
+
+#: app/tools/playcover_service.py:35
+msgid "没有找到 PlayCover"
+msgstr ""
+
+#: app/tools/playcover_service.py:38
+msgid "PlayCover 中没有安装星穹铁道"
+msgstr ""
+
+#: app/tools/playcover_service.py:45
+msgid "没有读到 PlayCover 中的游戏设置，将按默认端口 1717 连接"
+msgstr ""
+
+#: app/tools/playcover_service.py:45
+msgid "请在 PlayCover 中打开这个游戏的设置，确认已开启 MaaTools"
+msgstr ""
+
+#: app/tools/playcover_service.py:48
+msgid "没有开启"
+msgstr ""
+
+#: app/tools/playcover_service.py:48
+msgid ""
+"请在 PlayCover 中右键游戏 › 设置，开启 MaaTools 后完全退出并重新打开游戏。设置里没有 MaaTools 时，说明当前 "
+"PlayCover 不是支持 MaaTools 的版本"
+msgstr ""
+
+#: app/tools/playcover_service.py:51
+msgid "已开启，端口 {port}"
+msgstr ""
+
+#: app/tools/playcover_service.py:71
+msgid "这台电脑不是 Apple Silicon 芯片的 Mac"
+msgstr ""
+
+#: app/tools/playcover_service.py:72
+msgid "PlayCover 运行方式仅支持 Apple Silicon 芯片的 Mac，请改用云·星穹铁道或安卓设备"
+msgstr ""
+
+#: app/tools/playcover_service.py:74
+msgid "Apple Silicon"
+msgstr ""
+
+#: app/tools/playcover_service.py:78
+msgid "请安装支持 MaaTools 的 PlayCover 版本（hguandl/PlayCover），并在其中安装星穹铁道 iOS 版"
+msgstr ""
+
+#: app/tools/playcover_service.py:80
+msgid "已安装"
+msgstr ""
+
+#: app/tools/playcover_service.py:89
+msgid "国服和国际服都已安装"
+msgstr ""
+
+#: app/tools/playcover_service.py:89
+msgid "运行任务前，请先打开要运行的那一个"
+msgstr ""
+
+#: app/tools/playcover_service.py:92
+msgid "{client}：{detail}"
+msgstr ""
+
+#: app/tools/playcover_service.py:95
+msgid "游戏没有运行，打开要运行的那一个游戏后可以检查连接"
+msgstr ""
+
+#: app/tools/playcover_service.py:98
+msgid "{client}（{bundle}），正在运行"
+msgstr ""
+
+#: app/tools/playcover_service.py:98
+msgid "{client}（{bundle}）"
+msgstr ""
+
+#: app/tools/playcover_service.py:106
+msgid "游戏没有运行。运行任务时会自动在后台启动游戏"
+msgstr ""
+
+#: app/tools/playcover_service.py:107
+msgid "想现在检查连接，可以先在 PlayCover 中打开游戏，再重新检查"
+msgstr ""
+
+#: app/tools/playcover_service.py:114
+msgid "开启 MaaTools 或修改端口后，需要完全退出游戏再重新打开"
+msgstr ""
+
+#: app/tools/playcover_service.py:117
+msgid "已连接，画面 {width}×{height}，MaaTools 协议 v{version}"
+msgstr ""
+
+#: app/tools/playcover_service.py:120
+msgid "游戏窗口已最小化。运行任务前请还原窗口；窗口可以被遮挡或放在其他屏幕，但不能最小化"
+msgstr ""
+
+#: app/tools/playcover_service.py:122
+msgid "截图会缩放到 1280×720，建议在 PlayCover 的游戏设置中把分辨率设为 1280×720"
+msgstr ""
+
+#: app/pages/run_mode.py:16
+msgid "仅 Apple Silicon"
+msgstr ""
+
+#: app/pages/run_mode.py:18
+msgid "通过 PlayCover 在 Mac 上运行 iOS 版游戏，支持清体力、每日实训、领奖和历战余响。"
+msgstr ""
+
+#: app/tools/playcover_service.py:90
+msgid "国服和国际服正在同时运行"
+msgstr ""
+
+#: app/tools/playcover_service.py:90
+msgid "请先关闭不需要的那一个，只保留要运行的游戏"
+msgstr ""
+
+#: app/tools/playcover_service.py:91
+msgid "两个游戏正在同时运行，只保留一个后可以检查连接"
+msgstr ""
 
 #~ msgid "无效的 control_backend：{value}，可选值为 local、cloud、adb"
 #~ msgstr ""
